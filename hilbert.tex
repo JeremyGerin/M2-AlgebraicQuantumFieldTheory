@@ -1,0 +1,46 @@
+\appendixchapter{Espaces de Hilbert}
+
+\begin{defi}[Espace de Hilbert]
+Soit $\mathcal{H}$ un $\C$-espace vectoriel. \\
+Un \emph{produit scalaire} sur $\mathcal{H}$ est une forme sesquilinéaire, hermitienne et définie positive sur $\mathcal{H}$, c'est à dire une application $<,> : \mathcal{H}\times\mathcal{H} \to \C$ telle que
+\be
+	\item (linéarité à gauche): 
+	$$\forall x,y,z\in \mathcal{H}, \quad \forall \lambda, \mu \in \C, \quad \<\lambda x + \mu y, z\> = \lambda \< x,z\> + \mu \< y,z\>$$
+	\item (hermiticité): $\forall x,y\in \mathcal{H}, \quad \<x,y\> = \overline{\<y,x\>}$
+	\item (définie positivité): 
+	$$\forall x\in \mathcal{H}, \quad \<x,x\> \geq 0 \quad \text{et} \quad \<x,x\> = 0 \iff x = 0$$
+\ee
+La \emph{norme} associé au produit scalaire $\<,\>$ est l'application définie par 
+$$\lVert.\rVert: x\mapsto \sqrt{\<x,x\>}$$
+Un \emph{espace préhilbertien} est un $\C$-espace vectoriel $\mathcal{H}$ muni d'un produit scalaire $\<,\>$. \\
+Un \emph{espace de Hilbert} est un espace préhilbertien $(\mathcal{H}, \<,\>)$ complet pour la norme associée au produit scalaire.
+\end{defi}
+
+\begin{defi}[Opérateur]
+Soit $\mathcal{H}$ un espace de Hilbert. Un \emph{opérateur} sur $\mathcal{H}$ est la donnée d'un sous-espace vectoriel dense $D(T)$ de $\mathcal{H}$ appelé \emph{domaine} de l'opérateur T et d'une application linéaire $T: D(T) \to \mathcal{H}$.
+\end{defi}
+
+\begin{defi}[Opérateur borné]
+On dit qu'un opérateur $(D(T), T)$ sur un espace de Hilbert $\mathcal{H}$ est \emph{borné} si $D(T)=\mathcal{H}$ et si $T:\mathcal{H}\to\mathcal{H}$ est continue. \\
+On note $\mathcal{L}(\mathcal{H})$ l'algèbre normée des opérateurs bornés sur $\mathcal{H}$ pour la norme 
+$$\lVert T \rVert = \sup_{x \neq 0} \frac{\lVert Tx \rVert}{\lVert x\rVert}$$
+\end{defi}
+
+\begin{defi}[Adjoint]
+Soit $\mathcal{H}$ un espace de Hilbert. et soit $(D(T), T)$ un opérateur sur $\mathcal{H}$. On pose 
+$$D(T^*) = \{\varphi \in \mathcal{H} \quad | \quad \exists \eta \in \mathcal{H}, \forall \psi \in D(T), \quad \<T\psi, \phi\> = \<\psi, \eta\>\}$$
+On pose alors $T^*\varphi = \eta$ et on appelle $(D(T^*), T^*)$ l'\emph{adjoint} de $(D(T), T)$.
+\end{defi}
+
+\begin{defi}[Opérateur auto-adjoint]
+On dit qu'un opérateur $(D(T), T)$ sur un espace de Hilbert $\mathcal{H}$ est autoadjoint si
+$$D(T) = D(T^*) \quad \text{et} \quad T = T^*$$
+\end{defi}
+
+\begin{defi}[Opérateur unitaire]
+Un opérateur borné $T$ est dit unitaire si 
+$$\forall x \in \mathcal{H}, \quad \lVert Tx \rVert = \lVert x \rVert \quad \text{et} \quad T(\mathcal{H}) = \mathcal{H}$$
+On note $U(\mathcal{H})$ le groupe des opérateurs unitaires sur $\mathcal{H}$
+\end{defi}
+
+

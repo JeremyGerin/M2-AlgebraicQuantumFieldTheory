@@ -1,0 +1,28 @@
+\documentclass[12pt, a4paper]{book}
+
+\usepackage[T1]{fontenc}
+\usepackage{enumitem}
+\usepackage[style, maths]{mon_package}
+\usepackage{hyperref}
+\hypersetup{
+	colorlinks = true,
+	linkcolor=black,
+}
+
+\title{Théorie quantique des champs algébrique}
+\author{Jérémy \textsc{Gerin}}
+\date{2025}
+
+\begin{document}
+\frontmatter
+
+\mainmatter
+\maketitle
+\sommaire
+\newpage
+
+\appendix
+\include{hilbert.tex}
+\include{distributions.tex}
+
+\end{document}

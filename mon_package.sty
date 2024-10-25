@@ -1,0 +1,253 @@
+\NeedsTeXFormat{LaTeX2e}[1999/01/01]
+\ProvidesPackage{mon_package}[2020/06/10]
+
+\newif\if@style     \@stylefalse
+\newif\if@maths     \@mathsfalse
+
+\DeclareOption{style}{\@styletrue}
+\DeclareOption{maths}{\@mathstrue}
+\ProcessOptions
+
+\if@style
+	\RequirePackage{graphicx}
+
+	\RequirePackage{titletoc}
+	\titlecontents{part}[0cm]{\scshape \addvspace{2em}}{\contentslabel{1.5em}}{\hspace{-1.5em}}{\hfill \contentspage}[\addvspace{0.5em}]
+	\titlecontents{chapter}[1cm]{\scshape\addvspace{2em}}{\chaptername\nobreakspace\thecontentslabel:\hspace{0.5em}}{}{\dotfill \contentspage}[\addvspace{0.5em}]
+	\titlecontents{section}[2cm]{\addvspace{0.33em}}{\hspace{1.5em}\contentslabel{2em}}{\hspace{-1.5em}}{\dotfill \contentspage}[\addvspace{0.33em}]
+	\titlecontents{subsection}[3cm]{}{\contentslabel{2em}}{}{\dotfill \contentspage}[\addvspace{0.25em}]
+
+	\newcommand\appendixchapter[1]{
+	\refstepcounter{chapter}
+	\chapter*{Annexe \thechapter: #1}
+	\addcontentsline{toc}{chapter}{Annexe \thechapter: #1}
+	}
+	
+	\RequirePackage{geometry}
+	\geometry{left=3cm, right=3cm, bottom=3cm, top=4cm, headsep=1.5cm}
+	
+	\RequirePackage{titlesec}
+	\titleformat{\chapter}[block]{\centering\huge\bfseries}{\chaptertitlename\ \thechapter :}{10pt}{\Huge}
+	\titlespacing{\chapter}{0pt}{0em}{5em}	
+	\titleformat{\part}[display]{\centering\huge\scshape\bfseries}{Livre \Roman{part}:}{10pt}{\Huge}
+	
+	\RequirePackage{fancyhdr}
+	\pagestyle{fancy}
+
+	\fancyhead[LE]{}
+	\fancyhead[RO]{}
+	\fancyhead[RE]{}
+	\fancyhead[LO]{}
+	\fancyfoot[C]{\thepage}
+	
+	\RequirePackage[tight, french]{minitoc}
+	\mtcselectlanguage{francais}
+	
+	\renewcommand{\thesection}{\Roman{section}}
+	
+	\newcommand\sommaire{\renewcommand{\contentsname}{Sommaire} \setcounter{tocdepth}{4} \tableofcontents}
+	\newcommand\minisommairech{\renewcommand{\mtctitle}{Sommaire}\setcounter{minitocdepth}{4}\minitoc \newpage}
+
+	\newcommand\be{\begin{enumerate}[label=(\roman*)]}
+	\newcommand\ee{\end{enumerate}}
+
+
+	\renewcommand{\thefootnote}{}
+\fi
+
+\if@maths
+	\RequirePackage{amsmath}
+	\RequirePackage{amssymb}
+	\RequirePackage{mathrsfs}
+	\RequirePackage{nicefrac}
+	\RequirePackage[thmmarks, amsthm, amsmath]{ntheorem}
+	
+	{
+	\theoremstyle{break}
+	\theoremheaderfont{\scshape}
+	\theoremprework{\pagebreak[2]} 
+	\theorempostwork{\pagebreak[2] } 
+	\theorembodyfont{\normalfont}
+	\theoremseparator{: \\ }
+	\newtheorem*{defi}{Définition}
+	}
+	
+	{
+	\theoremstyle{break}
+	\theoremprework{\pagebreak[2]} 
+	\theorempostwork{\pagebreak[2]} 
+	\theoremheaderfont{\scshape}
+	\theorembodyfont{\normalfont}
+	\theoremseparator{: \\ }
+	\newtheorem*{pro}{Proposition}
+	}
+
+	{
+	\theoremstyle{break}
+	\theoremprework{\pagebreak[2]} 
+	\theorempostwork{\pagebreak[2]} 
+	\theoremheaderfont{\scshape}
+	\theorembodyfont{\normalfont}
+	\theoremseparator{: \\ }
+	\newtheorem*{lem}{Lemme}
+	}
+	
+	{
+	\theoremstyle{break}
+	\theoremprework{\vspace{1em} \pagebreak[2] \rule{0.7\linewidth}{0.5pt}} 
+	\theorempostwork{\hfill \rule{0.7\linewidth}{0.5pt}\pagebreak[2] \newline} 
+	\theoremheaderfont{\scshape}
+	\theorembodyfont{\normalfont}
+	\theoremseparator{: \\ }
+	\newtheorem*{thm}{Théorème}
+	}
+
+	{
+	\theoremstyle{break}
+	\theoremprework{\vspace{1em} \pagebreak[2] \rule{0.7\linewidth}{0.5pt}} 
+	\theorempostwork{\hfill \rule{0.7\linewidth}{0.5pt}\pagebreak[2] \newline} 
+	\theoremheaderfont{\scshape}
+	\theorembodyfont{\normalfont}
+	\theoremseparator{: \\ }
+	\newtheorem*{pcp}{Principe}
+	}
+
+	{
+	\theoremstyle{break}
+	\theoremheaderfont{\scshape}
+	\theoremprework{\pagebreak[2]} 
+	\theorempostwork{\pagebreak[2] } 
+	\theorembodyfont{\normalfont}
+	\theoremseparator{: \\ }
+	\newtheorem*{axi}{Axiome}
+	}
+	
+	{
+	\theoremstyle{break}
+	\theoremprework{\vspace{1em} \pagebreak[2] \rule{0.7\linewidth}{0.5pt}}
+	\theorempostwork{\hfill \rule{0.7\linewidth}{0.5pt}\pagebreak[2] \newline} 
+	\theoremheaderfont{\scshape}
+	\theorembodyfont{\normalfont}
+	\theoremseparator{: \\ }
+	\newtheorem*{coro}{Corollaire}
+	}
+	
+	{
+	\theoremstyle{break}
+	\theorembodyfont{\normalfont}
+	\theoremheaderfont{\itshape}
+	\theoremseparator{: \\ }
+	\newtheorem*{rem}{Remarque}
+	}
+
+	{
+	\theoremstyle{break}
+	\theorembodyfont{\normalfont}
+	\theoremheaderfont{\itshape}
+	\theoremseparator{: \\ }
+	\newtheorem*{nota}{Notation}
+	}
+	
+	{
+	\theoremstyle{break}
+	\theorembodyfont{\normalfont}
+	\theoremheaderfont{\itshape}
+	\theoremseparator{: \\ }
+	\newtheorem*{exe}{Exemple}
+	}
+	
+	{
+	\theoremstyle{break}
+	\theorembodyfont{\normalfont}
+	\theoremheaderfont{\itshape}
+	\theoremseparator{: \\ }
+	\newtheorem*{exo}{Exercice}
+	}
+	
+	{
+	\theoremstyle{break}
+	\theorembodyfont{\normalfont}
+	\theoremheaderfont{\itshape}
+	\theoremseparator{ ! \\ }
+	\newtheorem*{att}{Attention}
+	}
+	
+	{
+	\theoremstyle{break}
+	\theorembodyfont{\normalfont}
+	\theoremheaderfont{\itshape}
+	\theoremsymbol{\\ \begin{flushright} $\square$\end{flushright}}
+	\theoremseparator{: \\ }
+	\newtheorem*{preu}{preuve}
+	}
+	
+	\RequirePackage{xspace}
+	\newcommand\ssi{si et seulement si\xspace}
+	\newcommand\asse{assertions suivantes sont équivalentes\xspace}
+	\newcommand\cad{c'est à dire\xspace}
+	
+	\newcommand\scr[1]{\mathscr{#1}}
+	\newcommand\mcal[1]{\mathcal{#1}}
+
+	\newcommand\Sum{\displaystyle \sum}
+	\newcommand\Frac[2]{\displaystyle \frac{#1}{#2}}
+	\newcommand\Int{\displaystyle \int}
+	\newcommand\Sumd{\displaystyle \bigoplus}
+	\newcommand\Union{\displaystyle \bigcup}
+	\newcommand\DUnion{\displaystyle \bigsqcup}
+	\newcommand\Inter{\displaystyle \bigcap}
+	\newcommand\Prod{\displaystyle \prod}
+	\newcommand\Tens{\displaystyle \bigotimes}
+	\newcommand\privede{\backslash}
+	\newcommand\ieff[2]{[\![#1 \,; #2]\!]}
+	\newcommand\bino[2]{\begin{pmatrix} #2 \\ #1 \end{pmatrix}}
+	
+	\newcommand\N{\mathbb{N}}
+	\newcommand\Z{\mathbb{Z}}
+	\newcommand\Q{\mathbb{Q}}
+	\newcommand\R{\mathbb{R}}
+	\newcommand\C{\mathbb{C}}
+	\newcommand\K{\mathbb{K}}
+	\newcommand\Lin{\mathscr{L}}
+	\newcommand\B{\mathscr{B}}
+	\newcommand\D{\mathscr{D}}
+	\newcommand\F{\mathscr{F}}
+	\newcommand\<{\langle}
+	\renewcommand\>{\rangle}
+	\newcommand\Co[1]{\mathscr{C}^{#1}}
+	\newcommand\Perm{\mathfrak{S}}
+	\newcommand\Part{\mathscr{P}}
+	\newcommand\ket[1]{|#1\rangle}
+	\newcommand\bra[1]{\langle #1|}
+	\newcommand\braket[2]{\langle #1| #2\rangle}
+	\newcommand\upmapsto{\text{\rotatebox[origin=c]{90}{$\longmapsto$}}}
+	\newcommand\downmapsto{\text{\rotatebox[origin=c]{-90}{$\longmapsto$}}}
+	\DeclareMathOperator{\Vect}{Vect}
+	\DeclareMathOperator{\Vol}{Vol}
+	\DeclareMathOperator{\Ker}{Ker}
+	\DeclareMathOperator{\Ima}{Im}
+	\DeclareMathOperator{\Card}{card}
+	\DeclareMathOperator{\id}{id}
+	\DeclareMathOperator{\GL}{GL}
+	\DeclareMathOperator{\IGL}{IGL}
+	\DeclareMathOperator{\ISO}{ISO}
+	\DeclareMathOperator{\SO}{SO}
+	\DeclareMathOperator{\SU}{SU}
+	\DeclareMathOperator{\U}{U}
+	\DeclareMathOperator{\Mink}{Mink}
+	\DeclareMathOperator{\Diff}{Diff}
+	\DeclareMathOperator{\grad}{\overrightarrow{\text{grad}}}
+	\DeclareMathOperator{\rot}{\overrightarrow{\text{rot}}}
+	\DeclareMathOperator{\Div}{div}
+	\DeclareMathOperator{\supp}{supp}
+	\DeclareMathOperator{\ad}{ad}
+	\DeclareMathOperator{\Ad}{Ad}
+	\DeclareMathOperator{\Verti}{Vert}
+	\DeclareMathOperator{\Hor}{Hor}
+	\DeclareMathOperator{\Par}{Par}
+	\DeclareMathOperator{\tr}{tr}
+	\DeclareMathOperator{\Sup}{supp}
+
+\fi
+
+\endinput

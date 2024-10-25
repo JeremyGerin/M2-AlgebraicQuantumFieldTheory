@@ -1,0 +1,24 @@
+\appendixchapter{Distributions}
+
+\begin{defi}[Fonctions test]
+Soit $\Omega \subset \R^d$ un ouvert, on note $\mathcal{D}(\Omega)$ l'espace vectoriel des fonctions $\varphi : \Omega \to \C$ lisse à support compact.
+\end{defi}
+
+\begin{defi}[Distribution]
+Une \emph{distribution} T est une forme linéaire sur $\mathcal{D}(\Omega)$ continue au sens suivant: $\forall K\subset \Omega$ compact, $\exists C, k > 0$ tels que $\forall \varphi \in \mathcal{D}(\Omega)$ avec $\Sup(\varphi) \subset K$, 
+$$|(T, \varphi)| \leq C \sum_{\alpha \in \N^d, |\alpha| \leq k} \lVert \partial^\alpha\varphi\rVert_\infty$$ 
+On note $\mathcal{D}'(\Omega)$ l'espace vectoriel des distributions sur 
+\end{defi}
+
+\begin{defi}[Espace de Schwartz]
+On appelle espace de Schwartz l'espace
+$$\mathcal{S}(\R^d) = \{f\in \mathscr{C}^\infty(\R^d) \quad | \quad \forall \alpha, \beta \in \N^d,\quad \lVert x^\alpha \partial^\beta f \rVert_\infty < +\infty  \}$$
+\end{defi}
+
+\begin{defi}[Distribution tempérée]
+Une \emph{distribution tempérée} T est une forme linéaire sur $\mathcal{S}(\R^d)$ continue au sens suivant: $\exists C, k > 0$ tels que $\forall \varphi \in \mathcal{S}(\R^d)$, 
+$$|(T, \varphi)| \leq C \sum_{\alpha, \beta \in \N^d, |\alpha|+|\beta| \leq k} \lVert x^\beta\partial^\alpha\varphi\rVert_\infty$$ 
+On note $\mathcal{S}'(\R^d)$ l'espace vectoriel des distributions tempérées sur $\R^d$.
+\end{defi}
+
+
