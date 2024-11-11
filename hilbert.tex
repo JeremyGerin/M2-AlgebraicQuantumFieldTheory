@@ -1,8 +1,12 @@
-\appendixchapter{Espaces de Hilbert}
+\appendixchapter{Espaces de Hilbert et Théorie spectrale}
+
+\section{Espaces de Hilbert}
+
+\subsection{Définitions et premières propriétés}
 
 \begin{defi}[Espace de Hilbert]
 Soit $\mathcal{H}$ un $\C$-espace vectoriel. \\
-Un \emph{produit scalaire} sur $\mathcal{H}$ est une forme sesquilinéaire, hermitienne et définie positive sur $\mathcal{H}$, c'est à dire une application $<,> : \mathcal{H}\times\mathcal{H} \to \C$ telle que
+Un \emph{produit scalaire} sur $\mathcal{H}$ est une forme sesquilinéaire, hermitienne et définie positive sur $\mathcal{H}$, c'est à dire une application $\<,\> : \mathcal{H}\times\mathcal{H} \to \C$ telle que
 \be
 	\item (linéarité à gauche): 
 	$$\forall x,y,z\in \mathcal{H}, \quad \forall \lambda, \mu \in \C, \quad \<\lambda x + \mu y, z\> = \lambda \< x,z\> + \mu \< y,z\>$$
@@ -16,25 +20,86 @@ Un \emph{espace préhilbertien} est un $\C$-espace vectoriel $\mathcal{H}$ muni 
 Un \emph{espace de Hilbert} est un espace préhilbertien $(\mathcal{H}, \<,\>)$ complet pour la norme associée au produit scalaire.
 \end{defi}
 
-\begin{defi}[Opérateur]
-Soit $\mathcal{H}$ un espace de Hilbert. Un \emph{opérateur} sur $\mathcal{H}$ est la donnée d'un sous-espace vectoriel dense $D(T)$ de $\mathcal{H}$ appelé \emph{domaine} de l'opérateur T et d'une application linéaire $T: D(T) \to \mathcal{H}$.
+\begin{pro}[Inégalité de Cauchy-Schwarz]
+Soit $\mathcal{H}$ un espace de Hilbert. Alors $\forall x,y\in \mathcal{H}$
+$$|\<x,y\>| \leq \rVert x \rVert . \lVert y \rVert$$
+avec égalité si et seulement si $x$ et $y$ sont colinéaires.
+\end{pro}
+
+\begin{defi}[Orthogonalité]
+Soit $\mathcal{H}$ un espace de Hilbert. Deux éléments $x$ et $y$ de $\mathcal{H}$ sont dit \emph{orthogonaux} si $\<x,y\> = 0$ et on note $x\perp y$. \\
+Soit $A\subset \mathcal{H}$ une partie quelconque de $\mathcal{H}$. On appelle \emph{orthogonal} de $A$ le sous-espace vectoriel fermé 
+$$A^\perp = \{x\in \mathcal{H} \quad | \quad \forall y\in A, \<x,y\> = 0 \}$$
 \end{defi}
+
+\subsection{Projection sur un convexe fermé}
+
+\begin{thm}
+Soit $\mathcal{H}$ un espace de Hilbert et $C$ un convexe fermé non vide de $\mathcal{H}$. Alors $\forall x\in \mathcal{H}$, il existe un unique $y\in C$ tel que 
+$$\lVert x-y\rVert = \min_{z\in C} \lVert x-z\rVert$$
+\end{thm}
+
+\begin{coro}
+Soit $\mathcal{H}$ un espace de Hilbert et soit $F$ un sous-espace vectoriel fermé de $\mathcal{H}$. Alors
+$$\mathcal{H} = F \oplus F^\perp$$
+\end{coro}
+
+\begin{coro}
+Soit $\mathcal{H}$ un espace de Hilbert et soit $F$ un sous-espace vectoriel de $\mathcal{H}$. Alors
+$$F \quad \text{est dense dans} \quad \mathcal{H} \iff F^\perp = \{0\}$$
+\end{coro}
+
+\subsection{Théorème de représentation de Riesz-Fréchet}
+
+\begin{defi}[Dual topologique]
+Soit $\mathcal{H}$ un espace de Hilbert, on appelle \emph{dual topologique} et on note $\mathcal{H}^*$ l'espace vectoriel des formes linéaires continues sur $\mathcal{H}$ qu'on muni de la norme d'opérateur, dans ce cas appelée \emph{norme duale} 
+$$\lVert l \rVert = \sup_{x\neq 0} \frac{|l(x)|}{\lVert x\rVert} =  \sup_{\lVert x \rVert \leq 1} \frac{|l(x)|}{\lVert x\rVert} = \sup_{\lVert x \rVert = 1} |l(x)|$$
+\end{defi}
+
+\begin{thm}[de Riesz-Fréchet]
+Soit $\mathcal{H}$ un espace de Hilbert. Alors l'application 
+$$x\in \mathcal{H} \mapsto (y \in \mathcal{H}\mapsto \<y, x\>\in \C)\in \mathcal{H}^*$$
+est une isométrie antilinéaire entre $\mathcal{H}$ et $\mathcal{H}^*$.
+\end{thm}
+
+\subsection{Sommes hilbertiennes et bases hilbertiennes}
+
+\begin{defi}[Somme hilbertienne]
+Soit $(\mathcal{H}_n)_{n\in\N}$ une famille d'espaces de Hilbert. On note et on appelle \emph{somme hilbetienne} des $\mathcal{H}_n$ l'espace vectoriel
+$$\overline{\bigoplus_{n\in \N}} \mathcal{H}_n = \left\{ (x_n)_{n\in \N} \in \prod_{n\in \N} \mathcal{H}_n \quad | \quad \sum_{n\in \N} \lVert x_n \rVert ^2< \infty \right\}$$
+qu'on muni du produit scalaire
+$$\< (x_n)_{n\in \N}, (y_n)_{n\in\N}\> = \sum_{n\in \N} \<x_n, y_n\>$$
+qui en fait un espace de Hilbert.
+\end{defi}
+
+\begin{pro}[Théorème de Parseval]
+Soit $\mathcal{H}$ un espace de Hilbert et soit $(F_n)_{n\in \N}$ une suite de sous-espace vectoriels fermés de $\mathcal{H}$ telle que 
+\be
+	\item les sous-espaces $F_n$ sont deux à deux orthogonaux
+	\item $\displaystyle\bigoplus_{n\in \N} F_n$ est dense dans $\mathcal{H}$
+\ee
+Alors il existe un unique isomorphisme entre $\mathcal{H}$ et $\overline{\bigoplus}_{n\in \N} F_n$ qui sur chaque $F_n$ coïncide avec l'injection canonique de $F_n$ dans $\overline{\bigoplus}_{n\in \N} F_n$.
+\end{pro}
+
+\begin{defi}[Base hilbertienne]
+Soit $\mathcal{H}$ un espace de Hilbert. On appelle \emph{base hilbertienne} toute famille $(e_n)_{n\in \N}$ de vecteurs unitaires de $\mathcal{H}$ telle que 
+$$\mathcal{H} = \overline{\bigoplus_{n\in \N}} \C e_n$$
+\end{defi}
+
+\begin{pro}
+Un espace de Hilbert admet une base hilbertienne si et seulement si il est séparable.
+\end{pro}
+
+\begin{pro}
+Deux espace de Hilbert séparable de dimension infinie sont isomorphes.
+\end{pro}
+
+\subsection{Opérateurs bornés}
 
 \begin{defi}[Opérateur borné]
-On dit qu'un opérateur $(D(T), T)$ sur un espace de Hilbert $\mathcal{H}$ est \emph{borné} si $D(T)=\mathcal{H}$ et si $T:\mathcal{H}\to\mathcal{H}$ est continue. \\
-On note $\mathcal{L}(\mathcal{H})$ l'algèbre normée des opérateurs bornés sur $\mathcal{H}$ pour la norme 
-$$\lVert T \rVert = \sup_{x \neq 0} \frac{\lVert Tx \rVert}{\lVert x\rVert}$$
-\end{defi}
-
-\begin{defi}[Adjoint]
-Soit $\mathcal{H}$ un espace de Hilbert. et soit $(D(T), T)$ un opérateur sur $\mathcal{H}$. On pose 
-$$D(T^*) = \{\varphi \in \mathcal{H} \quad | \quad \exists \eta \in \mathcal{H}, \forall \psi \in D(T), \quad \<T\psi, \phi\> = \<\psi, \eta\>\}$$
-On pose alors $T^*\varphi = \eta$ et on appelle $(D(T^*), T^*)$ l'\emph{adjoint} de $(D(T), T)$.
-\end{defi}
-
-\begin{defi}[Opérateur auto-adjoint]
-On dit qu'un opérateur $(D(T), T)$ sur un espace de Hilbert $\mathcal{H}$ est autoadjoint si
-$$D(T) = D(T^*) \quad \text{et} \quad T = T^*$$
+On appelle \emph{opérateur borné} sur un espace de Hilbert $\mathcal{H}$ une application linéaire continue $T:\mathcal{H}\to\mathcal{H}$. \\
+On note $\mathcal{L}(\mathcal{H})$ l'algèbre normée des opérateurs bornés sur $\mathcal{H}$ pour la norme d'opérateur 
+$$\lVert T \rVert = \sup_{x \neq 0} \frac{\lVert Tx \rVert}{\lVert x\rVert} = \sup_{\lVert x \rVert \leq 1} \frac{\lVert Tx \rVert}{\lVert x\rVert} = \sup_{\lVert x \rVert = 1} \lVert Tx \rVert$$
 \end{defi}
 
 \begin{defi}[Opérateur unitaire]
@@ -43,4 +108,108 @@ $$\forall x \in \mathcal{H}, \quad \lVert Tx \rVert = \lVert x \rVert \quad \tex
 On note $U(\mathcal{H})$ le groupe des opérateurs unitaires sur $\mathcal{H}$
 \end{defi}
 
+\begin{defi}[Opérateur positif]
+Un opérateur borné $T$ est dit positif si
+$$\forall x\in \mathcal{H}, \quad \< x, Tx\> \in \R_+$$
+\end{defi}
+
+\subsection{Adjoint}
+
+\begin{defi}[Adjoint]
+Soit $T\in \mathcal{L}(\mathcal{H})$ un opérateur borné sur un espace de Hilbert $\mathcal{H}$. Il existe un unique opérateur borné $T^*$, qu'on appelle adjoint de $T$ et tel que 
+$$\forall x,y\in \mathcal{H}, \quad \<x, Ty\> = \< T^*x, y\>$$
+\end{defi}
+
+\begin{pro}
+Soit $\mathcal{H}$ un espace de Hilbert. Soient $S,T\in \mathcal{L}(\mathcal{H})$ et soient $\lambda, \mu\in \C$, on a
+\be
+	\item $(T^*)^* = T$
+	\item $(\lambda S + \mu T)^* = \overline\lambda S^* + \overline\mu T^*$
+	\item $(ST)^* = T^*S^*$
+	\item $\lVert T^* \rVert = \lVert T \rVert$
+	\item si $T$ est bijective alors $(T^*)^{-1} = (T^{-1})^*$
+\ee
+\end{pro}
+
+\begin{defi}[Opérateur borné auto-adjoint]
+On dit qu'un opérateur borné $T$ sur un espace de Hilbert $\mathcal{H}$ est auto-adjoint si
+$$T = T^*$$
+\end{defi}
+
+\begin{pro}
+Un opérateur borné positif est auto-adjoint.
+\end{pro}
+
+\subsection{Spectre d'un opérateur borné}
+
+\begin{defi}
+Soit $T\in \mathcal{L}(\mathcal{H})$ un opérateur borné sur un espace de Hilbert $\mathcal{H}$.\\
+
+Une \emph{valeur spectrale} de $T$ est un élément $\lambda \in \C$ tel que $T-\lambda \id$ n'est pas inversible. On appelle \emph{spectre} de $T$, et on note $\Sp(T)$ l'ensemble des valeurs spectrales de $T$. Le \emph{rayon spectral} de $T$ est
+$$\rho(T) = \sup_{\lambda \in \Sp(T)} |\lambda|$$
+
+Une \emph{valeur propre} de T est un élément $\lambda \in \C$ tel que $\Ker(T-\lambda \id) \neq \{0\}$. On note $\Vp(T) \subset \Sp(T)$ l'ensemble des valeurs propres de $T$. \\
+
+On appelle \emph{spectre residuel} de $T$ et on note $\Sp_{\text{res}}(T)$ l'ensemble des $\lambda \in \C$ tel que l'image de $T-\lambda \id$ ne soit pas dense dans $\mathcal{H}$
+.
+\end{defi}
+
+\begin{pro}
+Soit $T\in \mathcal{L}(\mathcal{H})$ un opérateur borné sur un espace de Hilbert $\mathcal{H}$ et soit $\lambda \in \C$. Alors
+\be
+	\item $$\Sp(T+\lambda\id) = \Sp(T) + \lambda$$
+	$$\Vp(T+\lambda\id) = \Vp(T) + \lambda$$
+	$$\Sp_{\text{res}}(T+\lambda\id) = \Sp_{\text{res}}(T) + \lambda$$
+
+	\item si $\lambda \neq 0$ alors 
+	$$\Sp(\lambda T) = \lambda \Sp(T)$$ 
+	$$\Vp(\lambda T) = \lambda \Vp(T)$$ 
+	$$\Sp_{\text{res}}(\lambda T) = \lambda \Sp_{\text{res}}(T)$$ 
+	$$\rho(\lambda T) = |\lambda|\rho(T)$$
+
+	\item si $T$ est inversible alors
+	$$\Sp(T^{-1}) = \Sp(T)^{-1}$$
+\ee
+\end{pro}
+
+\section{Résolution spectrale des opérateurs bornés auto-adjoints}
+
+\begin{defi}[Projecteur orthogonal]
+Un \emph{projecteur orthogonal} est un opérateur borné auto-adjoint $P\in \mathcal{L}(\mathcal{H})$ sur un espace de Hilbert $\mathcal{H}$ tel que $P^2 = P$.
+\end{defi}
+
+\begin{defi}[Résolution de l'identité]
+Soit $\mathcal{H}$ un espace de Hilbert. Une famille $(P_\lambda)_{\lambda\in \R}$ d'opérateurs auto-adjoints de $\mathcal{H}$ est une \emph{résolution de l'identité} si 
+\be
+	\item $P_\lambda P_\mu = P_{\min(\lambda, \mu)}$
+	\item $P_\lambda = 0$ pour $\lambda$ assez petit et $P_\lambda = \id$ pour $\lambda$ assez grand.
+	\item $\forall x\in \mathcal{H}, \quad \displaystyle\lim_{\mu \to \lambda^+} P_\mu = P_\lambda$
+\ee
+\end{defi}
+
+\begin{thm}
+Soit $F:\R \to \R$ une fonction bornée, croissante, continue à droite, nulle sur $]-\infty, m[$, et constante sur $]M, +\infty[$. Alors il existe une unique mesure $\mu$ positive borélienne finie sur $\R$, à support contenu dans $[m, M]$ telle que 
+$$\forall \lambda \in \R, \quad \mu(]-\infty, \lambda]) = F(\lambda)$$
+On note $\mu = dF$
+\end{thm}
+
+\begin{pro}
+Soit $\mathcal{H}$ un espace de Hilbert et soit $(P_\lambda)_{\lambda\in \R}$ une résolution de l'identité. Alors l'application
+$$\lambda \in \R \mapsto \< P_\lambda x, x\>$$
+est nulle au voisinage de $-\infty$, égale à $\lVert x \rVert^2$ au voisinage de $+\infty$, continue à droite et croissante. \\
+Elle définie ainsi une unique mesure $d\<P_\lambda x, x\>$ positive, borélienne finie sur $\R$.
+\end{pro}
+
+\begin{pro}
+Soit $\mathcal{H}$ un espace de Hilbert, soit $(P_\lambda)_{\lambda\in \R}$ une résolution de l'identité et soit une fonction continue $f:\R\to \C$. Alors il existe un unique opérateur borné $T_f$ tel que pour tout $x\in \mathcal{H}$
+$$\<T_fx,x\> = \int_{\lambda\in \Sp(T)}f(\lambda)d\<P_\lambda x,x\>$$
+Et $T_f$ est auto-adjoint si $f$ est à valeur réelles et positif si $f$ est à valeurs positives.
+Formellement on note 
+$$T_f = \int_{\lambda\in \Sp(T)}f(\lambda)dP_\lambda$$
+\end{pro}
+
+\begin{thm}[Résolution spectrale des opérateurs auto-adjoints]
+Soit $\mathcal{H}$ un espace de Hilbert non trivial et soit $T$ un opérateur auto-adjoint borné de $\mathcal{H}$. Alors il existe une unique résolution de l'identité $(P_\lambda)_{\lambda\in \R}$ tel que pour toute fonction $f: \Sp(T) \to \C$ et pour tout $x\in \mathcal{H}$ on a 
+$$\<f(T)x,x\> = \int_{\lambda\in \Sp(T)}f(\lambda)d\<P_\lambda x,x\> $$
+\end{thm}
 

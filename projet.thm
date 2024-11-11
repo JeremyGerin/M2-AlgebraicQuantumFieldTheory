@@ -1,10 +1,37 @@
 \contentsline {defi}{{Définition}{1}{Espace de Hilbert}}{5}{defi.1}%
-\contentsline {defi}{{Définition}{2}{Opérateur}}{5}{defi.2}%
-\contentsline {defi}{{Définition}{3}{Opérateur borné}}{5}{defi.3}%
-\contentsline {defi}{{Définition}{4}{Adjoint}}{6}{defi.4}%
-\contentsline {defi}{{Définition}{5}{Opérateur auto-adjoint}}{6}{defi.5}%
-\contentsline {defi}{{Définition}{6}{Opérateur unitaire}}{6}{defi.6}%
-\contentsline {defi}{{Définition}{7}{Fonctions test}}{7}{defi.7}%
-\contentsline {defi}{{Définition}{8}{Distribution}}{7}{defi.8}%
-\contentsline {defi}{{Définition}{9}{Espace de Schwartz}}{7}{defi.9}%
-\contentsline {defi}{{Définition}{10}{Distribution tempérée}}{7}{defi.10}%
+\contentsline {pro}{{Proposition}{1}{Inégalité de Cauchy-Schwarz}}{5}{pro.1}%
+\contentsline {defi}{{Définition}{2}{Orthogonalité}}{5}{defi.2}%
+\contentsline {thm}{{Théorème}{1}{}}{6}{thm.A.1.1}%
+\contentsline {coro}{{Corollaire}{1}{}}{6}{coro.1}%
+\contentsline {coro}{{Corollaire}{2}{}}{6}{coro.2}%
+\contentsline {defi}{{Définition}{3}{Dual topologique}}{6}{defi.3}%
+\contentsline {thm}{{Théorème}{2}{de Riesz-Fréchet}}{6}{thm.A.1.2}%
+\contentsline {defi}{{Définition}{4}{Somme hilbertienne}}{7}{defi.4}%
+\contentsline {pro}{{Proposition}{2}{Théorème de Parseval}}{7}{pro.2}%
+\contentsline {defi}{{Définition}{5}{Base hilbertienne}}{7}{defi.5}%
+\contentsline {pro}{{Proposition}{3}{}}{7}{pro.3}%
+\contentsline {pro}{{Proposition}{4}{}}{7}{pro.4}%
+\contentsline {defi}{{Définition}{6}{Opérateur borné}}{8}{defi.6}%
+\contentsline {defi}{{Définition}{7}{Opérateur unitaire}}{8}{defi.7}%
+\contentsline {defi}{{Définition}{8}{Opérateur positif}}{8}{defi.8}%
+\contentsline {defi}{{Définition}{9}{Adjoint}}{8}{defi.9}%
+\contentsline {pro}{{Proposition}{5}{}}{8}{pro.5}%
+\contentsline {defi}{{Définition}{10}{Opérateur borné auto-adjoint}}{8}{defi.10}%
+\contentsline {pro}{{Proposition}{6}{}}{8}{pro.6}%
+\contentsline {defi}{{Définition}{11}{}}{9}{defi.11}%
+\contentsline {pro}{{Proposition}{7}{}}{9}{pro.7}%
+\contentsline {defi}{{Définition}{12}{Projecteur orthogonal}}{9}{defi.12}%
+\contentsline {defi}{{Définition}{13}{Résolution de l'identité}}{10}{defi.13}%
+\contentsline {thm}{{Théorème}{3}{}}{10}{thm.A.2.3}%
+\contentsline {pro}{{Proposition}{8}{}}{10}{pro.8}%
+\contentsline {pro}{{Proposition}{9}{}}{10}{pro.9}%
+\contentsline {thm}{{Théorème}{4}{Résolution spectrale des opérateurs auto-adjoints}}{11}{thm.A.2.4}%
+\contentsline {defi}{{Définition}{14}{Fonction test}}{13}{defi.14}%
+\contentsline {pro}{{Proposition}{10}{}}{13}{pro.10}%
+\contentsline {pro}{{Proposition}{11}{}}{13}{pro.11}%
+\contentsline {defi}{{Définition}{15}{Distribution}}{13}{defi.15}%
+\contentsline {pro}{{Proposition}{12}{}}{14}{pro.12}%
+\contentsline {defi}{{Définition}{16}{Espace de Schwartz}}{14}{defi.16}%
+\contentsline {pro}{{Proposition}{13}{}}{14}{pro.13}%
+\contentsline {defi}{{Définition}{17}{Distribution tempérée}}{14}{defi.17}%
+\contentsline {pro}{{Proposition}{14}{}}{14}{pro.14}%

@@ -45,7 +45,7 @@
 	
 	\renewcommand{\thesection}{\Roman{section}}
 	
-	\newcommand\sommaire{\renewcommand{\contentsname}{Sommaire} \setcounter{tocdepth}{4} \tableofcontents}
+	\newcommand\sommaire{\renewcommand{\contentsname}{Sommaire} \setcounter{tocdepth}{2} \tableofcontents}
 	\newcommand\minisommairech{\renewcommand{\mtctitle}{Sommaire}\setcounter{minitocdepth}{4}\minitoc \newpage}
 
 	\newcommand\be{\begin{enumerate}[label=(\roman*)]}
@@ -101,31 +101,11 @@
 	\theoremseparator{: \\ }
 	\newtheorem*{thm}{Théorème}
 	}
-
-	{
-	\theoremstyle{break}
-	\theoremprework{\vspace{1em} \pagebreak[2] \rule{0.7\linewidth}{0.5pt}} 
-	\theorempostwork{\hfill \rule{0.7\linewidth}{0.5pt}\pagebreak[2] \newline} 
-	\theoremheaderfont{\scshape}
-	\theorembodyfont{\normalfont}
-	\theoremseparator{: \\ }
-	\newtheorem*{pcp}{Principe}
-	}
-
-	{
-	\theoremstyle{break}
-	\theoremheaderfont{\scshape}
-	\theoremprework{\pagebreak[2]} 
-	\theorempostwork{\pagebreak[2] } 
-	\theorembodyfont{\normalfont}
-	\theoremseparator{: \\ }
-	\newtheorem*{axi}{Axiome}
-	}
 	
 	{
 	\theoremstyle{break}
-	\theoremprework{\vspace{1em} \pagebreak[2] \rule{0.7\linewidth}{0.5pt}}
-	\theorempostwork{\hfill \rule{0.7\linewidth}{0.5pt}\pagebreak[2] \newline} 
+	\theoremprework{\pagebreak[2]} 
+	\theorempostwork{\pagebreak[2]} 
 	\theoremheaderfont{\scshape}
 	\theorembodyfont{\normalfont}
 	\theoremseparator{: \\ }
@@ -137,41 +117,9 @@
 	\theorembodyfont{\normalfont}
 	\theoremheaderfont{\itshape}
 	\theoremseparator{: \\ }
-	\newtheorem*{rem}{Remarque}
-	}
-
-	{
-	\theoremstyle{break}
-	\theorembodyfont{\normalfont}
-	\theoremheaderfont{\itshape}
-	\theoremseparator{: \\ }
-	\newtheorem*{nota}{Notation}
-	}
-	
-	{
-	\theoremstyle{break}
-	\theorembodyfont{\normalfont}
-	\theoremheaderfont{\itshape}
-	\theoremseparator{: \\ }
 	\newtheorem*{exe}{Exemple}
 	}
-	
-	{
-	\theoremstyle{break}
-	\theorembodyfont{\normalfont}
-	\theoremheaderfont{\itshape}
-	\theoremseparator{: \\ }
-	\newtheorem*{exo}{Exercice}
-	}
-	
-	{
-	\theoremstyle{break}
-	\theorembodyfont{\normalfont}
-	\theoremheaderfont{\itshape}
-	\theoremseparator{ ! \\ }
-	\newtheorem*{att}{Attention}
-	}
-	
+
 	{
 	\theoremstyle{break}
 	\theorembodyfont{\normalfont}
@@ -180,27 +128,6 @@
 	\theoremseparator{: \\ }
 	\newtheorem*{preu}{preuve}
 	}
-	
-	\RequirePackage{xspace}
-	\newcommand\ssi{si et seulement si\xspace}
-	\newcommand\asse{assertions suivantes sont équivalentes\xspace}
-	\newcommand\cad{c'est à dire\xspace}
-	
-	\newcommand\scr[1]{\mathscr{#1}}
-	\newcommand\mcal[1]{\mathcal{#1}}
-
-	\newcommand\Sum{\displaystyle \sum}
-	\newcommand\Frac[2]{\displaystyle \frac{#1}{#2}}
-	\newcommand\Int{\displaystyle \int}
-	\newcommand\Sumd{\displaystyle \bigoplus}
-	\newcommand\Union{\displaystyle \bigcup}
-	\newcommand\DUnion{\displaystyle \bigsqcup}
-	\newcommand\Inter{\displaystyle \bigcap}
-	\newcommand\Prod{\displaystyle \prod}
-	\newcommand\Tens{\displaystyle \bigotimes}
-	\newcommand\privede{\backslash}
-	\newcommand\ieff[2]{[\![#1 \,; #2]\!]}
-	\newcommand\bino[2]{\begin{pmatrix} #2 \\ #1 \end{pmatrix}}
 	
 	\newcommand\N{\mathbb{N}}
 	\newcommand\Z{\mathbb{Z}}
@@ -247,7 +174,8 @@
 	\DeclareMathOperator{\Par}{Par}
 	\DeclareMathOperator{\tr}{tr}
 	\DeclareMathOperator{\Sup}{supp}
-
+	\DeclareMathOperator{\Sp}{Sp}
+	\DeclareMathOperator{\Vp}{Vp}
 \fi
 
 \endinput
