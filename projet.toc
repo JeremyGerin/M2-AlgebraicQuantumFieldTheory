@@ -1,18 +1,22 @@
-\contentsline {chapter}{Annexe A: Espaces de Hilbert et Théorie spectrale}{5}{appendix*.2}%
-\contentsline {section}{\numberline {I}Espaces de Hilbert}{5}{section.A.1}%
-\contentsline {subsection}{\numberline {I.1}Définitions et premières propriétés}{5}{subsection.A.1.1}%
-\contentsline {subsection}{\numberline {I.2}Projection sur un convexe fermé}{6}{subsection.A.1.2}%
-\contentsline {subsection}{\numberline {I.3}Théorème de représentation de Riesz-Fréchet}{6}{subsection.A.1.3}%
-\contentsline {subsection}{\numberline {I.4}Sommes hilbertiennes et bases hilbertiennes}{7}{subsection.A.1.4}%
-\contentsline {subsection}{\numberline {I.5}Opérateurs bornés}{8}{subsection.A.1.5}%
-\contentsline {subsection}{\numberline {I.6}Adjoint}{8}{subsection.A.1.6}%
-\contentsline {subsection}{\numberline {I.7}Spectre d'un opérateur borné}{9}{subsection.A.1.7}%
-\contentsline {section}{\numberline {II}Résolution spectrale des opérateurs bornés auto-adjoints}{9}{section.A.2}%
-\contentsline {chapter}{Annexe B: Théorie des distributions}{13}{appendix*.3}%
-\contentsline {section}{\numberline {I}Fonctions test}{13}{section.B.1}%
-\contentsline {subsubsection}{Convergence dans $\mathcal {D}(\Omega )$:}{13}{subsubsection*.4}%
-\contentsline {section}{\numberline {II}Distributions}{13}{section.B.2}%
-\contentsline {subsubsection}{Convergence dans $\mathcal {D}'(\Omega )$:}{14}{subsubsection*.5}%
-\contentsline {subsubsection}{Dérivations de distribution:}{14}{subsubsection*.6}%
-\contentsline {section}{\numberline {III}Distributions tempérées}{14}{section.B.3}%
+\contentsline {chapter}{Chapter 1: C*-algebras and von Neumann algebras}{5}{chapter*.2}%
+\contentsline {section}{\numberline {I}C*-algebras}{5}{section.1.1}%
+\contentsline {subsection}{\numberline {I.1}Definitions}{5}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {I.2}Representations of C*-algebra}{6}{subsection.1.1.2}%
+\contentsline {subsection}{\numberline {I.3}States}{6}{subsection.1.1.3}%
+\contentsline {subsection}{\numberline {I.4}Gefland-Naimark-Segal construction}{7}{subsection.1.1.4}%
+\contentsline {section}{\numberline {II}Von Neumann algebras}{7}{section.1.2}%
+\contentsline {subsection}{\numberline {II.1}Definitions}{7}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {II.2}Trace}{8}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {II.3}Classification of von Neumann algebras}{8}{subsection.1.2.3}%
+\contentsline {chapter}{Annex A: Hilbert space and Spectral theory}{11}{appendix*.3}%
+\contentsline {section}{\numberline {I}Hilbert space}{11}{section.A.1}%
+\contentsline {subsection}{\numberline {I.1}Définitions et premières propriétés}{11}{subsection.A.1.1}%
+\contentsline {subsection}{\numberline {I.2}Projection sur un convexe fermé}{12}{subsection.A.1.2}%
+\contentsline {subsection}{\numberline {I.3}Théorème de représentation de Riesz-Fréchet}{12}{subsection.A.1.3}%
+\contentsline {subsection}{\numberline {I.4}Sommes hilbertiennes et bases hilbertiennes}{13}{subsection.A.1.4}%
+\contentsline {subsection}{\numberline {I.5}Opérateurs bornés}{14}{subsection.A.1.5}%
+\contentsline {subsection}{\numberline {I.6}Adjoint}{14}{subsection.A.1.6}%
+\contentsline {section}{\numberline {II}Théorie spectrale}{15}{section.A.2}%
+\contentsline {subsection}{\numberline {II.1}Spectre d'un opérateur borné}{15}{subsection.A.2.1}%
+\contentsline {subsection}{\numberline {II.2}Résolution spectrale des opérateurs bornés auto-adjoints}{16}{subsection.A.2.2}%
 \contentsfinish 

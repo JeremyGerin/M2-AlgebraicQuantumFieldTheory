@@ -19,15 +19,21 @@
 
 	\newcommand\appendixchapter[1]{
 	\refstepcounter{chapter}
-	\chapter*{Annexe \thechapter: #1}
-	\addcontentsline{toc}{chapter}{Annexe \thechapter: #1}
+	\chapter*{Annex \thechapter: #1}
+	\addcontentsline{toc}{chapter}{Annex \thechapter: #1}
+	}
+
+	\newcommand\chapitre[1]{
+	\refstepcounter{chapter}
+	\chapter*{Chapter \thechapter: #1}
+	\addcontentsline{toc}{chapter}{Chapter \thechapter: #1}
 	}
 	
 	\RequirePackage{geometry}
 	\geometry{left=3cm, right=3cm, bottom=3cm, top=4cm, headsep=1.5cm}
 	
 	\RequirePackage{titlesec}
-	\titleformat{\chapter}[block]{\centering\huge\bfseries}{\chaptertitlename\ \thechapter :}{10pt}{\Huge}
+	\titleformat{\chapter}[block]{\centering\huge\bfseries}{Chapitre \thechapter :}{10pt}{\Huge}
 	\titlespacing{\chapter}{0pt}{0em}{5em}	
 	\titleformat{\part}[display]{\centering\huge\scshape\bfseries}{Livre \Roman{part}:}{10pt}{\Huge}
 	
@@ -45,8 +51,8 @@
 	
 	\renewcommand{\thesection}{\Roman{section}}
 	
-	\newcommand\sommaire{\renewcommand{\contentsname}{Sommaire} \setcounter{tocdepth}{2} \tableofcontents}
-	\newcommand\minisommairech{\renewcommand{\mtctitle}{Sommaire}\setcounter{minitocdepth}{4}\minitoc \newpage}
+	\newcommand\sommaire{\renewcommand{\contentsname}{Table of contents} \setcounter{tocdepth}{2} \tableofcontents}
+	\newcommand\minisommairech{\renewcommand{\mtctitle}{Table of contents}\setcounter{minitocdepth}{4}\minitoc \newpage}
 
 	\newcommand\be{\begin{enumerate}[label=(\roman*)]}
 	\newcommand\ee{\end{enumerate}}
@@ -69,7 +75,7 @@
 	\theorempostwork{\pagebreak[2] } 
 	\theorembodyfont{\normalfont}
 	\theoremseparator{: \\ }
-	\newtheorem*{defi}{Définition}
+	\newtheorem*{defi}{Definition}
 	}
 	
 	{
@@ -89,7 +95,7 @@
 	\theoremheaderfont{\scshape}
 	\theorembodyfont{\normalfont}
 	\theoremseparator{: \\ }
-	\newtheorem*{lem}{Lemme}
+	\newtheorem*{lem}{Lemma}
 	}
 	
 	{
@@ -99,7 +105,7 @@
 	\theoremheaderfont{\scshape}
 	\theorembodyfont{\normalfont}
 	\theoremseparator{: \\ }
-	\newtheorem*{thm}{Théorème}
+	\newtheorem*{thm}{Theorem}
 	}
 	
 	{
@@ -109,7 +115,7 @@
 	\theoremheaderfont{\scshape}
 	\theorembodyfont{\normalfont}
 	\theoremseparator{: \\ }
-	\newtheorem*{coro}{Corollaire}
+	\newtheorem*{coro}{Corollary}
 	}
 	
 	{
@@ -117,7 +123,7 @@
 	\theorembodyfont{\normalfont}
 	\theoremheaderfont{\itshape}
 	\theoremseparator{: \\ }
-	\newtheorem*{exe}{Exemple}
+	\newtheorem*{exe}{Example}
 	}
 
 	{
@@ -126,7 +132,7 @@
 	\theoremheaderfont{\itshape}
 	\theoremsymbol{\\ \begin{flushright} $\square$\end{flushright}}
 	\theoremseparator{: \\ }
-	\newtheorem*{preu}{preuve}
+	\newtheorem*{preu}{proof}
 	}
 	
 	\newcommand\N{\mathbb{N}}
@@ -153,6 +159,7 @@
 	\DeclareMathOperator{\Vol}{Vol}
 	\DeclareMathOperator{\Ker}{Ker}
 	\DeclareMathOperator{\Ima}{Im}
+	\DeclareMathOperator{\Tr}{Tr}
 	\DeclareMathOperator{\Card}{card}
 	\DeclareMathOperator{\id}{id}
 	\DeclareMathOperator{\GL}{GL}
