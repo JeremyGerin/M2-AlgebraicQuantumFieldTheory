@@ -2,216 +2,231 @@
 
 \section{Hilbert space}
 
-\subsection{Définitions et premières propriétés}
+\subsection{Definitions and first properties}
 
-\begin{defi}[Espace de Hilbert]
-Soit $\mathcal{H}$ un $\C$-espace vectoriel. \\
-Un \emph{produit scalaire} sur $\mathcal{H}$ est une forme sesquilinéaire, hermitienne et définie positive sur $\mathcal{H}$, c'est à dire une application $\<,\> : \mathcal{H}\times\mathcal{H} \to \C$ telle que
+\begin{defi}[Hilbert space]
+Let $\mathcal{H}$ be a complex vector space. \\
+A \emph{scalar product} on $\mathcal{H}$ is a sequilinear form, positively define on $\mathcal{H}$, namely a map $\<,\> : \mathcal{H}\times\mathcal{H} \to \C$ such that
 \be
-	\item (linéarité à gauche): 
+	\item (left linearity): 
 	$$\forall x,y,z\in \mathcal{H}, \quad \forall \lambda, \mu \in \C, \quad \<\lambda x + \mu y, z\> = \lambda \< x,z\> + \mu \< y,z\>$$
-	\item (hermiticité): $\forall x,y\in \mathcal{H}, \quad \<x,y\> = \overline{\<y,x\>}$
-	\item (définie positivité): 
-	$$\forall x\in \mathcal{H}, \quad \<x,x\> \geq 0 \quad \text{et} \quad \<x,x\> = 0 \iff x = 0$$
+	\item (hermiticity): $\forall x,y\in \mathcal{H}, \quad \<x,y\> = \overline{\<y,x\>}$
+	\item (positive-definiteness): 
+	$$\forall x\in \mathcal{H}, \quad \<x,x\> \geq 0 \quad \text{and} \quad \<x,x\> = 0 \iff x = 0$$
 \ee
-La \emph{norme} associé au produit scalaire $\<,\>$ est l'application définie par 
+The \emph{norm} associated to the scalar product $\<,\>$ is the map defined by 
 $$\lVert.\rVert: x\mapsto \sqrt{\<x,x\>}$$
-Un \emph{espace préhilbertien} est un $\C$-espace vectoriel $\mathcal{H}$ muni d'un produit scalaire $\<,\>$. \\
-Un \emph{espace de Hilbert} est un espace préhilbertien $(\mathcal{H}, \<,\>)$ complet pour la norme associée au produit scalaire.
+A \emph{pre-Hilbert space} is a complex vector space $\mathcal{H}$ equipped with a scalar product $\<,\>$. \\
+A \emph{Hilbert space} is a pre-Hilbert space $(\mathcal{H}, \<,\>)$ complete for the norm associated to the scalar product.
 \end{defi}
 
-\begin{pro}[Inégalité de Cauchy-Schwarz]
-Soit $\mathcal{H}$ un espace de Hilbert. Alors $\forall x,y\in \mathcal{H}$
+\begin{pro}[Cauchy-Schwarz inequality]
+Let $\mathcal{H}$ be an Hilbert space. Then $\forall x,y\in \mathcal{H}$
 $$|\<x,y\>| \leq \rVert x \rVert . \lVert y \rVert$$
-avec égalité si et seulement si $x$ et $y$ sont colinéaires.
+with equality if and only if $x$ and $y$ are proportionnal.
 \end{pro}
 
-\begin{defi}[Orthogonalité]
-Soit $\mathcal{H}$ un espace de Hilbert. Deux éléments $x$ et $y$ de $\mathcal{H}$ sont dit \emph{orthogonaux} si $\<x,y\> = 0$ et on note $x\perp y$. \\
-Soit $A\subset \mathcal{H}$ une partie quelconque de $\mathcal{H}$. On appelle \emph{orthogonal} de $A$ le sous-espace vectoriel fermé 
+\begin{defi}[Orthogonality]
+Let $\mathcal{H}$ be an Hilbert space. Two vector $x$ and $y$ of $\mathcal{H}$ are said \emph{orthogonal} if $\<x,y\> = 0$ and it is denoted by $x\perp y$. \\
+Let $A\subset \mathcal{H}$ be an arbitrary subset of $\mathcal{H}$. The \emph{orthogonal} of $A$ is the closed subspace
 $$A^\perp = \{x\in \mathcal{H} \quad | \quad \forall y\in A, \<x,y\> = 0 \}$$
 \end{defi}
 
-\subsection{Projection sur un convexe fermé}
+\subsection{Projection on a closed convex subset}
 
 \begin{thm}
-Soit $\mathcal{H}$ un espace de Hilbert et $C$ un convexe fermé non vide de $\mathcal{H}$. Alors $\forall x\in \mathcal{H}$, il existe un unique $y\in C$ tel que 
+Let $\mathcal{H}$ be an Hilbert space and let $C$ be a non empty closed convex subset of $\mathcal{H}$. Then $\forall x\in \mathcal{H}$, there exist an unique $y\in C$ such that
 $$\lVert x-y\rVert = \min_{z\in C} \lVert x-z\rVert$$
 \end{thm}
 
 \begin{coro}
-Soit $\mathcal{H}$ un espace de Hilbert et soit $F$ un sous-espace vectoriel fermé de $\mathcal{H}$. Alors
+Let $\mathcal{H}$ be an Hilbert space and let $F$ be a closed subspace of $\mathcal{H}$. Then
 $$\mathcal{H} = F \oplus F^\perp$$
 \end{coro}
 
 \begin{coro}
-Soit $\mathcal{H}$ un espace de Hilbert et soit $F$ un sous-espace vectoriel de $\mathcal{H}$. Alors
-$$F \quad \text{est dense dans} \quad \mathcal{H} \iff F^\perp = \{0\}$$
+Let $\mathcal{H}$ be an Hilbert space and let $F$ be a subspace of $\mathcal{H}$. Then
+$$F \quad \text{is dense in} \quad \mathcal{H} \iff F^\perp = \{0\}$$
 \end{coro}
 
-\subsection{Théorème de représentation de Riesz-Fréchet}
+\subsection{Riesz-Fréchet's representation theorem}
 
-\begin{defi}[Dual topologique]
-Soit $\mathcal{H}$ un espace de Hilbert, on appelle \emph{dual topologique} et on note $\mathcal{H}^*$ l'espace vectoriel des formes linéaires continues sur $\mathcal{H}$ qu'on muni de la norme d'opérateur, dans ce cas appelée \emph{norme duale} 
+\begin{defi}[Topological dual]
+Let $\mathcal{H}$ be an Hilbert space. The \emph{topological dual}, denoted by $\mathcal{H}^*$, is the vector space of continuous linear form on $\mathcal{H}$ equipped with the \emph{dual norm} 
 $$\lVert l \rVert = \sup_{x\neq 0} \frac{|l(x)|}{\lVert x\rVert} =  \sup_{\lVert x \rVert \leq 1} \frac{|l(x)|}{\lVert x\rVert} = \sup_{\lVert x \rVert = 1} |l(x)|$$
 \end{defi}
 
-\begin{thm}[de Riesz-Fréchet]
-Soit $\mathcal{H}$ un espace de Hilbert. Alors l'application 
+\begin{thm}[Riesz-Fréchet]
+Let $\mathcal{H}$ be an Hilbert space. Then the map
 $$x\in \mathcal{H} \mapsto (y \in \mathcal{H}\mapsto \<y, x\>\in \C)\in \mathcal{H}^*$$
-est une isométrie antilinéaire entre $\mathcal{H}$ et $\mathcal{H}^*$.
+is an antilinear isometry between $\mathcal{H}$ and $\mathcal{H}^*$.
 \end{thm}
 
-\subsection{Sommes hilbertiennes et bases hilbertiennes}
+\subsection{Hilbertian sum and hilbertian basis}
 
-\begin{defi}[Somme hilbertienne]
-Soit $(\mathcal{H}_n)_{n\in\N}$ une famille d'espaces de Hilbert. On note et on appelle \emph{somme hilbetienne} des $\mathcal{H}_n$ l'espace vectoriel
+\begin{defi}[Hilbertian sum]
+Let $(\mathcal{H}_n)_{n\in\N}$ be a sequence of Hilbert space. The \emph{hilbertian sum} of the $\mathcal{H}_n$ is the vector space 
 $$\overline{\bigoplus_{n\in \N}} \mathcal{H}_n = \left\{ (x_n)_{n\in \N} \in \prod_{n\in \N} \mathcal{H}_n \quad | \quad \sum_{n\in \N} \lVert x_n \rVert ^2< \infty \right\}$$
-qu'on muni du produit scalaire
+equipped with the scalar product
 $$\< (x_n)_{n\in \N}, (y_n)_{n\in\N}\> = \sum_{n\in \N} \<x_n, y_n\>$$
-qui en fait un espace de Hilbert.
+witch make it an Hilbert space.
 \end{defi}
 
-\begin{pro}[Théorème de Parseval]
-Soit $\mathcal{H}$ un espace de Hilbert et soit $(F_n)_{n\in \N}$ une suite de sous-espace vectoriels fermés de $\mathcal{H}$ telle que 
+\begin{pro}[Parseval's theorem]
+Let $\mathcal{H}$ be an Hilbert space and let $(F_n)_{n\in \N}$ be a sequence of closed subspaces of $\mathcal{H}$ such that
 \be
-	\item les sous-espaces $F_n$ sont deux à deux orthogonaux
-	\item $\displaystyle\bigoplus_{n\in \N} F_n$ est dense dans $\mathcal{H}$
+	\item the subspaces $F_n$ are mutually orthogonal
+	\item $\displaystyle\bigoplus_{n\in \N} F_n$ is dense in $\mathcal{H}$
 \ee
-Alors il existe un unique isomorphisme entre $\mathcal{H}$ et $\overline{\bigoplus}_{n\in \N} F_n$ qui sur chaque $F_n$ coïncide avec l'injection canonique de $F_n$ dans $\overline{\bigoplus}_{n\in \N} F_n$.
+Then there existe an unique isomorphism between $\mathcal{H}$ and $\overline{\bigoplus}_{n\in \N} F_n$ such that on each $F_n$ coincide with the canonical injection of $F_n$ in $\overline{\bigoplus}_{n\in \N} F_n$.
 \end{pro}
 
-\begin{defi}[Base hilbertienne]
-Soit $\mathcal{H}$ un espace de Hilbert. On appelle \emph{base hilbertienne} toute famille $(e_n)_{n\in \N}$ de vecteurs unitaires de $\mathcal{H}$ telle que 
+\begin{defi}[hilbertian basis]
+Let $\mathcal{H}$ be an Hilbert space. A \emph{hilbertian basis} is a sequence $(e_n)_{n\in \N}$ of unitary vector of $\mathcal{H}$ such that
 $$\mathcal{H} = \overline{\bigoplus_{n\in \N}} \C e_n$$
 \end{defi}
 
 \begin{pro}
-Un espace de Hilbert admet une base hilbertienne si et seulement si il est séparable.
+An Hilbert space admit an hilbertian basis if and only if it is separable.
 \end{pro}
 
 \begin{pro}
-Deux espace de Hilbert séparable de dimension infinie sont isomorphes.
+Two separable Hilbert spaces are isomorphic.
 \end{pro}
 
-\subsection{Opérateurs bornés}
+\subsection{Hilbertian tensor product}
 
-\begin{defi}[Opérateur borné]
-On appelle \emph{opérateur borné} sur un espace de Hilbert $\mathcal{H}$ une application linéaire continue $T:\mathcal{H}\to\mathcal{H}$. \\
-On note $\mathcal{L}(\mathcal{H})$ l'algèbre normée des opérateurs bornés sur $\mathcal{H}$ pour la norme d'opérateur 
+\begin{defi}
+Let $\mathcal{H}$ and $\mathcal{K}$ be two Hilbert space. The vector space $\mathcal{H}\otimes\mathcal{K}$ has a structure of a pre-Hilbert space with the inner product
+$$\< x_1\otimes y_1, x_2\otimes y_2\> = \< x_1, x_2\>\<y_1, y_2\>$$ 
+The completion of $\mathcal{H}\otimes\mathcal{K}$, denoted by $\mathcal{H}\overline\otimes\mathcal{K}$ is called the \emph{hilbertian tensor product} of $\mathcal{H}$ and $\mathcal{K}$.
+\end{defi}
+
+\subsection{Hilbertian integral}
+
+\begin{defi}[Field of Hilbert space]
+Let $(X, \mathcal{B}, \mu)$ be a measure space. \\
+A \emph{field of Hilbert space} on $X$ is a familly of Hilbert space $(\mathcal{H}_x)_{x\in X}$. \\
+A \emph{vector field} on $X$ is an element of the complex vector space (for the pointwise laws).
+$$\mathcal{F}=\quotient{\left (\prod_{x\in X} \mathcal{H}_x \right)}{\sim}$$
+where the equivalence relation $\sim$ is the equality of vector field $\mu$-almost everywhere.
+\end{defi}
+
+\begin{defi}[Hilbertian integral]
+Let $(X, \mathcal{B}, \mu)$ be a measure space and let $(\mathcal{H}_x)_{x\in X}$ be a field of Hilbert space. The \emph{hilbertian integral} of the $\mathcal{H}_x$ is the space
+$$\int^\oplus_X \mathcal{H}_xd\mu(x)\subset \mathcal{F}$$
+of vector fields $v\in \mathcal{F}$ such that the map $x\mapsto \lVert v(x)\rVert \in L^2(X,\mathcal{B}, \mu)$. \\
+Equipped with the scalar product
+$$\<u, v\> = \int_X \<u(x), v(x)\>d\mu(x)$$
+the hilbertian integral is an Hilbert space.
+\end{defi}
+
+
+\subsection{Bounded operators}
+
+\begin{defi}[Bounded operator]
+A \emph{bounded operator} on an Hilbert space $\mathcal{H}$ is a continuous linear map $T:\mathcal{H}\to\mathcal{H}$. \\   
+The normed algebra of bounded operator on $\mathcal{H}$ are denoted by $\mathcal{L}(\mathcal{H})$ with the operator norm
 $$\lVert T \rVert = \sup_{x \neq 0} \frac{\lVert Tx \rVert}{\lVert x\rVert} = \sup_{\lVert x \rVert \leq 1} \frac{\lVert Tx \rVert}{\lVert x\rVert} = \sup_{\lVert x \rVert = 1} \lVert Tx \rVert$$
 \end{defi}
 
-\begin{defi}[Opérateur unitaire]
-Un opérateur borné $T$ est dit unitaire si 
+\begin{defi}[Unitary operator]
+A bounded operator $T$ is \emph{unitary} if
 $$\forall x \in \mathcal{H}, \quad \lVert Tx \rVert = \lVert x \rVert \quad \text{et} \quad T(\mathcal{H}) = \mathcal{H}$$
-On note $U(\mathcal{H})$ le groupe des opérateurs unitaires sur $\mathcal{H}$
+The group of unitary operator on $\mathcal{H}$ are denoted by $\mathcal{U}(\mathcal{H})$.
 \end{defi}
 
-\begin{defi}[Opérateur positif]
-Un opérateur borné $T$ est dit positif si
+\begin{defi}[Positive operator]
+A bounded operator $T$ is \emph{positive} if 
 $$\forall x\in \mathcal{H}, \quad \< x, Tx\> \in \R_+$$
 \end{defi}
 
 \subsection{Adjoint}
 
 \begin{defi}[Adjoint]
-Soit $T\in \mathcal{L}(\mathcal{H})$ un opérateur borné sur un espace de Hilbert $\mathcal{H}$. Il existe un unique opérateur borné $T^*$, qu'on appelle adjoint de $T$ et tel que 
+Let $T\in \mathcal{L}(\mathcal{H})$ be a bounded operator on an Hilbert space $\mathcal{H}$. There exist an unique bounded operator $T^*$, named \emph{adjoint} of $T$ and such that 
 $$\forall x,y\in \mathcal{H}, \quad \<x, Ty\> = \< T^*x, y\>$$
 \end{defi}
 
 \begin{pro}
-Soit $\mathcal{H}$ un espace de Hilbert. Soient $S,T\in \mathcal{L}(\mathcal{H})$ et soient $\lambda, \mu\in \C$, on a
+Let $\mathcal{H}$ be an Hilbert space. Let $S,T\in \mathcal{L}(\mathcal{H})$ and let $\lambda, \mu\in \C$, then
 \be
 	\item $(T^*)^* = T$
 	\item $(\lambda S + \mu T)^* = \overline\lambda S^* + \overline\mu T^*$
 	\item $(ST)^* = T^*S^*$
 	\item $\lVert T^* \rVert = \lVert T \rVert$
-	\item si $T$ est bijective alors $(T^*)^{-1} = (T^{-1})^*$
+	\item if $T$ is bijective then $(T^*)^{-1} = (T^{-1})^*$
 \ee
 \end{pro}
 
-\begin{defi}[Opérateur borné auto-adjoint]
-On dit qu'un opérateur borné $T$ sur un espace de Hilbert $\mathcal{H}$ est auto-adjoint si
+\begin{defi}[bounded auto-adjoint operator]
+A bounded operator $T$ on an Hilbert space $\mathcal{H}$ is \emph{auto-adjoint} if 
 $$T = T^*$$
 \end{defi}
 
 \begin{pro}
-Un opérateur borné positif est auto-adjoint.
+A positive bounded operator is auto-adjoint.
 \end{pro}
 
-\section{Théorie spectrale}
+\section{Spectral theory}
 
-\subsection{Spectre d'un opérateur borné}
+\subsection{Spectrum of a bounded operator}
 
 \begin{defi}
-Soit $T\in \mathcal{L}(\mathcal{H})$ un opérateur borné sur un espace de Hilbert $\mathcal{H}$.\\
-
-Une \emph{valeur spectrale} de $T$ est un élément $\lambda \in \C$ tel que $T-\lambda \id$ n'est pas inversible. On appelle \emph{spectre} de $T$, et on note $\Sp(T)$ l'ensemble des valeurs spectrales de $T$. Le \emph{rayon spectral} de $T$ est
-$$\rho(T) = \sup_{\lambda \in \Sp(T)} |\lambda|$$
-
-Une \emph{valeur propre} de T est un élément $\lambda \in \C$ tel que $\Ker(T-\lambda \id) \neq \{0\}$. On note $\Vp(T) \subset \Sp(T)$ l'ensemble des valeurs propres de $T$. \\
-
-On appelle \emph{spectre residuel} de $T$ et on note $\Sp_{\text{res}}(T)$ l'ensemble des $\lambda \in \C$ tel que l'image de $T-\lambda \id$ ne soit pas dense dans $\mathcal{H}$
-.
+Let $T\in \mathcal{L}(\mathcal{H})$ be a bounded operator on an Hilbert space $\mathcal{H}$.The \emph{spectrum} of $T$, denoted by $\Sp(T)$, is the set of $\lambda \in \C$ such that $T-\lambda \id$ is not bijective. 
 \end{defi}
 
 \begin{pro}
 Soit $T\in \mathcal{L}(\mathcal{H})$ un opérateur borné sur un espace de Hilbert $\mathcal{H}$ et soit $\lambda \in \C$. Alors
 \be
 	\item $$\Sp(T+\lambda\id) = \Sp(T) + \lambda$$
-	$$\Vp(T+\lambda\id) = \Vp(T) + \lambda$$
-	$$\Sp_{\text{res}}(T+\lambda\id) = \Sp_{\text{res}}(T) + \lambda$$
 
-	\item si $\lambda \neq 0$ alors 
+	\item if $\lambda \neq 0$ then 
 	$$\Sp(\lambda T) = \lambda \Sp(T)$$ 
-	$$\Vp(\lambda T) = \lambda \Vp(T)$$ 
-	$$\Sp_{\text{res}}(\lambda T) = \lambda \Sp_{\text{res}}(T)$$ 
-	$$\rho(\lambda T) = |\lambda|\rho(T)$$
 
-	\item si $T$ est inversible alors
+	\item if $T$ is bijective then
 	$$\Sp(T^{-1}) = \Sp(T)^{-1}$$
 \ee
 \end{pro}
 
-\subsection{Résolution spectrale des opérateurs bornés auto-adjoints}
+\subsection{Spectral resolution of bounded auto-adjoint operator}
 
-\begin{defi}[Projecteur orthogonal]
-Un \emph{projecteur orthogonal} est un opérateur borné auto-adjoint $P\in \mathcal{L}(\mathcal{H})$ sur un espace de Hilbert $\mathcal{H}$ tel que $P^2 = P$.
+\begin{defi}[Orthogonal projector]
+An \emph{orthogonal projector} is a bounded auto-adjoint operator $P\in \mathcal{L}(\mathcal{H})$ on an Hilbert space $\mathcal{H}$ such that $P^2 = P$.
 \end{defi}
 
-\begin{defi}[Résolution de l'identité]
-Soit $\mathcal{H}$ un espace de Hilbert. Une famille $(P_\lambda)_{\lambda\in \R}$ d'opérateurs auto-adjoints de $\mathcal{H}$ est une \emph{résolution de l'identité} si 
+\begin{defi}[Resolution of the identity]
+Let $\mathcal{H}$ be an Hilbert space. A familly $(P_\lambda)_{\lambda\in \R}$ of bounded auto-adjoint operators of $\mathcal{H}$ is a \emph{resolution of the identity} if 
 \be
 	\item $P_\lambda P_\mu = P_{\min(\lambda, \mu)}$
-	\item $P_\lambda = 0$ pour $\lambda$ assez petit et $P_\lambda = \id$ pour $\lambda$ assez grand.
+	\item $P_\lambda = 0$ for $\lambda$ small enough and $P_\lambda = \id$ for $\lambda$ big enough.
 	\item $\forall x\in \mathcal{H}, \quad \displaystyle\lim_{\mu \to \lambda^+} P_\mu = P_\lambda$
 \ee
 \end{defi}
 
 \begin{thm}
-Soit $F:\R \to \R$ une fonction bornée, croissante, continue à droite, nulle sur $]-\infty, m[$, et constante sur $]M, +\infty[$. Alors il existe une unique mesure $\mu$ positive borélienne finie sur $\R$, à support contenu dans $[m, M]$ telle que 
+Let $F:\R \to \R$ be a bounded, increasing, right continuous map, vanishing on $]-\infty, m[$, and constant on $]M, +\infty[$. Then, there exist an unique borelian measure $\mu$, finite on $\R$, with support in $[m, M]$ such that
 $$\forall \lambda \in \R, \quad \mu(]-\infty, \lambda]) = F(\lambda)$$
-On note $\mu = dF$
+We denote $\mu = dF$
 \end{thm}
 
 \begin{pro}
-Soit $\mathcal{H}$ un espace de Hilbert et soit $(P_\lambda)_{\lambda\in \R}$ une résolution de l'identité. Alors l'application
+Let $\mathcal{H}$ be an Hilbert space and let $(P_\lambda)_{\lambda\in \R}$ be a resolution of the identity. Then the map
 $$\lambda \in \R \mapsto \< P_\lambda x, x\>$$
-est nulle au voisinage de $-\infty$, égale à $\lVert x \rVert^2$ au voisinage de $+\infty$, continue à droite et croissante. \\
-Elle définie ainsi une unique mesure $d\<P_\lambda x, x\>$ positive, borélienne finie sur $\R$.
+is vanishing near $-\infty$, is equal to $\lVert x \rVert^2$ near $+\infty$, is right continuous and is increasing. \\
+Then it defines an unique finite borelian measure $d\<P_\lambda x, x\>$ on $\R$.
 \end{pro}
 
 \begin{pro}
-Soit $\mathcal{H}$ un espace de Hilbert, soit $(P_\lambda)_{\lambda\in \R}$ une résolution de l'identité et soit une fonction continue $f:\R\to \C$. Alors il existe un unique opérateur borné $T_f$ tel que pour tout $x\in \mathcal{H}$
+Let $\mathcal{H}$ be an Hilbert space, let $(P_\lambda)_{\lambda\in \R}$ be a resolution of the identity and let $f:\R\to \C$ be a continuous map. Then there exist an unique bounded operator $T_f$ such that for all $x\in \mathcal{H}$
 $$\<T_fx,x\> = \int_{\lambda\in \Sp(T)}f(\lambda)d\<P_\lambda x,x\>$$
-Et $T_f$ est auto-adjoint si $f$ est à valeur réelles et positif si $f$ est à valeurs positives.
-Formellement on note 
+And $T_f$ is auto-adjoint if $f$ is real valued and $T_f$ is positive $f$ is positive.
+Formally we denote 
 $$T_f = \int_{\lambda\in \Sp(T)}f(\lambda)dP_\lambda$$
 \end{pro}
 
-\begin{thm}[Résolution spectrale des opérateurs auto-adjoints]
-Soit $\mathcal{H}$ un espace de Hilbert non trivial et soit $T$ un opérateur auto-adjoint borné de $\mathcal{H}$. Alors il existe une unique résolution de l'identité $(P_\lambda)_{\lambda\in \R}$ tel que pour toute fonction $f: \Sp(T) \to \C$ et pour tout $x\in \mathcal{H}$ on a 
+\begin{thm}[Spectral resolution of auto-adjoint operator]
+Let $\mathcal{H}$ be a non-trivial Hilbert space and let $T$ be a bounded auto-adjoint operator $\mathcal{H}$. Then there exist an unique resolution of the identity $(P_\lambda)_{\lambda\in \R}$ such that for all continuous map $f: \Sp(T) \to \C$ and for all $x\in \mathcal{H}$ 
 $$\<f(T)x,x\> = \int_{\lambda\in \Sp(T)}f(\lambda)d\<P_\lambda x,x\> $$
 \end{thm}
 

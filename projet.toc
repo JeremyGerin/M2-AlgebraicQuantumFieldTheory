@@ -6,17 +6,22 @@
 \contentsline {subsection}{\numberline {I.4}Gefland-Naimark-Segal construction}{7}{subsection.1.1.4}%
 \contentsline {section}{\numberline {II}Von Neumann algebras}{7}{section.1.2}%
 \contentsline {subsection}{\numberline {II.1}Definitions}{7}{subsection.1.2.1}%
-\contentsline {subsection}{\numberline {II.2}Trace}{8}{subsection.1.2.2}%
-\contentsline {subsection}{\numberline {II.3}Classification of von Neumann algebras}{8}{subsection.1.2.3}%
-\contentsline {chapter}{Annex A: Hilbert space and Spectral theory}{11}{appendix*.3}%
+\contentsline {subsection}{\numberline {II.2}Trace}{9}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {II.3}Classification of von Neumann algebras}{9}{subsection.1.2.3}%
+\contentsline {subsection}{\numberline {II.4}Examples of von Neumann algebras}{10}{subsection.1.2.4}%
+\contentsline {subsubsection}{Type $I$:}{10}{subsubsection*.3}%
+\contentsline {subsubsection}{Type $II_1$:}{10}{subsubsection*.4}%
+\contentsline {chapter}{Annex A: Hilbert space and Spectral theory}{11}{appendix*.5}%
 \contentsline {section}{\numberline {I}Hilbert space}{11}{section.A.1}%
-\contentsline {subsection}{\numberline {I.1}Définitions et premières propriétés}{11}{subsection.A.1.1}%
-\contentsline {subsection}{\numberline {I.2}Projection sur un convexe fermé}{12}{subsection.A.1.2}%
-\contentsline {subsection}{\numberline {I.3}Théorème de représentation de Riesz-Fréchet}{12}{subsection.A.1.3}%
-\contentsline {subsection}{\numberline {I.4}Sommes hilbertiennes et bases hilbertiennes}{13}{subsection.A.1.4}%
-\contentsline {subsection}{\numberline {I.5}Opérateurs bornés}{14}{subsection.A.1.5}%
-\contentsline {subsection}{\numberline {I.6}Adjoint}{14}{subsection.A.1.6}%
-\contentsline {section}{\numberline {II}Théorie spectrale}{15}{section.A.2}%
-\contentsline {subsection}{\numberline {II.1}Spectre d'un opérateur borné}{15}{subsection.A.2.1}%
-\contentsline {subsection}{\numberline {II.2}Résolution spectrale des opérateurs bornés auto-adjoints}{16}{subsection.A.2.2}%
+\contentsline {subsection}{\numberline {I.1}Definitions and first properties}{11}{subsection.A.1.1}%
+\contentsline {subsection}{\numberline {I.2}Projection on a closed convex subset}{12}{subsection.A.1.2}%
+\contentsline {subsection}{\numberline {I.3}Riesz-Fréchet's representation theorem}{12}{subsection.A.1.3}%
+\contentsline {subsection}{\numberline {I.4}Hilbertian sum and hilbertian basis}{13}{subsection.A.1.4}%
+\contentsline {subsection}{\numberline {I.5}Hilbertian tensor product}{14}{subsection.A.1.5}%
+\contentsline {subsection}{\numberline {I.6}Hilbertian integral}{14}{subsection.A.1.6}%
+\contentsline {subsection}{\numberline {I.7}Bounded operators}{14}{subsection.A.1.7}%
+\contentsline {subsection}{\numberline {I.8}Adjoint}{15}{subsection.A.1.8}%
+\contentsline {section}{\numberline {II}Spectral theory}{16}{section.A.2}%
+\contentsline {subsection}{\numberline {II.1}Spectrum of a bounded operator}{16}{subsection.A.2.1}%
+\contentsline {subsection}{\numberline {II.2}Spectral resolution of bounded auto-adjoint operator}{16}{subsection.A.2.2}%
 \contentsfinish 

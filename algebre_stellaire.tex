@@ -5,7 +5,7 @@
 \subsection{Definitions}
 
 \begin{defi}[C*-algebras]
-A \emph{C*-algebras} is a complex algebra $A$ equipped with a norm $\lVert . \rVert$ and a involutive map $u \mapsto u^*$ called adjunction such that $\forall u,v\in A$, $\forall \lambda, \mu \in \C$
+A \emph{C*-algebras} is a complex algebra $\mathcal{A}$ equipped with a norm $\lVert . \rVert$ and a involutive map $u \mapsto u^*$ called adjunction such that $\forall u,v\in \mathcal{A}$, $\forall \lambda, \mu \in \C$
 \be
 	\item $(u^*)^* = u$
 	\item $(\lambda u + \mu v)^* = \overline{\lambda}u^* + \overline{\mu}v^*$
@@ -13,7 +13,7 @@ A \emph{C*-algebras} is a complex algebra $A$ equipped with a norm $\lVert . \rV
 	\item $\lVert uv \rVert \leq \lVert u\rVert.\lVert v\rVert$
 	\item $\lVert u^* \rVert = \lVert u\rVert$
 	\item $\lVert uu^* \rVert = \lVert u \rVert^2$
-	\item A is complete for $\lVert .\rVert$
+	\item $\mathcal{A}$ is complete for $\lVert .\rVert$
 \ee
 \end{defi}
 
@@ -22,11 +22,11 @@ Let $\mathcal{H}$ be an Hilbert space, then $\mathcal{L}(\mathcal{H})$ is a C*-a
 \end{exe}
 
 \begin{defi}[Morphism]
-A \emph{morphism of C*-algebras} is a continuous morphism of algebras $\varphi: A \to B$ such that $\varphi(u^*) = \varphi(u)^*$, $\forall u\in A$.
+A \emph{morphism of C*-algebras} is a continuous morphism of algebras $\varphi: \mathcal{A} \to \mathcal{B}$ such that $\varphi(u^*) = \varphi(u)^*$, $\forall u\in \mathcal{A}$.
 \end{defi}
 
 \begin{defi}[C*-subalgebra]
-Let $A$ be a C*-algebra. A \emph{C*-subalgebra} $B$ of $A$ is a subalgebra $A$ closed and stable under adjunction.
+Let $\mathcal{A}$ be a C*-algebra. A \emph{C*-subalgebra} $\mathcal{B}$ of $\mathcal{A}$ is a subalgebra of $\mathcal{A}$ closed and stable under adjunction.
 \end{defi}
 
 \begin{defi}[Concrete C*-algebra]
@@ -36,67 +36,67 @@ Let $\mathcal{H}$ be an Hilbert space. A \emph{concrete C*-algebra} is a C*-suba
 \subsection{Representations of C*-algebra}
 
 \begin{defi}[Representation]
-Let $A$ be a C*-algebra. A \emph{representation} of $A$ is the data $(\mathcal{H}, \varphi)$ of an Hilbert space $\mathcal{H}$ and a morphism of C*-algebras $\varphi: A \to \mathcal{L}(\mathcal{H})$.
+Let $\mathcal{A}$ be a C*-algebra. A \emph{representation} of $\mathcal{A}$ is the data $(\mathcal{H}, \varphi)$ of an Hilbert space $\mathcal{H}$ and a morphism of C*-algebras $\varphi: \mathcal{A} \to \mathcal{L}(\mathcal{H})$.
 \end{defi}
 
 \begin{defi}[hilbertian sum representation]
-Let $A$ be a C*-algebra and let $(\mathcal{H}_n, \varphi_n)_{n\in\N}$ be some representations of $A$, the \emph{hilbertian sum representation} of $(\mathcal{H}_n, \varphi_n)_{n\in\N}$ is the representation
-$$\oplus_n \varphi_n : A \to \bigoplus_{n\in \N} \mathcal{H}_n$$
+Let $\mathcal{A}$ be a C*-algebra and let $(\mathcal{H}_n, \varphi_n)_{n\in\N}$ be some representations of $\mathcal{A}$, the \emph{hilbertian sum representation} of $(\mathcal{H}_n, \varphi_n)_{n\in\N}$ is the representation
+$$\oplus_n \varphi_n : \mathcal{A} \to \bigoplus_{n\in \N} \mathcal{H}_n$$
 define by
 $$\oplus_n \varphi_n(u).\sum_{n\in \N}x_n = \sum_{n\in\N} \varphi_n(u)x_n$$
 \end{defi}
 
 \begin{defi}[Irreducible representation]
-Let $A$ be a C*-algebra and let $(\mathcal{H}, \varphi)$ be a representation of $A$. A \emph{invariant subspace} for the representation $(\mathcal{H}, \varphi)$ is an Hilbert subspace $\mathcal{K}$ of $\mathcal{H}$ such that 
-$$\forall u \in A, \quad \varphi(u)\mathcal{K} \subset \mathcal{K}$$
-A representation of $A$ is called \emph{irreductible} if its only invariant subspaces are $\{0\}$ and $\mathcal{H}$.
+Let $\mathcal{A}$ be a C*-algebra and let $(\mathcal{H}, \varphi)$ be a representation of $\mathcal{A}$. A \emph{invariant subspace} for the representation $(\mathcal{H}, \varphi)$ is an Hilbert subspace $\mathcal{K}$ of $\mathcal{H}$ such that 
+$$\forall u \in \mathcal{A}, \quad \varphi(u)\mathcal{K} \subset \mathcal{K}$$
+A representation of $\mathcal{A}$ is called \emph{irreductible} if its only invariant subspaces are $\{0\}$ and $\mathcal{H}$.
 \end{defi}
 
 \begin{defi}
-Let $A$ be a C*-algebra and let $(\mathcal{H}, \varphi)$ be a representation of $A$. $\phi$ is said to be \emph{non-degenerated} if 
-$$\forall u \in A, \varphi(u)x = 0 \implies x = 0$$
+Let $\mathcal{A}$ be a C*-algebra and let $(\mathcal{H}, \varphi)$ be a representation of $\mathcal{A}$. $\phi$ is said to be \emph{non-degenerated} if 
+$$\forall u \in \mathcal{A}, \varphi(u)x = 0 \implies x = 0$$
 \end{defi}
 
 \subsection{States}
 
 \begin{defi}[State]
-Let $A$ be a C*-algebra. A \emph{state} is a linear form $f$ on $A$ such that
+Let $\mathcal{A}$ be a C*-algebra. A \emph{state} is a linear form $f$ on $\mathcal{A}$ such that
 \be
-	\item $\forall u\in A, \quad f(u^*u) \geq 0$
-	\item $f(1_A) = 1$
+	\item $\forall u\in \mathcal{A}, \quad f(u^*u) \geq 0$
+	\item $f(1_\mathcal{A}) = 1$
 \ee
 \end{defi}
 
 \begin{pro}
-The set of state over a C*-algebra $A$ is a convex state.
+The set of state over a C*-algebra $\mathcal{A}$ is a convex state.
 \end{pro}
 
 \begin{defi}[Pure state]
-A \emph{pure state} is an extremal point of the convex set of state over $A$.
+A \emph{pure state} is an extremal point of the convex set of state over $\mathcal{A}$.
 \end{defi}
 
 \begin{pro}[Cauchy-Schwarz inequality]
-Let $A$ be a C*-algebra and let $f$ be a state over $A$. Then $\forall u,v\in A$
+Let $\mathcal{A}$ be a C*-algebra and let $f$ be a state over $\mathcal{A}$. Then $\forall u,v\in \mathcal{A}$
 $$|f(u^*v)|^2 \leq f(u^*u)f(v^*v)$$
 \end{pro}
 
 \subsection{Gefland-Naimark-Segal construction}
 
 \begin{thm}[Gefland-Naimark-Segal construction]
-Let $A$ be a C*-algebra and let $f$ be a state over $A$. There exists a representation $(\mathcal{H}_f, \varphi_f)$ and a unitary vector $\Omega \in \mathcal{H}_f$, unique up to equivalence of representation, such that
+Let $\mathcal{A}$ be a C*-algebra and let $f$ be a state over $\mathcal{A}$. There exists a representation $(\mathcal{H}_f, \varphi_f)$ and a unitary vector $\Omega \in \mathcal{H}_f$, unique up to equivalence of representation, such that
 \be
-	\item $\forall u\in A, \quad f(u) = \<\Omega, \varphi_f(u)\Omega\>$
-	\item $\{\varphi_f(u)\Omega \quad | \quad \forall u\in A\}$ is dense in $\mathcal{H}_f$
+	\item $\forall u\in \mathcal{A}, \quad f(u) = \<\Omega, \varphi_f(u)\Omega\>$
+	\item $\{\varphi_f(u)\Omega \quad | \quad \forall u\in \mathcal{A}\}$ is dense in $\mathcal{H}_f$
 \ee
 \end{thm}
 
 \begin{pro}
-Let $A$ be a C*-algebra and let $f$ be a state over $A$. Let $(\mathcal{H}_f, \varphi_f)$ be the representation given by the Gefland-Naimark-Segal construction. Then the following conditions are equivalent:
+Let $\mathcal{A}$ be a C*-algebra and let $f$ be a state over $\mathcal{A}$. Let $(\mathcal{H}_f, \varphi_f)$ be the representation given by the Gefland-Naimark-Segal construction. Then the following conditions are equivalent:
 \be
 	\item $f$ is a pure state.
 	\item the representation $\varphi_f$ is irreducible.
-	\item $\{T\in \mathcal{L}(\mathcal{H}_f) \quad | \quad \forall u \in A, [T, \varphi_f(u)] = 0\} = \C \id$
-	\item if $x,y\in \mathcal{H}_f$ are such that $\forall u\in A$, $\<x,\varphi_f(u)x\> = \<y,\varphi_f(u)y\>$ then $x$ and $y$ are proportionnal.
+	\item $\{T\in \mathcal{L}(\mathcal{H}_f) \quad | \quad \forall u \in \mathcal{A}, T\varphi_f(u) = \varphi_f(u)T\} = \C \id$
+	\item if $x,y\in \mathcal{H}_f$ are such that $\forall u\in \mathcal{A}$, $\<x,\varphi_f(u)x\> = \<y,\varphi_f(u)y\>$ then $x$ and $y$ are proportionnal.
 \ee
 \end{pro}
 
@@ -106,59 +106,108 @@ Let $A$ be a C*-algebra and let $f$ be a state over $A$. Let $(\mathcal{H}_f, \v
 
  \begin{defi}[Commutant and bicommutant]
 Let $\mathcal{H}$ be an Hilbert space and let $X$ be an arbitrary subset of $\mathcal{L}(\mathcal{H})$, the \emph{commutant} of $X$ is the set
-$$X' = \{u\in \mathcal{L}(\mathcal{H}) \quad| \quad \forall x\in X, [u,x] = 0\}$$
+$$X' = \{u\in \mathcal{L}(\mathcal{H}) \quad| \quad \forall x\in X, xu=ux\}$$
 The \emph{bicommutant} of $X$ is the set $X'' = (X')'$.
 \end{defi}
 
 \begin{defi}[von Neumann algebra]
-Let $\mathcal{H}$ be an Hilbert space. A \emph{von Neumann algebra} is a C*-subalgebra $A$ of $\mathcal{L}(\mathcal{H})$ such that $A''=A$.
+Let $\mathcal{H}$ be an Hilbert space. A \emph{von Neumann algebra} is a C*-subalgebra $\mathcal{A}$ of $\mathcal{L}(\mathcal{H})$ such that $\mathcal{A}''=\mathcal{A}$.
 \end{defi}
 
 \begin{defi}[Center]
-Let $A$ be an algebra. The \emph{center} of $A$ is the set
-$$Z(A) = \{u\in A \quad | \quad\forall v\in A, [u,v]= 0\}$$
+Let $\mathcal{A}$ be an algebra. The \emph{center} of $\mathcal{A}$ is the set
+$$\mathcal{Z}(\mathcal{A}) = \{u\in \mathcal{A} \quad | \quad\forall v\in \mathcal{A}, uv=vu\}$$
 \end{defi}
 
 \begin{defi}[Factor]
-A \emph{factor} is a von Neumann algebra such that
-$$Z(A) = \C1_A$$
+A \emph{factor} is a von Neumann algebra $\mathcal{A}$ such that
+$$\mathcal{Z}(\mathcal{A}) = \C1_\mathcal{A}$$
+\end{defi}
+
+\begin{pro}
+Let $\mathcal{A}\subset \mathcal{L}(\mathcal{H})$ be a von Neumann algebra, then $\mathcal{A}'$ is a von Neumann algebra.
+\end{pro}
+
+\begin{pro}
+Let $\mathcal{H}$ be an Hilbert space and let $(\mathcal{A}_i)_{i\in I}$ be a familly of von Neumann algebras in $\mathcal{L}(\mathcal{H})$. Then 
+$$\bigcap_{i\in I} \mathcal{A}_i$$
+is a von Neumann algebra.
+\end{pro}
+
+\begin{defi}
+Let $\mathcal{H}$ be an Hilbert space and $X$ an arbitray subset of $\mathcal{L}(\mathcal{H})$. The \emph{von Neumann algebra generated by $X$}, denoted by $\<X\>$ is the smallest von Neumann algebra containing $X$:
+$$\<X\> = \bigcap_{\mathcal{A}\supset X}\mathcal{A}$$
+\end{defi}
+
+\begin{pro}
+Let $\mathcal{A}\subset\mathcal{L}(\mathcal{H})$ be a von Neumann algebra, and let $p\in \mathcal{A}$ a projector and write $\mathcal{K} = \Ima p$. For $u\in \mathcal{A}$ let's denote by $u_p$ the restriction of $pu$ on $\mathcal{K}$ and write $\mathcal{A}_p = \{u_p | u\in \mathcal{A}\}$.\\
+Then $\mathcal{A}_p$ and $(\mathcal{A}')_p$ are von Neumann algebras and we have $(\mathcal{A}_p)'=(\mathcal{A}')_p $.
+\end{pro}
+
+\begin{pro}
+Let $(\mathcal{H}_n)_{n\in\N}$ be a sequence of Hilbert space and for each $n\in \N$ let $\mathcal{A}_n\subset\mathcal{L}(\mathcal{H}_n)$ be a von Neumann algebra. Let's write $\mathcal{H} = \overline{\bigoplus}_{n\in\N}\mathcal{H}_n$ and
+$$\mathcal{A} = \big\{ (u_n)_{n\in\N} \in \mathcal{L}(\mathcal{H})\quad \big| \quad\forall n\in \N, u_n \in \mathcal{A}_n, \quad \sup_{n\in \N}\lVert u_n \rVert<+\infty  \big\}$$
+$$\mathcal{B} = \big\{ (u_n)_{n\in\N} \in \mathcal{L}(\mathcal{H})\quad \big| \quad\forall n\in \N, u_n \in \mathcal{A}_n', \quad \sup_{n\in \N}\lVert u_n \rVert<+\infty  \big\}$$
+where $(u_n)_{n\in\N}$ is the unique bounded operator $u$ define by 
+$$u((x_n)_{n\in\N}) = (u_n(x_n))_{n\in\N}$$
+Then we have $\mathcal{A}' = \mathcal{B}$ and $\mathcal{B}' = \mathcal{A}$ which implies that both $\mathcal{A}$ and $\mathcal{B}$ are von Neumann algebras. We write 
+$$\mathcal{A} = \overline{\bigoplus}_{n\in\N}\mathcal{A}_n$$
+and we have 
+$$\mathcal{A}' = \overline{\bigoplus}_{n\in\N}\mathcal{A}'_n$$
+\end{pro}
+
+
+\begin{defi}
+Let $\mathcal{H}$ and $\mathcal{K}$ be two Hilbert space and let $\mathcal{A} \subset \mathcal{L}(\mathcal{H})$ and $\mathcal{B} \subset \mathcal{L}(\mathcal{K})$ be von Neumann algebras. The \emph{tensor product of $\mathcal{A}$ and $\mathcal{B}$} is the von Neumann algebra generated by elements of the form $u\otimes v$ where $u\in\mathcal{A}$ and $v\in \mathcal{B}$ and denoted by $\mathcal{A}\otimes \mathcal{B}$:
+$$\mathcal{A}\otimes\mathcal{B} = \< u\otimes v, \quad u\in \mathcal{A}, v\in \mathcal{B}\>$$
 \end{defi}
 
 \subsection{Trace}
 
 \begin{defi}[Trace]
-Let $A$ be a von Neumann algebra and let $A_+$ be the subset of auto-adjoint positive elements of $A$. A \emph{trace} over $A$ is a map $f: A_+ \to \R_+\cup \{+\infty\}$ such that
+Let $\mathcal{A}$ be a von Neumann algebra and let $\mathcal{A}_+$ be the subset of auto-adjoint positive elements of $\mathcal{A}$. A \emph{trace} over $\mathcal{A}$ is a map $f: \mathcal{A}_+ \to \R_+\cup \{+\infty\}$ such that
 \be
-	\item $\forall u,v \in A_+, \quad f(u+v)=f(u)+f(v)$
-	\item $\forall u\in A_+, \forall \lambda \in \R_+, \quad f(\lambda u) = \lambda f(u) \quad$ (with the convention that $0.+\infty = 0$)
-	\item $\forall u\in A \text{ unitary, } \forall v\in A_+, \quad f(uvu^{-1}) = f(v)$
+	\item $\forall u,v \in \mathcal{A}_+, \quad f(u+v)=f(u)+f(v)$
+	\item $\forall u\in \mathcal{A}_+, \forall \lambda \in \R_+, \quad f(\lambda u) = \lambda f(u) \quad$ (with the convention that $0.+\infty = 0$)
+	\item $\forall u\in \mathcal{A} \text{ unitary, } \forall v\in \mathcal{A}_+, \quad f(uvu^{-1}) = f(v)$
 \ee
-$f$ is \emph{faithfull} if $\quad\forall u\in A_+, \quad f(u)=0\implies u = 0$.\\
-$f$ is \emph{finite} if $\quad \forall u\in A_+, \quad f(u)<+\infty$.\\
-$f$ is \emph{semi-finite} if $\quad\forall u\in A_+, \quad f(u) = \sup \{f(v) |\quad v\leq u \text{ and } f(v) <+\infty \}$. \\
-$f$ is \emph{normal} if for all filtered set $F\subset A_+$, $\quad \sup_{v\in F} f(v) = f(\sup_{v\in F}v)$.
+$f$ is \emph{faithfull} if $\quad\forall u\in \mathcal{A}_+, \quad f(u)=0\implies u = 0$.\\
+$f$ is \emph{finite} if $\quad \forall u\in \mathcal{A}_+, \quad f(u)<+\infty$.\\
+$f$ is \emph{semi-finite} if $\quad\forall u\in \mathcal{A}_+, \quad f(u) = \sup \{f(v) |\quad v\leq u \text{ and } f(v) <+\infty \}$. \\
+$f$ is \emph{normal} if for all filtered set $F\subset \mathcal{A}_+$, $\quad \sup_{v\in F} f(v) = f(\sup_{v\in F}v)$.
 \end{defi}
 
 \subsection{Classification of von Neumann algebras}
 
 \begin{defi}
-Let $A$ be a von Neumann algebra. \\
-$A$ is \emph{finite} if $\forall u\in A_+$ there exist a finite normal trace $f$ on $A_+$ such that $f(u)\neq 0$.\\
-$A$ is \emph{semi-finite} if $\forall u\in A_+$ there exist a semi-finite normal trace $f$ on $A_+$ such that $f(u)\neq 0$.\\
-$A$ is \emph{properly infinite} if it does not exist a finite normal trace on $A_+$ other than the nul trace.\\
-$A$ is \emph{purely infinite} if it does not exist a semi-finite normal trace on $A_+$ other than the nul trace.
+Let $\mathcal{A}$ be a von Neumann algebra. \\
+$\mathcal{A}$ is \emph{finite} if $\forall u\in \mathcal{A}_+$ there exist a finite normal trace $f$ on $\mathcal{A}_+$ such that $f(u)\neq 0$.\\
+$\mathcal{A}$ is \emph{semi-finite} if $\forall u\in \mathcal{A}_+$ there exist a semi-finite normal trace $f$ on $\mathcal{A}_+$ such that $f(u)\neq 0$.\\
+$\mathcal{A}$ is \emph{properly infinite} if it does not exist a finite normal trace on $\mathcal{A}_+$ other than the nul trace.\\
+$\mathcal{A}$ is \emph{purely infinite} if it does not exist a semi-finite normal trace on $\mathcal{A}_+$ other than the nul trace.
 \end{defi}
 
 \begin{defi}
-Let $A$ be a von Neumann algebra. \\
-$A$ is \emph{discrete} if $A$ is isomorphic to a von Neumann algebra with abelian center. \\
-$A$ is \emph{continuous} if it does not exist a non-zero projector $p\in Z(A)$ such that the von Neumann algebra $A_p$ is discrete. 
+Let $\mathcal{A}$ be a von Neumann algebra. \\
+$\mathcal{A}$ is \emph{discrete} if $\mathcal{A}$ is isomorphic to a von Neumann algebra with abelian commutant. \\
+$\mathcal{A}$ is \emph{continuous} if it does not exist a non-zero projector $p\in \mathcal{Z}(\mathcal{A})$ such that the von Neumann algebra $\mathcal{A}_p$ is discrete. 
 \end{defi} 
 
 \begin{defi}[Types]
-Let $A$ be a von Neumann algebra. \\
-$A$ is of \emph{type III} if $A$ is purely infinite.\\
-$A$ is of \emph{type II} if $A$ is semi-finite and continuous. \\
-More preciselly, $A$ is of \emph{type II$_1$} if $A$ is finite and of \emph{type II$_\infty$} if $A$ is properly infinite. \\
-$A$ is of \emph{type I} if $A$ is discrete.
+Let $\mathcal{A}$ be a von Neumann algebra. \\
+$\mathcal{A}$ is of \emph{type III} if $\mathcal{A}$ is purely infinite.\\
+$\mathcal{A}$ is of \emph{type II} if $\mathcal{A}$ is semi-finite and continuous. \\
+More preciselly, $\mathcal{A}$ is of \emph{type II$_1$} if $\mathcal{A}$ is finite and of \emph{type II$_\infty$} if $\mathcal{A}$ is properly infinite. \\
+$\mathcal{A}$ is of \emph{type I} if $\mathcal{A}$ is discrete.
 \end{defi}
+
+\subsection{Examples of von Neumann algebras}
+
+\subsubsection{Type $I$:}
+Let $\mathcal{A} = \mathcal{L}(\mathcal{H})$, obviously we have $\mathcal{A}' = \C 1_\mathcal{A}$. So $\mathcal
+{A}$ is discrete and therefore $\mathcal{A}$ is of type $I$. \\
+More preciselly let's write $n = \dim \mathcal{H}$, we say that $\mathcal{A}$ is of type $I_n$, or of type $I_\infty$  if $\mathcal{H}$ is infinite dimensional.
+
+\subsubsection{Type $II_1$:}
+Let's construct a von Neumann algebra of type $II_1$. \\
+Let $V = \mathscr{M}_2(\C)$ with its canonical hilbert structure. 

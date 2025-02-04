@@ -17,35 +17,44 @@
 \contentsline {defi}{{Definition}{12}{von Neumann algebra}}{7}{defi.12}%
 \contentsline {defi}{{Definition}{13}{Center}}{8}{defi.13}%
 \contentsline {defi}{{Definition}{14}{Factor}}{8}{defi.14}%
-\contentsline {defi}{{Definition}{15}{Trace}}{8}{defi.15}%
-\contentsline {defi}{{Definition}{16}{}}{8}{defi.16}%
-\contentsline {defi}{{Definition}{17}{}}{8}{defi.17}%
-\contentsline {defi}{{Definition}{18}{Types}}{9}{defi.18}%
-\contentsline {defi}{{Definition}{19}{Espace de Hilbert}}{11}{defi.19}%
-\contentsline {pro}{{Proposition}{4}{Inégalité de Cauchy-Schwarz}}{11}{pro.4}%
-\contentsline {defi}{{Definition}{20}{Orthogonalité}}{11}{defi.20}%
+\contentsline {pro}{{Proposition}{4}{}}{8}{pro.4}%
+\contentsline {pro}{{Proposition}{5}{}}{8}{pro.5}%
+\contentsline {defi}{{Definition}{15}{}}{8}{defi.15}%
+\contentsline {pro}{{Proposition}{6}{}}{8}{pro.6}%
+\contentsline {pro}{{Proposition}{7}{}}{8}{pro.7}%
+\contentsline {defi}{{Definition}{16}{}}{9}{defi.16}%
+\contentsline {defi}{{Definition}{17}{Trace}}{9}{defi.17}%
+\contentsline {defi}{{Definition}{18}{}}{9}{defi.18}%
+\contentsline {defi}{{Definition}{19}{}}{10}{defi.19}%
+\contentsline {defi}{{Definition}{20}{Types}}{10}{defi.20}%
+\contentsline {defi}{{Definition}{21}{Hilbert space}}{11}{defi.21}%
+\contentsline {pro}{{Proposition}{8}{Cauchy-Schwarz inequality}}{11}{pro.8}%
+\contentsline {defi}{{Definition}{22}{Orthogonality}}{11}{defi.22}%
 \contentsline {thm}{{Theorem}{2}{}}{12}{thm.A.1.2}%
 \contentsline {coro}{{Corollary}{1}{}}{12}{coro.1}%
 \contentsline {coro}{{Corollary}{2}{}}{12}{coro.2}%
-\contentsline {defi}{{Definition}{21}{Dual topologique}}{12}{defi.21}%
-\contentsline {thm}{{Theorem}{3}{de Riesz-Fréchet}}{12}{thm.A.1.3}%
-\contentsline {defi}{{Definition}{22}{Somme hilbertienne}}{13}{defi.22}%
-\contentsline {pro}{{Proposition}{5}{Théorème de Parseval}}{13}{pro.5}%
-\contentsline {defi}{{Definition}{23}{Base hilbertienne}}{13}{defi.23}%
-\contentsline {pro}{{Proposition}{6}{}}{13}{pro.6}%
-\contentsline {pro}{{Proposition}{7}{}}{13}{pro.7}%
-\contentsline {defi}{{Definition}{24}{Opérateur borné}}{14}{defi.24}%
-\contentsline {defi}{{Definition}{25}{Opérateur unitaire}}{14}{defi.25}%
-\contentsline {defi}{{Definition}{26}{Opérateur positif}}{14}{defi.26}%
-\contentsline {defi}{{Definition}{27}{Adjoint}}{14}{defi.27}%
-\contentsline {pro}{{Proposition}{8}{}}{14}{pro.8}%
-\contentsline {defi}{{Definition}{28}{Opérateur borné auto-adjoint}}{14}{defi.28}%
-\contentsline {pro}{{Proposition}{9}{}}{14}{pro.9}%
-\contentsline {defi}{{Definition}{29}{}}{15}{defi.29}%
-\contentsline {pro}{{Proposition}{10}{}}{15}{pro.10}%
-\contentsline {defi}{{Definition}{30}{Projecteur orthogonal}}{16}{defi.30}%
-\contentsline {defi}{{Definition}{31}{Résolution de l'identité}}{16}{defi.31}%
+\contentsline {defi}{{Definition}{23}{Topological dual}}{12}{defi.23}%
+\contentsline {thm}{{Theorem}{3}{Riesz-Fréchet}}{12}{thm.A.1.3}%
+\contentsline {defi}{{Definition}{24}{Hilbertian sum}}{13}{defi.24}%
+\contentsline {pro}{{Proposition}{9}{Parseval's theorem}}{13}{pro.9}%
+\contentsline {defi}{{Definition}{25}{hilbertian basis}}{13}{defi.25}%
+\contentsline {pro}{{Proposition}{10}{}}{13}{pro.10}%
+\contentsline {pro}{{Proposition}{11}{}}{13}{pro.11}%
+\contentsline {defi}{{Definition}{26}{}}{14}{defi.26}%
+\contentsline {defi}{{Definition}{27}{Field of Hilbert space}}{14}{defi.27}%
+\contentsline {defi}{{Definition}{28}{Hilbertian integral}}{14}{defi.28}%
+\contentsline {defi}{{Definition}{29}{Bounded operator}}{14}{defi.29}%
+\contentsline {defi}{{Definition}{30}{Unitary operator}}{15}{defi.30}%
+\contentsline {defi}{{Definition}{31}{Positive operator}}{15}{defi.31}%
+\contentsline {defi}{{Definition}{32}{Adjoint}}{15}{defi.32}%
+\contentsline {pro}{{Proposition}{12}{}}{15}{pro.12}%
+\contentsline {defi}{{Definition}{33}{bounded auto-adjoint operator}}{15}{defi.33}%
+\contentsline {pro}{{Proposition}{13}{}}{15}{pro.13}%
+\contentsline {defi}{{Definition}{34}{}}{16}{defi.34}%
+\contentsline {pro}{{Proposition}{14}{}}{16}{pro.14}%
+\contentsline {defi}{{Definition}{35}{Orthogonal projector}}{16}{defi.35}%
+\contentsline {defi}{{Definition}{36}{Resolution of the identity}}{16}{defi.36}%
 \contentsline {thm}{{Theorem}{4}{}}{16}{thm.A.2.4}%
-\contentsline {pro}{{Proposition}{11}{}}{16}{pro.11}%
-\contentsline {pro}{{Proposition}{12}{}}{16}{pro.12}%
-\contentsline {thm}{{Theorem}{5}{Résolution spectrale des opérateurs auto-adjoints}}{17}{thm.A.2.5}%
+\contentsline {pro}{{Proposition}{15}{}}{17}{pro.15}%
+\contentsline {pro}{{Proposition}{16}{}}{17}{pro.16}%
+\contentsline {thm}{{Theorem}{5}{Spectral resolution of auto-adjoint operator}}{17}{thm.A.2.5}%
