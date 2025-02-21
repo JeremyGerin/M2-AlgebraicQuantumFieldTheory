@@ -180,25 +180,25 @@ $f$ is \emph{normal} if for all filtered set $F\subset \mathcal{A}_+$, $\quad \s
 \subsection{Classification of von Neumann algebras}
 
 \begin{defi}
-Let $\mathcal{A}$ be a von Neumann algebra. \\
-$\mathcal{A}$ is \emph{finite} if $\forall u\in \mathcal{A}_+$ there exist a finite normal trace $f$ on $\mathcal{A}_+$ such that $f(u)\neq 0$.\\
-$\mathcal{A}$ is \emph{semi-finite} if $\forall u\in \mathcal{A}_+$ there exist a semi-finite normal trace $f$ on $\mathcal{A}_+$ such that $f(u)\neq 0$.\\
-$\mathcal{A}$ is \emph{properly infinite} if it does not exist a finite normal trace on $\mathcal{A}_+$ other than the nul trace.\\
-$\mathcal{A}$ is \emph{purely infinite} if it does not exist a semi-finite normal trace on $\mathcal{A}_+$ other than the nul trace.
+Let $\mathcal{A}$ be a factor and let $p, q\in \mathcal{A}$ be two projectors on $\mathcal{A}$. We say that $p$ and $q$ are \emph{equivalent} if there exists $u\in \mathcal{A}$ such that
+$$p = u^*u \quad \quad q = uu^*$$
+In other words, $u$ is a partial isometry between $p\mathcal{H}$ and $q\mathcal{H}$. \\
+We write $p \prec q$ if $p$ and $q$ are not equivalent and if there exist a projector $p'$ such that $p'\mathcal{H} \subset q\mathcal{H}$ and $p\sim p'$.
 \end{defi}
 
-\begin{defi}
-Let $\mathcal{A}$ be a von Neumann algebra. \\
-$\mathcal{A}$ is \emph{discrete} if $\mathcal{A}$ is isomorphic to a von Neumann algebra with abelian commutant. \\
-$\mathcal{A}$ is \emph{continuous} if it does not exist a non-zero projector $p\in \mathcal{Z}(\mathcal{A})$ such that the von Neumann algebra $\mathcal{A}_p$ is discrete. 
-\end{defi} 
+\begin{pro}
+Let $\mathcal{A}$ be a factor and let $p, q\in \mathcal{A}$ be two projectors. Then 
+$$p\prec q \quad \text{or} \quad p\sim q \quad \text{or} \quad q \prec p$$
+\end{pro}
 
-\begin{defi}[Types]
-Let $\mathcal{A}$ be a von Neumann algebra. \\
-$\mathcal{A}$ is of \emph{type III} if $\mathcal{A}$ is purely infinite.\\
-$\mathcal{A}$ is of \emph{type II} if $\mathcal{A}$ is semi-finite and continuous. \\
-More preciselly, $\mathcal{A}$ is of \emph{type II$_1$} if $\mathcal{A}$ is finite and of \emph{type II$_\infty$} if $\mathcal{A}$ is properly infinite. \\
-$\mathcal{A}$ is of \emph{type I} if $\mathcal{A}$ is discrete.
+\begin{defi}
+Let $\mathcal{A}$ be a factor. A \emph{dimension} on the set $\mathcal{P}$ of all projector in $\mathcal{A}$ is a map $\dim: \mathcal{P} \to \R_+ \cup \{\infty\}$ such that 
+\be
+	\item $\dim 0 = 0$
+	\item if $p\sim q$ then $\dim p = \dim q$
+	\item if $p\prec q$ then $\dim p < \dim q$
+	\item if $p\perp q$ then $\dim(p+q) = \dim p + \dim q$
+\ee
 \end{defi}
 
 \subsection{Examples of von Neumann algebras}
