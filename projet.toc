@@ -7,21 +7,16 @@
 \contentsline {section}{\numberline {II}Von Neumann algebras}{7}{section.1.2}%
 \contentsline {subsection}{\numberline {II.1}Definitions}{7}{subsection.1.2.1}%
 \contentsline {subsection}{\numberline {II.2}Trace}{9}{subsection.1.2.2}%
-\contentsline {subsection}{\numberline {II.3}Classification of von Neumann algebras}{9}{subsection.1.2.3}%
-\contentsline {subsection}{\numberline {II.4}Examples of von Neumann algebras}{10}{subsection.1.2.4}%
-\contentsline {subsubsection}{Type $I$:}{10}{subsubsection*.3}%
-\contentsline {subsubsection}{Type $II_1$:}{10}{subsubsection*.4}%
-\contentsline {chapter}{Annex A: Hilbert space and Spectral theory}{11}{appendix*.5}%
-\contentsline {section}{\numberline {I}Hilbert space}{11}{section.A.1}%
-\contentsline {subsection}{\numberline {I.1}Definitions and first properties}{11}{subsection.A.1.1}%
-\contentsline {subsection}{\numberline {I.2}Projection on a closed convex subset}{12}{subsection.A.1.2}%
-\contentsline {subsection}{\numberline {I.3}Riesz-Fréchet's representation theorem}{12}{subsection.A.1.3}%
-\contentsline {subsection}{\numberline {I.4}Hilbertian sum and hilbertian basis}{13}{subsection.A.1.4}%
-\contentsline {subsection}{\numberline {I.5}Hilbertian tensor product}{14}{subsection.A.1.5}%
-\contentsline {subsection}{\numberline {I.6}Hilbertian integral}{14}{subsection.A.1.6}%
-\contentsline {subsection}{\numberline {I.7}Bounded operators}{14}{subsection.A.1.7}%
-\contentsline {subsection}{\numberline {I.8}Adjoint}{15}{subsection.A.1.8}%
-\contentsline {section}{\numberline {II}Spectral theory}{16}{section.A.2}%
-\contentsline {subsection}{\numberline {II.1}Spectrum of a bounded operator}{16}{subsection.A.2.1}%
-\contentsline {subsection}{\numberline {II.2}Spectral resolution of bounded auto-adjoint operator}{16}{subsection.A.2.2}%
+\contentsline {subsection}{\numberline {II.3}Projectors}{9}{subsection.1.2.3}%
+\contentsline {section}{\numberline {III}Classification of von Neumann algebras}{10}{section.1.3}%
+\contentsline {subsection}{\numberline {III.1}Types of factors}{10}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {III.2}Existence of differents types of factors}{11}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {III.3}Reduction of von Neumann algebras into factors}{11}{subsection.1.3.3}%
+\contentsline {chapter}{Chapter 2: Algebraic quantum field theory}{13}{chapter*.3}%
+\contentsline {section}{\numberline {I}Definitions}{13}{section.2.1}%
+\contentsline {section}{\numberline {II}Measurement schemes}{13}{section.2.2}%
+\contentsline {subsection}{\numberline {II.1}Coupled combination}{13}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {II.2}Measurment schemes}{14}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {II.3}Gauge invariance and $G$-covariance}{15}{subsection.2.2.3}%
+\contentsline {section}{\numberline {III}Quantum reference frames}{16}{section.2.3}%
 \contentsfinish 

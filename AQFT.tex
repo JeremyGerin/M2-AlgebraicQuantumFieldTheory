@@ -1,0 +1,124 @@
+\chapitre{Algebraic quantum field theory}
+
+\section{Definitions}
+
+Let $\mathcal{M}$ be a globally hyperbolic spacetime.
+
+\begin{defi}[Region]
+A \emph{region} of $\mathcal{M}$ is an open subset $N$ that is causally convex. In other words, if $p,q\in 
+N$ then every causal curve between $p$ and $q$ lies in $N$. We denote by $\mathbf{Reg}(\mathcal{M})$ the set of all regions of $\mathcal{M}$. It is a category with inclusions as morphisms.
+\end{defi}
+
+\begin{defi}[Algebraic quantum field theory]
+An \emph{algebraic quantum field theory} is a functor $\mathcal{A}: \mathbf{Reg}(\mathcal{M}) \to \mathbf{Alg}^*$ between the category $\mathbf{Reg}(\mathcal{M})$ of regions of $\mathcal{M}$ and the category $\mathbf{Alg}^*$ of unital involutive algebras with injectives morphisms such that:
+\be
+	\item (timeslice axiom) if $N_1\subset N_2$ contains a Cauchy surface of $N_2$ then we have $\mathcal{A}(N_1)=\mathcal{A}(N_2)$ 
+	\item (Einstein causality) if $N_1$ and $N_2$ are causally disjoint then $\mathcal{A}(N_1)$ commute with $\mathcal{A}(N_2)$
+	\item (Haag property) if $K$ is a compact subset contained in a connected region $L$, and $u\in \mathcal{A}(\mathcal{M})$ commute with $\mathcal{A}(K^\perp)$ then $u\in \mathcal{A}(L)$ where $K^\perp$ is the causal complement of $K$.
+\ee
+We say that two theories $\mathcal{A}$ and $\mathcal{B}$ are \emph{equivalent} if there exist a natural isomorphism $\zeta: \mathcal{A} \to \mathcal{B}$.
+\end{defi} 
+
+\begin{defi}[Global gauge transformation]
+A \emph{global gauge transformation} is an equivalence of $\mathcal{A}$ with itself. We denote by $\Aut(\mathcal{A})$ the group of global gauge transformations.
+\end{defi}
+
+\section{Measurement schemes}
+\subsection{Coupled combination}
+
+\begin{defi}[Coupled combination]
+Let $\mathcal{A}$ and $\mathcal{B}$ be algebraic quantum field theories. A \emph{coupled combination} of $\mathcal{A}$ and $\mathcal{B}$ is the data $(\mathcal{C}, K, \chi)$ where
+\be
+	\item $\mathcal{C}$ is an algebraic quantum field theory
+	\item $K \subset \mathcal{M}$ is a compact called \emph{coupling zone} 
+	\item $\chi: \mathcal{A} \otimes \mathcal{B} \to \mathcal{C}$ is a partial natural isomorphism define on regions $N$ outside the causal hull of the coupling zone $K$.
+\ee
+\end{defi}
+
+\begin{pro}
+Let $K\subset \mathcal{M}$ be a compact. The set $M^+ = \mathcal{M}\backslash J^-(K)$ and the set $M^- = \mathcal{M}\backslash J^+(K)$ are regions of $\mathcal{M}$ which contain Cauchy surfaces of $\mathcal{M}$.
+\end{pro}
+
+\begin{defi}
+Let $(\mathcal{C}, K, \chi)$ be a coupled combination for some algebraic quantum field theories $\mathcal{A}$ and $\mathcal{B}$. By the Einstein causality axiom, the isomorphism $\chi_{M^+}$ and $\chi_{M^-}$ define two isomorphism $\tau_+, \tau_-: \mathcal{A}(\mathcal{M})\otimes \mathcal{B}(\mathcal{M}) \to \mathcal{C}(\mathcal{M})$ called respectivelly \emph{retarded reponse map} and \emph{advanced reponse map}. Also, the automorphism  $\Theta = (\tau_-)^{-1}\circ \tau_+$ of $\mathcal{A}(\mathcal{M})\otimes \mathcal{B}(\mathcal{M})$ is called the \emph{scattering map}.
+\end{defi}
+
+\subsection{Measurment schemes}
+
+Here, a coupled combination between our algebraic quantum field theory $\mathcal{A}$ and another algebraic quantum field theory $\mathcal{B}$ should be interpreted as a measurment made on the system $\mathcal{A}$ by an interaction with a probe which is descibed by $\mathcal{B}$. The expectation value of an experiment that measure an observable $B\in \mathcal{B}(\mathcal{M})$ in the state $\omega$ for the system and $\sigma$ for the probe is given by
+$$(\omega \otimes \sigma)[\Theta(1\otimes B)]$$
+
+\begin{defi}
+Let $\eta_\sigma : \mathcal{A}(\mathcal{M})\otimes \mathcal{B}(\mathcal{M}) \to \mathcal{A}(\mathcal{M})$ be the linear map defined by 
+$$\eta_\sigma(A\otimes B) = \sigma(B)A$$
+And let $B\in \mathcal{B}(\mathcal{M})$ be a probe observable, the \emph{induced system observable} corresponding to the probe observable $B$ is the observable $\varepsilon_\sigma(B) \in \mathcal{A}(\mathcal{M})$
+defined by 
+$$\varepsilon_\sigma(B) = \eta_\sigma[\Theta(1\otimes B)]$$
+One has 
+$$\omega(\varepsilon_\sigma(B)) = (\omega \otimes \sigma)[\Theta(1\otimes B)]$$
+The data $(\mathcal{B}, \mathcal{C}, K, \chi, \sigma, B)$ is called a \emph{measurment scheme} for $\varepsilon_\sigma(B)$.
+\end{defi}
+
+\subsection{Gauge invariance and $G$-covariance}
+
+\begin{defi}[Gauge-invariance]
+Let $\mathcal{A}$ and $\mathcal{B}$ be some algebraic quantum field theories and let $(\mathcal{C}, K, \chi)$ be a coupled combination of $\mathcal{A}$ and $\mathcal{B}$. Suppose that there exist two groups homomorphism $\varphi_\mathcal{A}: H \to \Aut(\mathcal{A})$ and $\varphi_\mathcal{B}: H \to \Aut(\mathcal{B})$ for some group $H$. The coupled combination is said to be \emph{gauge-invariant} if there exist a group homomorphism $\varphi_\mathcal{C}: H\to \Aut(\mathcal{C})$ such that for all $h\in H$
+$$\varphi_\mathcal{C}(h)\circ \chi = \chi \circ \varphi_{\mathcal{A}\otimes \mathcal{B}}(h)$$
+\end{defi} 
+
+\begin{pro}
+If a coupled combination $(\mathcal{C}, K, \chi)$ is gauge-invariant, then for all $h\in H$, for all observable $B\in \mathcal{B}(\mathcal{M})$ and probe state $\sigma$ we have 
+$$\varphi_\mathcal{A}(h)[\varepsilon_\sigma(B)] = \varepsilon_{\varphi_\mathcal{B}(h^{-1})^*\sigma}[\varphi_\mathcal{B}(h)(B)]$$
+\end{pro}
+
+\begin{defi}
+Let $G$ be a group acting on $\mathcal{M}$ by time-orientation-preserving isometries. This gives a group homomorphism $\mathcal{T}: G\to \Aut(\mathbf{Reg}(\mathcal{M}))$ between $G$ and the group of invertible endofunctors on $\mathbf{Reg}(\mathcal{M})$.
+\end{defi}
+
+\begin{pro}
+Let $G$ be a group acting on $\mathcal{M}$ by time-orientation-preserving isometries and let $\mathcal{A}$ be an algebraic quantum field theory. Then for all $g\in G$ 
+$${}^g\mathcal{A} = \mathcal{A} \circ \mathcal{T}(g^{-1})$$
+is an algebraic quantum field theory.
+\end{pro}
+
+\begin{defi}
+An algebraic quantum field theory $\mathcal{A}$ is \emph{$G$-covariant} if forall $g\in G$, the algebraic quantum field theories ${}^g\mathcal{A}$ and $\mathcal{A}$ are equivalent. \\
+An \emph{implementation} of the $G$-covariance of $\mathcal{A}$ is the familly $\alpha$ of the natural isomorphism $\alpha(g): {}^g\mathcal{A}\to\mathcal{A}$ between ${}^g\mathcal{A}$ and $\mathcal{A}$.
+\end{defi}
+
+\begin{pro}
+Let $\mathcal{A}$ be an $G$-covariant algebraic quantum field theory and denote by $\alpha(g)$ the implementation of the $G$-covariance of $\mathcal{A}$. Then 
+$$\alpha : G \to \Aut(\mathcal{A})$$
+is a group homomorphism.
+\end{pro}
+
+\begin{thm}
+Let $G$ be a group acting by time-orientation-preserving isometries of $\mathcal{M}$. Let $\mathcal{A}$ and $\mathcal{B}$ be some $G$-covariant algebraic quantum field theories. Denote by $\alpha$ and $\beta$ the respective implementation of the $G$-covariance of $\mathcal{A}$ and $\mathcal{B}$. Let $(\mathcal{C}, K, \chi)$ be a gauge-invariant coupled combination of $\mathcal{A}$ and $\mathcal{B}$ and with $\Theta$ as scattering map. \\
+Then, forall $g\in G$, $({}^g\mathcal{C}, g.K, {}^g\chi)$ is a gauge invariant coupled combination of $\mathcal{A}$ and $\mathcal{B}$ with ${}^g\Theta = \nu(g)\circ \Theta \circ \nu(g)^{-1}$ as scattering map, where $\nu(g) = \alpha(g)\otimes \beta(g)$. \\
+Furthermore, if $(\mathcal{B}, \mathcal{C}, K, \chi, \sigma, B)$ is a measurment scheme for $A\in \mathcal{A}(\mathcal{M})$ then $(\mathcal{B}, {}^g\mathcal{C}, g.K, {}^g\chi, {}^g\sigma, \beta(g)B)$ is a measurment scheme for $\alpha(g)A$.
+\end{thm}
+
+\section{Quantum reference frames}
+
+\begin{defi}[Quantum reference frame]
+A \emph{quantum reference frame} is the data $(\Sigma, \mathcal{H}, G, \rho, U, E)$ where 
+\be
+	\item $\Sigma$ is a locally compact topological space
+	\item $\mathcal{H}$ is a separable Hilbert space
+	\item $G$ is a locally compact and second countable Hausdorff group
+	\item $\rho : G\times \Sigma \to \Sigma$ is a continuous left action of $G$ on $\Sigma$ (we write $g.x$ for $\rho(g, x)$)
+	\item $U$ is a strongly continuous unitary representation of $G$ in $\mathcal{H}$
+	\item $E: \Bor(\Sigma) \to \mathcal{L}(\mathcal{H})$ is a positive operator valued measure such that for all $g\in G$ and $X\in \Bor(\Sigma)$
+	$$E(g.X) = U(g)E(X)U(g)^*$$
+	such a positive operator valued measure is called \emph{covariant}.
+\ee
+Also we say that a quantum reference frame is 
+\be
+	\item \emph{sharp} if $E$ is a projector valued measure (i.e. for all $X\in \Bor(\Sigma)$, $E(X)$ is a projector or equivalently $E(X\cap Y) = E(X)E(Y)$ for all $X,Y\in \Bor(\Sigma)$), and \emph{unsharp} otherwise
+	\item \emph{principal} if $\rho$ is free and transitive
+	\item \emph{ideal} if it both sharp and principal
+	\item \emph{compactly stabilised} if $\Sigma \simeq G/H$ with $H\subset G$ compact
+	\item \emph{localisable} if $E$ is such that, for all $X\in \Bor(\Sigma)$ such that $E(X)\neq 0$ we have $\rVert E(X) \lVert = 1$
+	\item \emph{complete} if there is no non-trivial subgroup $H\subset G$ acting trivially on all the operators in $[0, \id_\mathcal{H}]$ and \emph{incomplete} othewise
+\ee
+\end{defi}

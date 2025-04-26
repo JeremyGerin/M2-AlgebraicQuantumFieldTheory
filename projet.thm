@@ -27,34 +27,22 @@
 \contentsline {defi}{{Definition}{18}{}}{9}{defi.18}%
 \contentsline {pro}{{Proposition}{8}{}}{10}{pro.8}%
 \contentsline {defi}{{Definition}{19}{}}{10}{defi.19}%
-\contentsline {defi}{{Definition}{20}{Hilbert space}}{11}{defi.20}%
-\contentsline {pro}{{Proposition}{9}{Cauchy-Schwarz inequality}}{11}{pro.9}%
-\contentsline {defi}{{Definition}{21}{Orthogonality}}{11}{defi.21}%
-\contentsline {thm}{{Theorem}{2}{}}{12}{thm.A.1.2}%
-\contentsline {coro}{{Corollary}{1}{}}{12}{coro.1}%
-\contentsline {coro}{{Corollary}{2}{}}{12}{coro.2}%
-\contentsline {defi}{{Definition}{22}{Topological dual}}{12}{defi.22}%
-\contentsline {thm}{{Theorem}{3}{Riesz-Fréchet}}{12}{thm.A.1.3}%
-\contentsline {defi}{{Definition}{23}{Hilbertian sum}}{13}{defi.23}%
-\contentsline {pro}{{Proposition}{10}{Parseval's theorem}}{13}{pro.10}%
-\contentsline {defi}{{Definition}{24}{hilbertian basis}}{13}{defi.24}%
-\contentsline {pro}{{Proposition}{11}{}}{13}{pro.11}%
-\contentsline {pro}{{Proposition}{12}{}}{13}{pro.12}%
-\contentsline {defi}{{Definition}{25}{}}{14}{defi.25}%
-\contentsline {defi}{{Definition}{26}{Field of Hilbert space}}{14}{defi.26}%
-\contentsline {defi}{{Definition}{27}{Hilbertian integral}}{14}{defi.27}%
-\contentsline {defi}{{Definition}{28}{Bounded operator}}{14}{defi.28}%
-\contentsline {defi}{{Definition}{29}{Unitary operator}}{15}{defi.29}%
-\contentsline {defi}{{Definition}{30}{Positive operator}}{15}{defi.30}%
-\contentsline {defi}{{Definition}{31}{Adjoint}}{15}{defi.31}%
+\contentsline {pro}{{Proposition}{9}{}}{10}{pro.9}%
+\contentsline {defi}{{Definition}{20}{}}{10}{defi.20}%
+\contentsline {defi}{{Definition}{21}{}}{10}{defi.21}%
+\contentsline {defi}{{Definition}{22}{}}{11}{defi.22}%
+\contentsline {defi}{{Definition}{23}{Region}}{13}{defi.23}%
+\contentsline {defi}{{Definition}{24}{Algebraic quantum field theory}}{13}{defi.24}%
+\contentsline {defi}{{Definition}{25}{Global gauge transformation}}{13}{defi.25}%
+\contentsline {defi}{{Definition}{26}{Coupled combination}}{14}{defi.26}%
+\contentsline {pro}{{Proposition}{10}{}}{14}{pro.10}%
+\contentsline {defi}{{Definition}{27}{}}{14}{defi.27}%
+\contentsline {defi}{{Definition}{28}{}}{14}{defi.28}%
+\contentsline {defi}{{Definition}{29}{Gauge-invariance}}{15}{defi.29}%
+\contentsline {pro}{{Proposition}{11}{}}{15}{pro.11}%
+\contentsline {defi}{{Definition}{30}{}}{15}{defi.30}%
+\contentsline {pro}{{Proposition}{12}{}}{15}{pro.12}%
+\contentsline {defi}{{Definition}{31}{}}{15}{defi.31}%
 \contentsline {pro}{{Proposition}{13}{}}{15}{pro.13}%
-\contentsline {defi}{{Definition}{32}{bounded auto-adjoint operator}}{15}{defi.32}%
-\contentsline {pro}{{Proposition}{14}{}}{15}{pro.14}%
-\contentsline {defi}{{Definition}{33}{}}{16}{defi.33}%
-\contentsline {pro}{{Proposition}{15}{}}{16}{pro.15}%
-\contentsline {defi}{{Definition}{34}{Orthogonal projector}}{16}{defi.34}%
-\contentsline {defi}{{Definition}{35}{Resolution of the identity}}{16}{defi.35}%
-\contentsline {thm}{{Theorem}{4}{}}{16}{thm.A.2.4}%
-\contentsline {pro}{{Proposition}{16}{}}{17}{pro.16}%
-\contentsline {pro}{{Proposition}{17}{}}{17}{pro.17}%
-\contentsline {thm}{{Theorem}{5}{Spectral resolution of auto-adjoint operator}}{17}{thm.A.2.5}%
+\contentsline {thm}{{Theorem}{2}{}}{16}{thm.2.2.2}%
+\contentsline {defi}{{Definition}{32}{Quantum reference frame}}{16}{defi.32}%
