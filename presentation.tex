@@ -1,0 +1,179 @@
+\documentclass{beamer}
+\title{Algebraic quantum field theory}
+\author{Jérémy Gerin}
+\date{2025}
+
+\usepackage[maths]{mon_package}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\begin{frame}
+\frametitle{Algebraic quantum field theory}
+Let $\mathcal{M}$ be a globally hyperbolic spacetime and denote by $\mathbf{Reg}(\mathcal{M})$ the category of regions of $\mathcal{M}$ (i.e. open causally convex subset of $\mathcal{M}$).
+\begin{block}{Definition:}
+An \emph{algebraic quantum field theory} is a functor $\mathcal{A}: \mathbf{Reg}(\mathcal{M}) \to \mathbf{C^*\text{-}Alg}$ between the category $\mathbf{Reg}(\mathcal{M})$ of regions of $\mathcal{M}$ and the category $\mathbf{C^*\text{-}Alg}$ of $C^*$-algebras.
+\end{block}
+\end{frame}
+
+\begin{frame}
+\frametitle{Measurment schemes}
+\begin{block}{Definition:}
+Let $\mathcal{A}$ and $\mathcal{B}$ be two algebraic quantum field theories. A \emph{coupled combination} of $\mathcal{A}$ and $\mathcal{B}$ is the data $(\mathcal{C}, K, \chi)$ where \\
+$\quad$(i) $\mathcal{C}$ is an algebraic quantum field theory\\
+$\quad$(ii) $K\subset \mathcal{M}$ is a compact\\
+$\quad$(iii) $\chi: \mathcal{A}\otimes\mathcal{B} \to \mathcal{C}$ is a partial natural isomorphism defined outside the causal hull of $K$.
+\end{block}
+\begin{block}{Definition:}
+Let $M_\pm = \mathcal{M}\backslash J^\mp(K)$. The \emph{scattering map} is the automorphism of $\mathcal{A}(\mathcal{M})\otimes\mathcal{B}(\mathcal{M})$ defined by
+$$\Theta = (\chi_{M_-})^{-1}\circ \chi_{M_+}$$
+\end{block}
+\end{frame}
+
+\begin{frame}
+\frametitle{Measurment schemes}
+Suppose that the system $\mathcal{A}$ and the probe $\mathcal{B}$ are in respective state $\omega$ and $\sigma$. We can construct an observable $A$ in $\mathcal{A}(\mathcal{M})$ from an observable $B\in \mathcal{B}(\mathcal{M})$ such that the expectation value is given by
+$$\omega(A) = (\omega\otimes\sigma)[\Theta(1\otimes B)]$$
+Such an observable is defined by
+$$A = \varepsilon_\sigma(B) = \eta_\sigma[\Theta(1\otimes B)]$$
+where $\eta_\sigma(A\otimes B) = \sigma(B)A$
+\begin{block}{Definition:}
+The data $(\mathcal{C}, K, \chi, \sigma, B)$ is called a \emph{measurment scheme} for $A$.
+\end{block}
+\end{frame}
+
+\begin{frame}
+\frametitle{Gauge invariance and $G$-covariance}
+Suppose that a group $G$ acts on $\mathcal{M}$ by time-orientation-preserving isometries. This gives a group homomorphism $\mathcal{T}: G \to \Aut(\mathbf{Reg}(\mathcal{M}))$. So from an algebraic quantum field theorie $\mathcal{A}$ we can define new ones by 
+$${}^g\mathcal{A} = \mathcal{A}\circ\mathcal{T}(g^{-1})$$
+\begin{block}{Definition:}
+An algebraic quantum field theory $\mathcal{A}$ is \emph{$G$-covariant} if for all $g\in G$ the theories ${}^g\mathcal{A}$ and $\mathcal{A}$ are equivalent. \\
+In that case we dispose for all $g\in G$ of a natural isomorphism $\alpha_g: {}^g\mathcal{A} \to \mathcal{A}$.
+\end{block}
+\end{frame}
+
+\begin{frame}
+\frametitle{Gauge invariance and $G$-covariance}
+\begin{block}{Definition:}
+The coupled combination is \emph{gauge-invariant} if for all $g\in G$ there exist natural isomorphism $\gamma_g: {}^g\mathcal{C}\to \mathcal{C}$ such that
+$$\gamma_g\circ \chi = \chi \circ (\alpha_g\otimes\beta_g)$$
+\end{block}
+So suppose that $\mathcal{A}$ and $\mathcal{B}$ are $G$-covariant and $(\mathcal{C}, K, \chi)$ is gauge-invariant.
+\begin{block}{Theorem:}
+$({}^g\mathcal{C}, g.K, {}^g\chi)$ is a gauge-invariant coupled combination for $\mathcal{A}$ and $\mathcal{B}$. \\ 
+If $(\mathcal{C}, K, \chi, \sigma, B)$ is a measurment scheme for $A$ then $({}^g\mathcal{C}, g.K, {}^g\chi, \beta(g^{-1})^*\sigma, \beta(g)B)$ is a measurment scheme for $\alpha(g)A$.
+
+\end{block}
+\end{frame}
+
+\begin{frame}
+\frametitle{Quantum reference frames}
+\begin{block}{Definition:}
+A \emph{quantum reference frame} is the data $(\Sigma, \mathcal{H}, U, E)$ where \\
+$\quad$(i) $\Sigma$ is a homogeneous $G$-space \\
+$\quad$(ii) $\mathcal{H}$ is a separable Hilbert space \\
+$\quad$(iii) $U$ is a unitary representation of $G$ in $\mathcal{H}$ \\
+$\quad$(iv) $E:\Bor(\Sigma) \to \mathcal{L}(\mathcal{H})$ is a positive operator valued measure such that for all $g\in G$ and $X\in \Bor(\Sigma)$
+$$E(g.X) = U(g)E(X)U(g)^*$$
+\end{block}
+\end{frame}
+
+\begin{frame}
+\frametitle{Quantum reference frames}
+Suppose that the observer have access to a set of measurment scheme $\mathfrak{M}$ and we assume that this set is closed under the action of $G$.
+\begin{block}{Definition:}
+A \emph{resolution} of $\mathfrak{M}$ is the data $(\Sigma, f)$ where $\Sigma$ is a homogeneous $G$-space and $f:\Sigma\times\mathfrak{M}/G\to \mathfrak{M}$ is a map such that
+$$f(s, M)\in M \quad \text{and} \quad f(g.s, M) = g.f(s, M)$$
+\end{block}
+\end{frame}
+
+\begin{frame}
+\frametitle{Invariant observable algebra}
+Now, let's fix a quantum reference frame $\mathcal{R} = (\Sigma, \mathcal{H}_\mathcal{R}, U_\mathcal{R}, E)$ and let $(\Sigma, f)$ be a resolution of $\mathfrak{M}$. For a measurment scheme $m = (\mathcal{B}, \mathcal{C}, K, \chi, \sigma, B) \in \mathfrak{M}$ denote by $A_m = \varepsilon_\sigma(B)\in \mathcal{A}(\mathcal{M})$. \\
+We can construct a $G$-invariant operator $A_M$ that depend only of the equivalence class $M\in \mathfrak{M}/G$ defined formally by
+$$A_M = \int_\Sigma A_{f(s, M)}\otimes dE(s)$$
+\begin{block}{Definition:}
+The algebra $(\mathcal{A}(\mathcal{M})\otimes \mathcal{L}(\mathcal{H}_\mathcal{R}))^{\alpha \otimes \Ad U_\mathcal{R}}$ is called the \emph{algebra of invariant observable}.
+\end{block}
+\end{frame}
+
+\begin{frame}
+\frametitle{von Neumann algebras}
+\begin{block}{Definition:}
+Let $\mathcal{H}$ be an Hilbert space. A \emph{von Neumann algebra} is a C*-subalgebra $\mathfrak{A}$ of $\mathcal{L}(\mathcal{H})$ such that $\mathfrak{A}''=\mathfrak{A}$.
+\end{block}
+\begin{block}{Definition:}
+A \emph{factor} is a von Neumann algebra $\mathfrak{A}$ such that
+$$\mathcal{Z}(\mathfrak{A}) = \C1_\mathfrak{A}$$
+\end{block}
+\end{frame}
+
+\begin{frame}
+\frametitle{Gelfand-Naimark-Segal construction}
+\begin{block}{Theorem:}
+Let $\mathcal{A}$ be a C*-algebra and let $\omega$ be a state over $\mathcal{A}$. There exists a representation $(\mathcal{H}_\omega, \varphi_\omega)$ and a unitary cyclic vector $\Omega \in \mathcal{H}_\omega$ such that
+$$\forall u\in \mathcal{A}, \quad \omega(u) = \<\Omega, \varphi_\omega(u)\Omega\>$$
+\end{block}
+This allow us, from the $C^*$-algebra $\mathcal{A}(\mathcal{M})$ and a state $\omega$ over $\mathcal{A}$ to pass to a von Neumann algebra $\mathfrak{A}$ by 
+$$\mathfrak{A} = \varphi_\omega(\mathcal{A}(\mathcal{M}))''$$
+\end{frame}
+
+\begin{frame}
+\frametitle{Type classification of von Neumann algebras}
+\begin{block}{Definition:}
+Let $\mathfrak{A}$ be a von Neumann algebra. A \emph{trace} over $\mathfrak{A}$ is a map $f: \mathfrak{A}_+ \to \R_+\cup \{\infty\}$ such that
+$$f(u+v)=f(u)+f(v) \quad\quad \forall u,v \in \mathfrak{A}_+$$
+$$f(\lambda u) = \lambda f(u) \quad\quad \forall u\in \mathfrak{A}_+, \forall \lambda \in \R_+$$
+$$f(uvu^*) = f(v) \quad \quad \forall u\in \mathfrak{A} \text{ unitary, } \forall v\in \mathfrak{A}_+$$\\
+$f$ is \emph{finite} if $\quad\quad\forall u\in \mathfrak{A}_+, \quad f(u)<\infty$. \\
+$f$ is \emph{semi-finite} if 
+$$\forall u\in \mathfrak{A}_+, \quad f(u) = \sup \{f(v) |\quad v\leq u \text{ and } f(v) <\infty \}$$
+$f$ is \emph{normal} if for all filtered set $F\subset \mathfrak{A}_+$, 
+$$\sup_{v\in F} f(v) = f(\sup_{v\in F}v)$$.
+\end{block}
+
+\end{frame}
+
+\begin{frame}
+\frametitle{Type classification of von Neumann algebras}
+\begin{block}{Definition:}
+Let $\mathfrak{A}$ be a factor. We say that \\
+$\quad$(i) $\mathfrak{A}$ is of type $I$ if $\mathfrak{A}$ is isomorphic to the von Neumann algebra $\mathcal{L}(\mathcal{K})$ for some Hilbert space $\mathcal{K}$. \\
+$\quad$(ii) $\mathfrak{A}$ is of type $II$ if there exist a non-zero semi-finite normal trace on $\mathfrak{A}$. \\
+$\quad$(iii) $\mathfrak{A}$ is of type $III$ if there exist no non-zero semi-finite normal trace on $\mathfrak{A}$. 
+\end{block}
+\end{frame}
+
+\begin{frame}
+\frametitle{Decomposition of the invariant algebra}
+Now suppose that the quantum reference frame $\mathcal{R}$ is compactly stabilised, i.e. that $\Sigma = G/H$ for some compact subgroup $H$. Then the invariant algebra 
+$$[\mathfrak{A} \otimes \mathcal{L}(\mathcal{H}_\mathcal{R})]^{\alpha \otimes \Ad U_\mathcal{R}}$$ 
+can be described in term of the algebra
+$$[\mathfrak{A}\otimes \mathcal{L}(L^2(G))]^{\alpha \otimes \Ad \lambda}$$
+And if we suppose that $G = \R \times \Gamma$ then it can be described in term of the algebra
+$$[\mathfrak{A}\otimes \mathcal{L}(L^2(\R))]^{\alpha_{|\R}}$$
+\end{frame}
+
+\begin{frame}
+\frametitle{Crossed product}
+\begin{block}{Definition:}
+The \emph{crossed product} $\mathfrak{A}\rtimes_\alpha G$ is the von Neumann algebra
+$$\mathfrak{A}\rtimes_\alpha G = (\pi(\mathfrak{A})\cup \rho(G))''\subset \mathcal{L}(L^2(G,\mathcal{H}))$$
+where for each $a\in \mathfrak{A}$, $\pi(a)$ is the operator defined by
+$$[\pi(a)\varphi](g)=\alpha_g(a)\varphi(g)$$
+and where $\rho$ is the right translation action
+$$[\rho(g)\varphi](h) = \Delta_G(g)\varphi(hg)$$ 
+\end{block}
+\begin{block}{Theorem:}
+$$\mathfrak{A}\rtimes_\alpha G \simeq [\mathfrak{A}\otimes \mathcal{L}(L^2(G))]^{\alpha \otimes \Ad \lambda}$$
+\end{block}
+\end{frame}
+
+\begin{frame}
+\frametitle{Type reduction}
+Usually the von Neumann algebra $\mathfrak{A}$ is of type $III$. But we can show that the invariant algebra $[\mathfrak{A} \otimes \mathcal{L}(\mathcal{H}_\mathcal{R})]^{\alpha \otimes \Ad U_\mathcal{R}}$ is of type $II$. \\
+A relevant example that follow all thoses restriction is the static patch of de Sitter spacetime, where the symmetry group of the observer is $G = \R \times \SO(3)$.
+\end{frame}
+
+\end{document}
