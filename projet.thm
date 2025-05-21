@@ -1,48 +1,81 @@
-\contentsline {defi}{{Definition}{1}{C*-algebras}}{5}{defi.1}%
-\contentsline {exe}{{Example}{1}{}}{5}{exe.1}%
-\contentsline {defi}{{Definition}{2}{Morphism}}{5}{defi.2}%
-\contentsline {defi}{{Definition}{3}{C*-subalgebra}}{5}{defi.3}%
-\contentsline {defi}{{Definition}{4}{Concrete C*-algebra}}{5}{defi.4}%
-\contentsline {defi}{{Definition}{5}{Representation}}{6}{defi.5}%
-\contentsline {defi}{{Definition}{6}{hilbertian sum representation}}{6}{defi.6}%
-\contentsline {defi}{{Definition}{7}{Irreducible representation}}{6}{defi.7}%
-\contentsline {defi}{{Definition}{8}{}}{6}{defi.8}%
-\contentsline {defi}{{Definition}{9}{State}}{6}{defi.9}%
-\contentsline {pro}{{Proposition}{1}{}}{6}{pro.1}%
-\contentsline {defi}{{Definition}{10}{Pure state}}{6}{defi.10}%
-\contentsline {pro}{{Proposition}{2}{Cauchy-Schwarz inequality}}{6}{pro.2}%
-\contentsline {thm}{{Theorem}{1}{Gefland-Naimark-Segal construction}}{7}{thm.1.1.1}%
-\contentsline {pro}{{Proposition}{3}{}}{7}{pro.3}%
+\contentsline {defi}{{Definition}{1}{C*-algebras}}{2}{defi.1}%
+\contentsline {exe}{{Example}{1}{}}{2}{exe.1}%
+\contentsline {defi}{{Definition}{2}{Morphism}}{2}{defi.2}%
+\contentsline {defi}{{Definition}{3}{C*-subalgebra}}{2}{defi.3}%
+\contentsline {defi}{{Definition}{4}{Spectrum}}{3}{defi.4}%
+\contentsline {defi}{{Definition}{5}{}}{3}{defi.5}%
+\contentsline {pro}{{Proposition}{1}{}}{3}{pro.1}%
+\contentsline {defi}{{Definition}{6}{}}{3}{defi.6}%
+\contentsline {defi}{{Definition}{7}{State}}{3}{defi.7}%
+\contentsline {pro}{{Proposition}{2}{}}{3}{pro.2}%
+\contentsline {preu}{{proof}{1}{}}{4}{preu.1}%
+\contentsline {defi}{{Definition}{8}{Pure state}}{4}{defi.8}%
+\contentsline {defi}{{Definition}{9}{Invariant state}}{4}{defi.9}%
+\contentsline {defi}{{Definition}{10}{Representation}}{4}{defi.10}%
+\contentsline {thm}{{Theorem}{1}{Gefland-Naimark-Segal construction}}{4}{thm.1.1.1}%
+\contentsline {preu}{{proof}{2}{}}{5}{preu.2}%
+\contentsline {pro}{{Proposition}{3}{}}{5}{pro.3}%
+\contentsline {preu}{{proof}{3}{}}{6}{preu.3}%
+\contentsline {coro}{{Corollary}{1}{}}{6}{coro.1}%
 \contentsline {defi}{{Definition}{11}{Commutant and bicommutant}}{7}{defi.11}%
 \contentsline {defi}{{Definition}{12}{von Neumann algebra}}{7}{defi.12}%
-\contentsline {defi}{{Definition}{13}{Center}}{8}{defi.13}%
-\contentsline {defi}{{Definition}{14}{Factor}}{8}{defi.14}%
-\contentsline {pro}{{Proposition}{4}{}}{8}{pro.4}%
+\contentsline {defi}{{Definition}{13}{Factor}}{7}{defi.13}%
+\contentsline {pro}{{Proposition}{4}{}}{7}{pro.4}%
+\contentsline {preu}{{proof}{4}{}}{7}{preu.4}%
+\contentsline {defi}{{Definition}{14}{}}{7}{defi.14}%
+\contentsline {defi}{{Definition}{15}{Trace}}{8}{defi.15}%
+\contentsline {defi}{{Definition}{16}{}}{8}{defi.16}%
 \contentsline {pro}{{Proposition}{5}{}}{8}{pro.5}%
-\contentsline {defi}{{Definition}{15}{}}{8}{defi.15}%
-\contentsline {pro}{{Proposition}{6}{}}{8}{pro.6}%
-\contentsline {pro}{{Proposition}{7}{}}{8}{pro.7}%
-\contentsline {defi}{{Definition}{16}{}}{9}{defi.16}%
-\contentsline {defi}{{Definition}{17}{Trace}}{9}{defi.17}%
+\contentsline {defi}{{Definition}{17}{}}{8}{defi.17}%
+\contentsline {pro}{{Proposition}{6}{}}{9}{pro.6}%
 \contentsline {defi}{{Definition}{18}{}}{9}{defi.18}%
-\contentsline {pro}{{Proposition}{8}{}}{10}{pro.8}%
-\contentsline {defi}{{Definition}{19}{}}{10}{defi.19}%
-\contentsline {pro}{{Proposition}{9}{}}{10}{pro.9}%
-\contentsline {defi}{{Definition}{20}{}}{10}{defi.20}%
-\contentsline {defi}{{Definition}{21}{}}{10}{defi.21}%
-\contentsline {defi}{{Definition}{22}{}}{11}{defi.22}%
+\contentsline {defi}{{Definition}{19}{}}{9}{defi.19}%
+\contentsline {defi}{{Definition}{20}{}}{9}{defi.20}%
+\contentsline {defi}{{Definition}{21}{Measurable field of von Neumann algebras}}{11}{defi.21}%
+\contentsline {defi}{{Definition}{22}{Direct integral of von Neumann algebra}}{11}{defi.22}%
+\contentsline {thm}{{Theorem}{2}{}}{12}{thm.1.2.2}%
 \contentsline {defi}{{Definition}{23}{Region}}{13}{defi.23}%
 \contentsline {defi}{{Definition}{24}{Algebraic quantum field theory}}{13}{defi.24}%
-\contentsline {defi}{{Definition}{25}{Global gauge transformation}}{13}{defi.25}%
+\contentsline {defi}{{Definition}{25}{Global gauge transformation}}{14}{defi.25}%
 \contentsline {defi}{{Definition}{26}{Coupled combination}}{14}{defi.26}%
-\contentsline {pro}{{Proposition}{10}{}}{14}{pro.10}%
+\contentsline {pro}{{Proposition}{7}{}}{14}{pro.7}%
 \contentsline {defi}{{Definition}{27}{}}{14}{defi.27}%
-\contentsline {defi}{{Definition}{28}{}}{14}{defi.28}%
+\contentsline {defi}{{Definition}{28}{Measurment scheme}}{15}{defi.28}%
 \contentsline {defi}{{Definition}{29}{Gauge-invariance}}{15}{defi.29}%
-\contentsline {pro}{{Proposition}{11}{}}{15}{pro.11}%
-\contentsline {defi}{{Definition}{30}{}}{15}{defi.30}%
-\contentsline {pro}{{Proposition}{12}{}}{15}{pro.12}%
-\contentsline {defi}{{Definition}{31}{}}{15}{defi.31}%
-\contentsline {pro}{{Proposition}{13}{}}{15}{pro.13}%
-\contentsline {thm}{{Theorem}{2}{}}{16}{thm.2.2.2}%
-\contentsline {defi}{{Definition}{32}{Quantum reference frame}}{16}{defi.32}%
+\contentsline {pro}{{Proposition}{8}{}}{15}{pro.8}%
+\contentsline {defi}{{Definition}{30}{G-covariance}}{16}{defi.30}%
+\contentsline {pro}{{Proposition}{9}{}}{16}{pro.9}%
+\contentsline {thm}{{Theorem}{3}{}}{16}{thm.2.2.3}%
+\contentsline {preu}{{proof}{5}{}}{16}{preu.5}%
+\contentsline {defi}{{Definition}{31}{Quantum reference frame}}{17}{defi.31}%
+\contentsline {defi}{{Definition}{32}{}}{18}{defi.32}%
+\contentsline {defi}{{Definition}{33}{Invariant observable algebra}}{19}{defi.33}%
+\contentsline {thm}{{Theorem}{4}{}}{21}{thm.3.1.4}%
+\contentsline {coro}{{Corollary}{2}{}}{21}{coro.2}%
+\contentsline {lem}{{Lemma}{1}{}}{21}{lem.1}%
+\contentsline {preu}{{proof}{6}{}}{21}{preu.6}%
+\contentsline {pro}{{Proposition}{10}{}}{22}{pro.10}%
+\contentsline {preu}{{proof}{7}{}}{22}{preu.7}%
+\contentsline {defi}{{Definition}{34}{Crossed product}}{22}{defi.34}%
+\contentsline {thm}{{Theorem}{5}{}}{22}{thm.3.1.5}%
+\contentsline {pro}{{Proposition}{11}{}}{23}{pro.11}%
+\contentsline {defi}{{Definition}{35}{Spectral decomposition}}{23}{defi.35}%
+\contentsline {defi}{{Definition}{36}{KMS state}}{24}{defi.36}%
+\contentsline {pro}{{Proposition}{12}{}}{24}{pro.12}%
+\contentsline {pro}{{Proposition}{13}{}}{24}{pro.13}%
+\contentsline {pro}{{Proposition}{14}{}}{24}{pro.14}%
+\contentsline {preu}{{proof}{8}{}}{25}{preu.8}%
+\contentsline {thm}{{Theorem}{6}{}}{25}{thm.3.2.6}%
+\contentsline {preu}{{proof}{9}{}}{26}{preu.9}%
+\contentsline {defi}{{Definition}{37}{}}{27}{defi.37}%
+\contentsline {defi}{{Definition}{38}{Field of Hilbert space}}{27}{defi.38}%
+\contentsline {defi}{{Definition}{39}{Direct integral of Hilbert space}}{27}{defi.39}%
+\contentsline {defi}{{Definition}{40}{Measurable operator field}}{28}{defi.40}%
+\contentsline {defi}{{Definition}{41}{Resolution of the identity}}{28}{defi.41}%
+\contentsline {thm}{{Theorem}{7}{}}{28}{thm.A.3.7}%
+\contentsline {pro}{{Proposition}{15}{}}{29}{pro.15}%
+\contentsline {pro}{{Proposition}{16}{}}{29}{pro.16}%
+\contentsline {thm}{{Theorem}{8}{Spectral resolution of auto-adjoint operator}}{29}{thm.A.3.8}%
+\contentsline {defi}{{Definition}{42}{Category}}{30}{defi.42}%
+\contentsline {defi}{{Definition}{43}{Functor}}{30}{defi.43}%
+\contentsline {defi}{{Definition}{44}{Natural transformation}}{31}{defi.44}%

@@ -1,100 +1,6 @@
 \appendixchapter{Hilbert space and Spectral theory}
 
-\section{Hilbert space}
-
-\subsection{Definitions and first properties}
-
-\begin{defi}[Hilbert space]
-Let $\mathcal{H}$ be a complex vector space. \\
-A \emph{scalar product} on $\mathcal{H}$ is a sequilinear form, positively define on $\mathcal{H}$, namely a map $\<,\> : \mathcal{H}\times\mathcal{H} \to \C$ such that
-\be
-	\item (left linearity): 
-	$$\forall x,y,z\in \mathcal{H}, \quad \forall \lambda, \mu \in \C, \quad \<\lambda x + \mu y, z\> = \lambda \< x,z\> + \mu \< y,z\>$$
-	\item (hermiticity): $\forall x,y\in \mathcal{H}, \quad \<x,y\> = \overline{\<y,x\>}$
-	\item (positive-definiteness): 
-	$$\forall x\in \mathcal{H}, \quad \<x,x\> \geq 0 \quad \text{and} \quad \<x,x\> = 0 \iff x = 0$$
-\ee
-The \emph{norm} associated to the scalar product $\<,\>$ is the map defined by 
-$$\lVert.\rVert: x\mapsto \sqrt{\<x,x\>}$$
-A \emph{pre-Hilbert space} is a complex vector space $\mathcal{H}$ equipped with a scalar product $\<,\>$. \\
-A \emph{Hilbert space} is a pre-Hilbert space $(\mathcal{H}, \<,\>)$ complete for the norm associated to the scalar product.
-\end{defi}
-
-\begin{pro}[Cauchy-Schwarz inequality]
-Let $\mathcal{H}$ be an Hilbert space. Then $\forall x,y\in \mathcal{H}$
-$$|\<x,y\>| \leq \rVert x \rVert . \lVert y \rVert$$
-with equality if and only if $x$ and $y$ are proportionnal.
-\end{pro}
-
-\begin{defi}[Orthogonality]
-Let $\mathcal{H}$ be an Hilbert space. Two vector $x$ and $y$ of $\mathcal{H}$ are said \emph{orthogonal} if $\<x,y\> = 0$ and it is denoted by $x\perp y$. \\
-Let $A\subset \mathcal{H}$ be an arbitrary subset of $\mathcal{H}$. The \emph{orthogonal} of $A$ is the closed subspace
-$$A^\perp = \{x\in \mathcal{H} \quad | \quad \forall y\in A, \<x,y\> = 0 \}$$
-\end{defi}
-
-\subsection{Projection on a closed convex subset}
-
-\begin{thm}
-Let $\mathcal{H}$ be an Hilbert space and let $C$ be a non empty closed convex subset of $\mathcal{H}$. Then $\forall x\in \mathcal{H}$, there exist an unique $y\in C$ such that
-$$\lVert x-y\rVert = \min_{z\in C} \lVert x-z\rVert$$
-\end{thm}
-
-\begin{coro}
-Let $\mathcal{H}$ be an Hilbert space and let $F$ be a closed subspace of $\mathcal{H}$. Then
-$$\mathcal{H} = F \oplus F^\perp$$
-\end{coro}
-
-\begin{coro}
-Let $\mathcal{H}$ be an Hilbert space and let $F$ be a subspace of $\mathcal{H}$. Then
-$$F \quad \text{is dense in} \quad \mathcal{H} \iff F^\perp = \{0\}$$
-\end{coro}
-
-\subsection{Riesz-Fréchet's representation theorem}
-
-\begin{defi}[Topological dual]
-Let $\mathcal{H}$ be an Hilbert space. The \emph{topological dual}, denoted by $\mathcal{H}^*$, is the vector space of continuous linear form on $\mathcal{H}$ equipped with the \emph{dual norm} 
-$$\lVert l \rVert = \sup_{x\neq 0} \frac{|l(x)|}{\lVert x\rVert} =  \sup_{\lVert x \rVert \leq 1} \frac{|l(x)|}{\lVert x\rVert} = \sup_{\lVert x \rVert = 1} |l(x)|$$
-\end{defi}
-
-\begin{thm}[Riesz-Fréchet]
-Let $\mathcal{H}$ be an Hilbert space. Then the map
-$$x\in \mathcal{H} \mapsto (y \in \mathcal{H}\mapsto \<y, x\>\in \C)\in \mathcal{H}^*$$
-is an antilinear isometry between $\mathcal{H}$ and $\mathcal{H}^*$.
-\end{thm}
-
-\subsection{Hilbertian sum and hilbertian basis}
-
-\begin{defi}[Hilbertian sum]
-Let $(\mathcal{H}_n)_{n\in\N}$ be a sequence of Hilbert space. The \emph{hilbertian sum} of the $\mathcal{H}_n$ is the vector space 
-$$\overline{\bigoplus_{n\in \N}} \mathcal{H}_n = \left\{ (x_n)_{n\in \N} \in \prod_{n\in \N} \mathcal{H}_n \quad | \quad \sum_{n\in \N} \lVert x_n \rVert ^2< \infty \right\}$$
-equipped with the scalar product
-$$\< (x_n)_{n\in \N}, (y_n)_{n\in\N}\> = \sum_{n\in \N} \<x_n, y_n\>$$
-witch make it an Hilbert space.
-\end{defi}
-
-\begin{pro}[Parseval's theorem]
-Let $\mathcal{H}$ be an Hilbert space and let $(F_n)_{n\in \N}$ be a sequence of closed subspaces of $\mathcal{H}$ such that
-\be
-	\item the subspaces $F_n$ are mutually orthogonal
-	\item $\displaystyle\bigoplus_{n\in \N} F_n$ is dense in $\mathcal{H}$
-\ee
-Then there existe an unique isomorphism between $\mathcal{H}$ and $\overline{\bigoplus}_{n\in \N} F_n$ such that on each $F_n$ coincide with the canonical injection of $F_n$ in $\overline{\bigoplus}_{n\in \N} F_n$.
-\end{pro}
-
-\begin{defi}[hilbertian basis]
-Let $\mathcal{H}$ be an Hilbert space. A \emph{hilbertian basis} is a sequence $(e_n)_{n\in \N}$ of unitary vector of $\mathcal{H}$ such that
-$$\mathcal{H} = \overline{\bigoplus_{n\in \N}} \C e_n$$
-\end{defi}
-
-\begin{pro}
-An Hilbert space admit an hilbertian basis if and only if it is separable.
-\end{pro}
-
-\begin{pro}
-Two separable Hilbert spaces are isomorphic.
-\end{pro}
-
-\subsection{Hilbertian tensor product}
+\section{Tensor product of Hilbert space}
 
 \begin{defi}
 Let $\mathcal{H}$ and $\mathcal{K}$ be two Hilbert space. The vector space $\mathcal{H}\otimes\mathcal{K}$ has a structure of a pre-Hilbert space with the inner product
@@ -102,98 +8,41 @@ $$\< x_1\otimes y_1, x_2\otimes y_2\> = \< x_1, x_2\>\<y_1, y_2\>$$
 The completion of $\mathcal{H}\otimes\mathcal{K}$, denoted by $\mathcal{H}\overline\otimes\mathcal{K}$ is called the \emph{hilbertian tensor product} of $\mathcal{H}$ and $\mathcal{K}$.
 \end{defi}
 
-\subsection{Hilbertian integral}
+\section{Direct integral of Hilbert space}
 
 \begin{defi}[Field of Hilbert space]
-Let $(X, \mathcal{B}, \mu)$ be a measure space. \\
-A \emph{field of Hilbert space} on $X$ is a familly of Hilbert space $(\mathcal{H}_x)_{x\in X}$. \\
-A \emph{vector field} on $X$ is an element of the complex vector space (for the pointwise laws).
-$$\mathcal{F}=\quotient{\left (\prod_{x\in X} \mathcal{H}_x \right)}{\sim}$$
+Let $(\Gamma, \mathcal{B}, \mu)$ be a measure space and suppose that $\mu$ is $\sigma$-finite. \\
+A \emph{field of Hilbert space} on $\Gamma$ is a familly of Hilbert space $(\mathcal{H}_\gamma)_{\gamma\in \Gamma}$. \\
+A \emph{vector field} on $\gamma$ is an element of the complex vector space (for the pointwise laws).
+$$\mathcal{F}=\quotient{\left (\prod_{\gamma\in \Gamma} \mathcal{H}_\gamma \right)}{\sim}$$
 where the equivalence relation $\sim$ is the equality of vector field $\mu$-almost everywhere.
 \end{defi}
 
-\begin{defi}[Hilbertian integral]
-Let $(X, \mathcal{B}, \mu)$ be a measure space and let $(\mathcal{H}_x)_{x\in X}$ be a field of Hilbert space. The \emph{hilbertian integral} of the $\mathcal{H}_x$ is the space
-$$\int^\oplus_X \mathcal{H}_xd\mu(x)\subset \mathcal{F}$$
-of vector fields $v\in \mathcal{F}$ such that the map $x\mapsto \lVert v(x)\rVert \in L^2(X,\mathcal{B}, \mu)$. \\
+\begin{defi}[Direct integral of Hilbert space]
+Let $(\Gamma, \mathcal{B}, \mu)$ be a measure space and suppose that $\mu$ is $\sigma$-finite. Let $(\mathcal{H}_\gamma)_{\gamma\in \Gamma}$ be a field of Hilbert space. The \emph{direct integral} of the $\mathcal{H}_\gamma$ is the space
+$$\mathcal{H} = \int^\oplus_\Gamma \mathcal{H}_\gamma d\mu(\gamma)\subset \mathcal{F}$$
+of vector fields $v\in \mathcal{F}$ such that 
+\be
+	\item the map $\gamma\mapsto \lVert v(\gamma)\rVert$ is $\mu$-measurable and 
+	$$\int_\Gamma \lVert v(\gamma)\rVert^2d\mu(\gamma) < \infty$$
+	\item if $u\in \mathcal{F}$ is such that if forall $v\in \mathcal{H}$ the map $\gamma \mapsto \<v(\gamma), u(\gamma)\>$ is $\mu$-measurable then $u\in \mathcal{H}$
+	\item there exist a sequence $(v_n)_{n\in \N}$ in $\mathcal{H}$ such that forall $\gamma \in \Gamma$ the sequence $(v_n(\gamma))_{n\in \N}$ is total in $\mathcal{H}_\gamma$
+
+\ee 
 Equipped with the scalar product
-$$\<u, v\> = \int_X \<u(x), v(x)\>d\mu(x)$$
-the hilbertian integral is an Hilbert space.
+$$\<u, v\> = \int_\Gamma \<u(\gamma), v(\gamma)\>d\mu(\gamma)$$
+the direct integral of the $\mathcal{H}_\gamma$ is an Hilbert space.
 \end{defi}
 
-
-\subsection{Bounded operators}
-
-\begin{defi}[Bounded operator]
-A \emph{bounded operator} on an Hilbert space $\mathcal{H}$ is a continuous linear map $T:\mathcal{H}\to\mathcal{H}$. \\   
-The normed algebra of bounded operator on $\mathcal{H}$ are denoted by $\mathcal{L}(\mathcal{H})$ with the operator norm
-$$\lVert T \rVert = \sup_{x \neq 0} \frac{\lVert Tx \rVert}{\lVert x\rVert} = \sup_{\lVert x \rVert \leq 1} \frac{\lVert Tx \rVert}{\lVert x\rVert} = \sup_{\lVert x \rVert = 1} \lVert Tx \rVert$$
-\end{defi}
-
-\begin{defi}[Unitary operator]
-A bounded operator $T$ is \emph{unitary} if
-$$\forall x \in \mathcal{H}, \quad \lVert Tx \rVert = \lVert x \rVert \quad \text{et} \quad T(\mathcal{H}) = \mathcal{H}$$
-The group of unitary operator on $\mathcal{H}$ are denoted by $\mathcal{U}(\mathcal{H})$.
-\end{defi}
-
-\begin{defi}[Positive operator]
-A bounded operator $T$ is \emph{positive} if 
-$$\forall x\in \mathcal{H}, \quad \< x, Tx\> \in \R_+$$
-\end{defi}
-
-\subsection{Adjoint}
-
-\begin{defi}[Adjoint]
-Let $T\in \mathcal{L}(\mathcal{H})$ be a bounded operator on an Hilbert space $\mathcal{H}$. There exist an unique bounded operator $T^*$, named \emph{adjoint} of $T$ and such that 
-$$\forall x,y\in \mathcal{H}, \quad \<x, Ty\> = \< T^*x, y\>$$
-\end{defi}
-
-\begin{pro}
-Let $\mathcal{H}$ be an Hilbert space. Let $S,T\in \mathcal{L}(\mathcal{H})$ and let $\lambda, \mu\in \C$, then
+\begin{defi}[Measurable operator field]
+Let $(\mathcal{H}_\gamma)_{\gamma\in\Gamma}$ and $(\mathcal{K}_\gamma)_{\gamma\in\Gamma}$ be two measurable field of Hilbert space. An \emph{measurable bounded operator field} is the data $T\in \prod_{\gamma\in\Gamma}\mathcal{L}(\mathcal{H}_\gamma, \mathcal{K}_\gamma)$ such that 
 \be
-	\item $(T^*)^* = T$
-	\item $(\lambda S + \mu T)^* = \overline\lambda S^* + \overline\mu T^*$
-	\item $(ST)^* = T^*S^*$
-	\item $\lVert T^* \rVert = \lVert T \rVert$
-	\item if $T$ is bijective then $(T^*)^{-1} = (T^{-1})^*$
+	\item for all vector field $v\in \int^\otimes_\Gamma \mathcal{H}_\gamma d\mu(\gamma)$, the vector field $\gamma \in \Gamma\mapsto T(\gamma)v(\gamma)\in \mathcal{K}_\gamma$ is measurable
+	\item the map $\gamma \mapsto \lVert T(\gamma) \rVert$ lies in $L^\infty(\Gamma, \mu)$ 
 \ee
-\end{pro}
-
-\begin{defi}[bounded auto-adjoint operator]
-A bounded operator $T$ on an Hilbert space $\mathcal{H}$ is \emph{auto-adjoint} if 
-$$T = T^*$$
 \end{defi}
 
-\begin{pro}
-A positive bounded operator is auto-adjoint.
-\end{pro}
-
-\section{Spectral theory}
-
-\subsection{Spectrum of a bounded operator}
-
-\begin{defi}
-Let $T\in \mathcal{L}(\mathcal{H})$ be a bounded operator on an Hilbert space $\mathcal{H}$.The \emph{spectrum} of $T$, denoted by $\Sp(T)$, is the set of $\lambda \in \C$ such that $T-\lambda \id$ is not bijective. 
-\end{defi}
-
-\begin{pro}
-Soit $T\in \mathcal{L}(\mathcal{H})$ un opérateur borné sur un espace de Hilbert $\mathcal{H}$ et soit $\lambda \in \C$. Alors
-\be
-	\item $$\Sp(T+\lambda\id) = \Sp(T) + \lambda$$
-
-	\item if $\lambda \neq 0$ then 
-	$$\Sp(\lambda T) = \lambda \Sp(T)$$ 
-
-	\item if $T$ is bijective then
-	$$\Sp(T^{-1}) = \Sp(T)^{-1}$$
-\ee
-\end{pro}
-
-\subsection{Spectral resolution of bounded auto-adjoint operator}
-
-\begin{defi}[Orthogonal projector]
-An \emph{orthogonal projector} is a bounded auto-adjoint operator $P\in \mathcal{L}(\mathcal{H})$ on an Hilbert space $\mathcal{H}$ such that $P^2 = P$.
-\end{defi}
+\section{Spectral resolution of bounded auto-adjoint operator}
 
 \begin{defi}[Resolution of the identity]
 Let $\mathcal{H}$ be an Hilbert space. A familly $(P_\lambda)_{\lambda\in \R}$ of bounded auto-adjoint operators of $\mathcal{H}$ is a \emph{resolution of the identity} if 

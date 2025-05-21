@@ -1,0 +1,170 @@
+\chapitre{Type reduction of the invariant observable algebra}
+
+Now we have explained the framework that allow us to construct the invariant observable algebra with measurment schemes and with a quantum reference frame, we will explain in this chapter the type reduction phenomena of the observable algebra. First, we will come back to von Neumann algebra since with the Gefland-Naimark-Segal construction, we can construct a von Neumann algebra from $\mathcal{A}(\mathcal{M})$ and a state $\omega$ defined by $\mathfrak{A} = \varphi_\omega(\mathcal{A}(\mathcal{M}))'' \subset \mathcal{L}(\mathcal{H}_S)$. In fact, by restriction, for any region $N$ of $\mathcal{M}$ we produce a von Neumann algebra $\mathfrak{A}(N)$. Also suppose that the state $\omega$ is invariant under $\alpha: G \to \Aut(\mathcal{A}(\mathcal{M}))$ so that the group action on $\mathfrak{A}$ is implemented via a unitary representation $U_S: G \to \Aut \mathfrak{A}$, i.e. we have $\alpha = \Ad U_S$. Note that if a region $N$ of $\mathcal{M}$ is closed under the action of $G$ the von Neumann algebra $\mathfrak{A}(N)$ is also closed under the action $\alpha$. In that case, the invariant observable algebra $(\mathfrak{A}\otimes \mathcal{L}(\mathcal{H}_\mathcal{R}))^{\alpha \otimes \Ad U_\mathcal{R}}$ is a von Neumann algebra as the commutant of a unitary group. \\
+
+\section{Decomposition of the invariant observable algebra}
+\subsection{Compactly stabilised quantum reference frames}
+
+From now we suppose that the quantum frame $\mathcal{R}$ is compactly stabilised. This will be sufficiently general four our study. So, let's write $\Sigma = G/H$ where $H$ is a compact subgroup. Also suppose that $G/H$ admit a non-zero left G-invariant measure. Let $\lambda: G \to \mathcal{U}(L^2(G))$ denote the action of left translations of $G$ on $L^2(G)$ defined by
+$$[\lambda(g)\psi](h) = \psi(g^{-1}h) \quad \forall \psi\in L^2(G), \quad \forall g,h\in G$$
+Also recall that for any map $f\in L^\infty(G)$ one can define an operator $T_f \in \mathcal{L}(L^2(G))$ defined by
+$$T_f\psi = f\psi \quad \forall \psi \in L^2(G)$$
+Denote by $\pi: G \to G/H$ the canonical surjection, one can define a projector valued measure $P: \Bor(G/H)\to \mathcal{L}(L^2(G))$ by
+$$P(X) = T_{\mathbb{1}_{\pi^{-1}(X)}}$$
+
+\begin{thm}
+Let $(G/H, \mathcal{H}, U, E)$ be a compactly stabilised quantum reference frame. Then there exists a separable Hilbert space $\mathcal{K}$ and an isometry $V: \mathcal{H} \to \mathcal{K} \otimes L^2(G)$ such that for all $g\in G$ and all $X\in \Bor(G/H)$
+$$U(g) = V^*(\id_\mathcal{K}\otimes \lambda(g))V \quad \text{and} \quad E(X) = V^*(\id_\mathcal{K}\otimes P(X))V$$
+Conversely, let $V: \mathcal{H} \to \mathcal{K}\otimes L^2(G)$ be an isometry between two separable Hilbert space such that for all $g\in G$
+$$(\id_\mathcal{K}\otimes \lambda(g))VV^* = VV^*(\id_\mathcal{K}\otimes \lambda(g))$$
+Then the data $(G/H, \mathcal{H}, V^*(\id_\mathcal{K}\otimes \lambda)V, V^*(\id_\mathcal{K}\otimes P)V)$ is a compactly stabilised quantum reference frame.
+\end{thm}
+
+\begin{coro}
+The quantum reference frame $\mathcal{R}$ is unitary equivalent to the quantum frame
+$$(G/H, \mathcal{H}_\mathcal{R}, (\id_\mathcal{K}\otimes \lambda)_{|\mathcal{H}_\mathcal{R}}, p(\id_\mathcal{K}\otimes P)_{|\mathcal{H}_\mathcal{R}})$$
+Where $p\in \mathcal{L}(\mathcal{K}\otimes L^2(G))$ is a projector that commute with $\id_{\mathcal{K}}\otimes \lambda(g)$ for all $g\in G$. And where $\mathcal{H}_\mathcal{R} = p(\mathcal{K}\otimes L^2(G))$.
+\end{coro}
+
+Therefore, we can assume without loss of generality that the quantum reference frame $\mathcal{R}$ is of this form. \\
+
+\begin{lem}
+Let $\mathfrak{A}$ be a von Neumann algebra and let $\alpha: G\to \Aut\mathfrak{A}$. For every projector $p\in \mathfrak{A}^\alpha$ we have
+$$(p\mathfrak{A}p)^\alpha = p\mathfrak{A}^\alpha p$$
+\end{lem}
+\begin{preu}
+Since $p\mathfrak{A}p\subset \mathfrak{A}$ we have $(p\mathfrak{A}p)^\alpha = p(p\mathfrak{A}p)^\alpha p \subset p\mathfrak{A}^\alpha p$. \\
+Conversely, let $pap\in p\mathfrak{A}^\alpha p$ we have
+$$\alpha_g(pap) = \alpha_g(p)\alpha_g(a)\alpha_g(p) = pap$$
+Hence, $pap\in (p\mathfrak{A}p)^\alpha$ and therefore $(p\mathfrak{A}p)^\alpha = p\mathfrak{A}^\alpha p$.
+\end{preu}
+
+\begin{pro}
+We have 
+$$
+[\mathfrak{A} \otimes \mathcal{L}(\mathcal{H}_\mathcal{R})]^{\alpha \otimes \Ad U_\mathcal{R}} = (\id \otimes p)[\mathfrak{A}\otimes \mathcal{L}(\mathcal{K}\otimes L^2(G))]^{\alpha \otimes \Ad (\id_\mathcal{K} \otimes \lambda)}(\id\otimes p)$$
+and
+$$[\mathfrak{A}\otimes \mathcal{L}(\mathcal{K}\otimes L^2(G))]^{\alpha \otimes \Ad (\id_\mathcal{K} \otimes \lambda)_{|\mathcal{H}_\mathcal{R}}} = [\mathfrak{A}\otimes \mathcal{L}(L^2(G))]^{\alpha \otimes \Ad \lambda} \otimes \mathcal{L}(\mathcal{K})$$
+\end{pro}
+\begin{preu}
+Direct from the lemma.
+\end{preu}
+
+\subsection{Crossed product}
+
+Now with the discussion above, we need to focus on the von Neumann algebra $[\mathfrak{A}\otimes \mathcal{L}(L^2(G))]^{\alpha \otimes \Ad \lambda}$ that will be isomorphic to the crossed product that we now present. \\
+
+\begin{defi}[Crossed product]
+Let $\mathfrak{A}\subset \mathcal{L}(\mathcal{H}_S)$ be a von Neumann algebra, let $G$ be a locally compact, second countable and Hausdorff group with an action $\alpha: G \to \Aut\mathfrak{A}$ such that the map $(g, x) \mapsto \alpha_g(x)$ is weakly continuous in $g$ for $x$ fixed. \\
+For each $a\in \mathfrak{A}$ we define an operator $\pi(a)\in \mathcal{L}(L^2(G, \mathcal{H}))$ such that for $\varphi \in L^2(G, \mathcal{H})$ and for $g\in G$
+$$[\pi(a)\varphi](g) = \alpha_g(a)\varphi(g)$$ 
+Also, consider the right translation action $\rho: G \to \mathcal{U}(L^2(G, \mathcal{H}))$ defined for $\varphi \in L^2(G, \mathcal{H})$ and for $g, h\in G$ by
+$$[\rho(g)\varphi](h) = \Delta_G(g)\varphi(hg)$$
+where $\Delta_G:G\to  \R_+^*$ is the modular function. \\
+The \emph{crossed product} $\mathfrak{A} \rtimes_\alpha G$ is the von Neumann algebra defined by
+$$\mathfrak{A} \rtimes_\alpha G = (\pi(\mathfrak{A})\cup \rho(G))'' \subset \mathcal{L}(L^2(G, \mathcal{H}))$$
+\end{defi}
+
+\begin{thm}
+Let $\mathfrak{A}\subset \mathcal{L}(\mathcal{H})$ be a von Neumann algebra, let $G$ be a locally compact, second countable and Hausdorff group with an action $\alpha: G \to \Aut\mathfrak{A}$ such that the map $(g, x) \mapsto \alpha_g(x)$ is weakly continuous in $g$ for $x$ fixed. Consider $\mathfrak{A}\otimes \mathcal{L}(L^2(G))$ acting naturally on $L^2(G, \mathcal{H})$. Then 
+$$\mathfrak{A} \rtimes_\alpha G \simeq [\mathfrak{A}\otimes \mathcal{L}(L^2(G))]^{\alpha \otimes \Ad \lambda}$$
+\end{thm}
+
+\subsection{Particular case when $G = \R \times \Gamma$ with $\Gamma$ compact}
+
+In the static patch of de Sitter spacetime, which is the example that guide us in all this project, the symmetry group of the observer is $G = \R \times \SO(3)$. So we will restrict ourselves to the case where $G = \R \times \Gamma$ with $\Gamma$ a compact group. \\ 
+
+\begin{pro}
+Let $(\R\times \Gamma/H, \mathcal{H}, U, E)$ be a compactly stabilised quantum reference frame for the group $\R\times \Gamma$. Then 
+$$\mathcal{H} \simeq \int_\R^\otimes \mathcal{K}(\xi)d\xi$$
+Also there exist a measurable field of unitary representation $(U_H(\xi))_{\xi\in \R}$ of $\Gamma$ such that for all $\psi \in \int_\R^\otimes \mathcal{K}(\xi)d\xi$ we have
+$$[U(t, g)\psi](\xi) = e^{it\xi}[U_H(\xi)(g)]\psi(\xi)$$
+This decomposition is unique up to almost everywhere unitary equivalence of the field $\mathcal{K}(\xi)$.
+\end{pro}
+
+\begin{defi}[Spectral decomposition]
+Let $(\R\times \Gamma/H, \mathcal{H}, U, E)$ be a compactly stabilised quantum reference frame for the group $\R\times \Gamma$. The direct integral of Hilbert space 
+$$\int_\R^\otimes \mathcal{K}(\xi)d\xi$$
+is called the \emph{spectral decomposition} of the quantum reference frame. \\
+Also we define the \emph{spectral multiplicity function} $m_U : \R \to \N \cup \{\infty\}$ given by
+$$m(\xi) = \dim \mathcal{K}(\xi)$$
+\end{defi}
+
+Now recall that we have parameterise the von Neumann algebra $[\mathfrak{A} \otimes \mathcal{L}(\mathcal{H}_\mathcal{R})]^{\alpha \otimes \Ad U_\mathcal{R}}$ by the von Neumann algebra $[\mathfrak{A}\otimes \mathcal{L}(L^2(G))]^{\alpha \otimes \Ad \lambda}$. But here, we have 
+\begin{eqnarray*}
+[\mathfrak{A}\otimes \mathcal{L}(L^2(G))]^{\alpha \otimes \Ad \lambda} &=& [\mathfrak{A}\otimes \mathcal{L}(L^2(\R)\otimes L^2(\Gamma))]^{\alpha \otimes \Ad \lambda_\R \times \lambda_\Gamma} \\
+&=& \Big[[\mathfrak{A}\otimes \mathcal{L}(L^2(\R)\otimes L^2(\Gamma))]^{\alpha_{|\R}\otimes \Ad (\lambda_\R \otimes \id_{L^2(\Gamma)})}\Big]^{\alpha_{|\Gamma}\otimes \Ad (\id_{L^2(\R)}\otimes \lambda_\Gamma)} \\
+&=& \Big[ [\mathfrak{A}\rtimes_{\alpha_{|\R}}\R] \otimes \mathcal{L}(L^2(\Gamma))\Big]^{\alpha_{|\Gamma}\otimes \Ad (\id_{L^2(\R)}\otimes \lambda_\Gamma)} \\
+&=& [\mathfrak{A}\rtimes_{\alpha_{|\R}}\R]\rtimes_{\alpha_{|\Gamma}\otimes \Ad (\id_{L^2(\R)}\otimes \lambda_\Gamma)} \Gamma
+\end{eqnarray*}
+
+\section{Type reduction of the invariant observable algebra}
+
+With all the assumption that we have made, we have now characterised the invariant observable algebra $(\mathfrak{A}\otimes \mathcal{L}(\mathcal{H}_\mathcal{R}))^{\alpha \otimes \Ad U_\mathcal{R}}$ in term of the algebra $\mathfrak{A}\rtimes_{\alpha_{|\R}}\R$. So we will first show that the algebra $\mathfrak{A}\rtimes_{\alpha_{|\R}}\R$ is of type $II$ and therefore the invariant observable algebra also.
+
+\subsection{KMS states}
+
+\begin{defi}[KMS state]
+Let $\mathfrak{A}$ be a von Neumann algebra with an action $\alpha: \R \to \Aut \mathfrak{A}$ and let $\omega$ be a normal state on $\mathfrak{A}$ is a \emph{KMS state} with respect to $\alpha$ of inverse temperature $\beta > 0$ if for each $a, b\in \mathfrak{A}$ there exist a bounded continuous function 
+$$F_{a,b}:S_\beta \to \C$$
+where $S_\beta = \{z\in \C | 0 \leq \Ima z \leq \beta \}$ and such that $F_{a,b}$ is holomorphic on the interior of $S_\beta$ and such that for all $t\in \R$  
+$$F_{a,b}(t) = \omega(a\alpha_t(b)) \quad \text{and} \quad F_{a,b}(t+i\beta) = \omega(\alpha_t(a)b)$$
+\end{defi}
+
+\begin{pro}
+Let $\mathfrak{A}$ be a von Neumann algebra and let $\phi: \mathfrak{A} \to \C$ a faithfull positive normal linear form. There exist a unique strongly continuous group action $\sigma: \R \to \Aut \mathfrak{A}$ such that for any $a,b\in \mathfrak{A}$ there exist a bounded and continuous function 
+$$F_{a,b}: \{z\in \C | 0\leq \Ima z \leq 1\} \to \C$$
+holomorphic on the interior of its domain and such that for all $t\in \R$
+$$F_{a,b}(t) = \phi(\sigma_t(a)b) \quad \text{and} \quad F_{a,b}(t+i) = \phi(b\sigma_t(a)) $$
+Such a $\sigma$ is called the \emph{modular action} of $\phi$.
+\end{pro}
+
+\begin{pro}
+Let $\mathfrak{A}$ be a von Neumann algebra with an action $\alpha: \R \to \Aut \mathfrak{A}$, let $\omega$ be a KMS state on $\mathfrak{A}$ with respect to $\alpha$ of inverse temperature $\beta > 0$, and let $\sigma : \R \to \Aut \mathfrak{A}$ be the modular action associated to $\omega$. Then
+$$\sigma_t = \alpha_{-\beta t}$$
+\end{pro}
+
+\subsection{Semi-finiteness of the invariant observable algebra}
+
+\begin{pro}
+Let $\mathfrak{A}$ be a von Neumann algebra and let $\sigma$ be the modular action associated to the state $\omega$. Then the crossed product $\mathfrak{A} \rtimes_\sigma \R$ admit a faithfull normal semifinite trace. Therefore $\mathfrak{A} \rtimes_\sigma \R$ is a semifinite von Neumann algebra.
+\end{pro}
+\begin{preu}
+We will not write the full proof but we only construct the trace on $\mathfrak{A} \rtimes_\sigma \R$. Recall that from the Gefland-Naimark-Segal construction we dispose of a cyclic vector $\Omega$ and we require the Fourier transform $\mathcal{F}\in \mathcal{U}(L^2(\R))$. Now for a compact $K\subset \R$ we define a vector $\psi_K \in L^2(\R, \mathcal{H}_S)$
+$$\psi_K(t) = (\mathcal{F}^*f_K)(t)\Omega$$
+where $f_K\in L^2(\R)$ is given by 
+$$f_K(\xi) = \mathbb{1}_K(\xi)e^{\frac{\xi}{2}}$$
+Then we define the positive linear form $\tau_K : \mathfrak{A} \rtimes_\sigma \R \to \C$ by
+$$\tau_K(a) = \< \psi_K, a \psi_K\>$$
+for $a \in \mathfrak{A} \rtimes_\sigma \R$. \\
+And therefore we define the trace $\tau: (\mathfrak{A} \rtimes_\sigma \R)_+ \to \R \cup \{\infty\}$ by
+$$\tau (a) = \sup_{K\subset \R \text{ compact}} \tau_K(a)$$
+for $a\in (\mathfrak{A} \rtimes_\sigma \R)_+$.
+\end{preu}
+
+\begin{thm}
+If there exist an invariant faithfull normal KMS state $\omega: \mathfrak{A} \to \C$ of inverse temperature $\beta>0$ with respect to the action $\alpha_{|\R}$. Then the invariant observable algebra 
+$$(\mathfrak{A}\otimes \mathcal{L}(\mathcal{H}_\mathcal{R}))^{\alpha \otimes \Ad U_\mathcal{R}}$$
+is of type $II$. \\
+If moreover 
+$$\int_\R e^{-\beta \xi}m_\mathcal{R}(\xi)d\xi < \infty$$
+where $m_\mathcal{R}$ is the spectral multiplicity function of the quantum reference frame $\mathcal{R}$, then the invariant observable algebra is of type $I$.
+\end{thm}
+\begin{preu}
+As before, we will only construct the trace. \\
+Since $\mathcal{H}_\mathcal{R} \simeq p(L^2(\R)\otimes L^2(\Gamma)\otimes \mathcal{K})$ where $p\in \lambda_\R(\R)'\otimes \lambda_\Gamma(\Gamma)'\otimes \mathcal{L}(\mathcal{K})$ we can consider the algebra 
+$$[\mathfrak{A}\otimes \mathcal{L}(\mathcal{H}_\mathcal{R})]^{\alpha_{|\R}\otimes (\Ad U_\mathcal{R})_{|\R}} = (\id_{\mathcal{H}_S}\otimes p)[(\mathfrak{A}\rtimes_{(\Ad U_\mathcal{R})_{|\R}}\R )\otimes \mathcal{L}(L^2(\Gamma)\otimes \mathcal{K})](\id_{\mathcal{H}_S}\otimes p)$$
+Since $\mathfrak{A}$ admit a faithfull normal KMS state $\omega$ of inverse temperature $\beta > 0$ it follows that $\alpha_{|\R}(t, .) = \sigma(-\frac{t}{\beta}, .)$ where $\sigma$ is the modular action associated to $\omega$. Denote by $V \in \mathcal{U}(L^2(\R, \mathcal{H}_S))$ the isometry such that $\mathfrak{A}\rtimes_{(\Ad U_\mathcal{R})_{|\R}}\R = V (\mathfrak{A} \rtimes_\sigma \R)V^*$ given by
+$$(V\psi)(t) = \frac{1}{\sqrt{\beta}}\psi\Big(-\frac{t}{\beta}\Big)$$ 
+Let $\tau_0$ be the semifinite trace on $\mathfrak{A} \rtimes_\sigma \R$, we define also a semifinite trace $\tau_1$ on $\mathfrak{A}\rtimes_{(\Ad U_\mathcal{R})_{|\R}}\R$, given by
+$$\tau_1(x) = \tau_0(V^*xV)$$
+Also recall that $\mathcal{L}(L^2(\Gamma)\otimes \mathcal{K})$ is a type $I$ factor and then denote by $\tau_2$ the trace on this factor. \\
+Therefore, we can define the trace on $(\mathfrak{A}\rtimes_{(\Ad U_\mathcal{R})_{|\R}}\R) \otimes \mathcal{L}(L^2(\Gamma)\otimes \mathcal{K})$ by 
+$$\tau = \tau_1 \otimes \tau_2$$
+And since $(\id_{\mathcal{H}_S}\otimes p)\in (\mathfrak{A}\rtimes_{(\Ad U_\mathcal{R})_{|\R}}\R) \otimes \mathcal{L}(L^2(\Gamma)\otimes \mathcal{K})_+$, we have 
+$$[\mathfrak{A}\otimes \mathcal{L}(\mathcal{H}_\mathcal{R})]^{\alpha_{|\R}\otimes (\Ad U_\mathcal{R})_{|\R}}_+ \subset [(\mathfrak{A}\rtimes_{(\Ad U_\mathcal{R})_{|\R}}\R) \otimes \mathcal{L}(L^2(\Gamma)\otimes \mathcal{K})]_+$$
+And since we have 
+$$[\mathfrak{A}\otimes \mathcal{L}(\mathcal{H}_\mathcal{R})]^{\alpha \otimes \Ad U_\mathcal{R}} \subset [\mathfrak{A}\otimes \mathcal{L}(\mathcal{H}_\mathcal{R})]^{\alpha_{|\R}\otimes (\Ad U_\mathcal{R})_{|\R}}$$
+The trace $\tau$ is define on the whole invariant observable algebra.
+\end{preu}
+

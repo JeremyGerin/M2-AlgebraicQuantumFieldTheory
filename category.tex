@@ -1,0 +1,43 @@
+\appendixchapter{Categories, functors, natural transformations}
+
+\begin{defi}[Category]
+A \emph{category} is the data of
+\be
+	\item a collection $\mathcal{C}$ called \emph{objets}
+	\item for all $X, Y \in \mathcal{C}$ a set $\mathcal{C}(X,Y)$ whose element are called \emph{morphisms}
+	\item for all $X,Y,Z \in \mathcal{C}$ a map $\circ : \mathcal{C}(Y, Z)\times\mathcal{C}(X, Y) \to \mathcal{C}(X, Z)$ called \emph{composition}
+	\item for all $X\in \mathcal{C}$, of a $\id_X \in \mathcal{C}(X,X)$ called \emph{identity}
+\ee 
+such that
+\be 
+	\item the sets $\mathcal{C}(X,Y)$ are disjoint
+	\item for all $X,Y,Z,T\in \mathcal{C}$ and for all $f\in \mathcal{C}(Z,T)$, $g\in \mathcal{C}(Y,Z), h\in \mathcal{C}(X,Y)$ 
+	$$f\circ(g\circ h) = (f\circ g) \circ h$$
+	\item for all $X,Y\in C$ and for all $f\in \mathcal{C}(X,Y)$
+	$$\id_Y \circ f = f = f\circ \id_X$$
+\ee 
+\end{defi}
+
+\begin{defi}[Functor]
+Let $\mathcal{C}, \mathcal{D}$ be two categories, a \emph{functor} $\mathcal{F}: \mathcal{C} \to \mathcal{D}$ is the data of
+\be
+	\item a map $\mathcal{F}: X\in\mathcal{C} \mapsto \mathcal{F}(X)\in\mathcal{D}$ between objects
+	\item for every $X,Y \in \mathcal{C}$ a map $\mathcal{F}: \mathcal{C}(X,Y) \to \mathcal{D}(\mathcal{F}(X), \mathcal{F}(Y))$
+\ee 
+such that
+\be
+	\item $\mathcal{F}(f\circ g) = \mathcal{F}(f)\circ \mathcal{F}(g)$
+	\item $\mathcal{F}(\id_X) = \id_{\mathcal{F}(X)}$
+\ee
+\end{defi}
+
+\begin{defi}[Natural transformation]
+Let $\mathcal{C}, \mathcal{D}$ be two categories and let $\mathcal{F}, \mathcal{G}: \mathcal{C} \to \mathcal{D}$ be two functor. A \emph{natural transformation} $\varphi: \mathcal{F} \to \mathcal{G}$ is a collection of morphism $\varphi_X : \mathcal{F}(X) \to \mathcal{G}(X)$ for $X\in \mathcal{C}$ such that for all $X, Y\in \mathcal{C}$ and for all $f\in \mathcal{C}(X, Y)$ the diagrams commute
+$$\begin{tikzcd}
+\mathcal{F}(X) \arrow[r, "\varphi_X"] \arrow[d, "\mathcal{F}(f)"] 
+& \mathcal{G}(X) \arrow[d, "\mathcal{G}(f)"] \\
+\mathcal{F}(Y) \arrow[r, "\varphi_Y"] 
+& \mathcal{G}(Y)
+\end{tikzcd}$$
+If all the $\varphi_X$ are isomorphism we talk about a \emph{natural isomorphism}.
+\end{defi}

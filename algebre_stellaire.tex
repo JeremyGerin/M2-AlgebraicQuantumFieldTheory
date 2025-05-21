@@ -1,5 +1,7 @@
 \chapitre{C*-algebras and von Neumann algebras}
 
+In this chapter we will present the algebraic structures that we need for this project, namely the $C^*$-algebras and the von Neumann algebras. 
+
 \section{C*-algebras}
 
 \subsection{Definitions}
@@ -29,76 +31,139 @@ A \emph{morphism of C*-algebras} is a continuous morphism of algebras $\varphi: 
 Let $\mathcal{A}$ be a C*-algebra. A \emph{C*-subalgebra} $\mathcal{B}$ of $\mathcal{A}$ is a subalgebra of $\mathcal{A}$ closed and stable under adjunction.
 \end{defi}
 
-\begin{defi}[Concrete C*-algebra]
-Let $\mathcal{H}$ be an Hilbert space. A \emph{concrete C*-algebra} is a C*-subalgebra of $\mathcal{L}(\mathcal{H})$. 
-\end{defi}
-
-\subsection{Representations of C*-algebra}
-
-\begin{defi}[Representation]
-Let $\mathcal{A}$ be a C*-algebra. A \emph{representation} of $\mathcal{A}$ is the data $(\mathcal{H}, \varphi)$ of an Hilbert space $\mathcal{H}$ and a morphism of C*-algebras $\varphi: \mathcal{A} \to \mathcal{L}(\mathcal{H})$.
-\end{defi}
-
-\begin{defi}[hilbertian sum representation]
-Let $\mathcal{A}$ be a C*-algebra and let $(\mathcal{H}_n, \varphi_n)_{n\in\N}$ be some representations of $\mathcal{A}$, the \emph{hilbertian sum representation} of $(\mathcal{H}_n, \varphi_n)_{n\in\N}$ is the representation
-$$\oplus_n \varphi_n : \mathcal{A} \to \bigoplus_{n\in \N} \mathcal{H}_n$$
-define by
-$$\oplus_n \varphi_n(u).\sum_{n\in \N}x_n = \sum_{n\in\N} \varphi_n(u)x_n$$
-\end{defi}
-
-\begin{defi}[Irreducible representation]
-Let $\mathcal{A}$ be a C*-algebra and let $(\mathcal{H}, \varphi)$ be a representation of $\mathcal{A}$. A \emph{invariant subspace} for the representation $(\mathcal{H}, \varphi)$ is an Hilbert subspace $\mathcal{K}$ of $\mathcal{H}$ such that 
-$$\forall u \in \mathcal{A}, \quad \varphi(u)\mathcal{K} \subset \mathcal{K}$$
-A representation of $\mathcal{A}$ is called \emph{irreductible} if its only invariant subspaces are $\{0\}$ and $\mathcal{H}$.
+\begin{defi}[Spectrum]
+Let $\mathcal{A}$ be a C*-algebra. The \emph{spectrum} of an element $u\in \mathcal{A}$ is the set 
+$$\Sp(u) = \{\lambda \in \C | u-\lambda \text{ is not invertible}\}$$
 \end{defi}
 
 \begin{defi}
-Let $\mathcal{A}$ be a C*-algebra and let $(\mathcal{H}, \varphi)$ be a representation of $\mathcal{A}$. $\phi$ is said to be \emph{non-degenerated} if 
-$$\forall u \in \mathcal{A}, \varphi(u)x = 0 \implies x = 0$$
-\end{defi}
-
-\subsection{States}
-
-\begin{defi}[State]
-Let $\mathcal{A}$ be a C*-algebra. A \emph{state} is a linear form $f$ on $\mathcal{A}$ such that
+Let $\mathcal{A}$ be a C*-algebra. An element $u\in \mathcal{A}$ is said 
 \be
-	\item $\forall u\in \mathcal{A}, \quad f(u^*u) \geq 0$
-	\item $f(1_\mathcal{A}) = 1$
+	\item \emph{normal} if $uu^*=u^*u$
+	\item \emph{unitary} if $uu^* = u^*u = 1$
+	\item \emph{auto-adjoint} if $u^* = u$
+	\item \emph{projector} if it is auto-adjoint and if $u^2 = u$
 \ee
 \end{defi}
 
 \begin{pro}
-The set of state over a C*-algebra $\mathcal{A}$ is a convex state.
+We have
+\be
+	\item $\Sp(u^*) = \overline{\Sp(u)}$
+	\item $\Sp(u^{-1}) = \Sp(u)^{-1}$
+	\item if $u$ is auto-adjoint then $\Sp(u) \subset \R$
+\ee
 \end{pro}
+
+\begin{defi}
+An auto-adjoint element $u$ of a $C^*$-algebra is said to be \emph{positive} if $\Sp(u) \subset \R_+$.
+\end{defi}
+
+\subsection{States}
+
+As explain in the introduction, the $C^*$-algebras will be the algebras of observable and we have motivated the way to define states as linear form on the algebras of observables. \\
+
+\begin{defi}[State]
+Let $\mathcal{A}$ be a C*-algebra. A \emph{state} is a linear form $\omega$ on $\mathcal{A}$ such that
+\be
+	\item $\forall u\in \mathcal{A} \text{ positive}, \quad \omega(u) \geq 0$
+	\item $\omega(1_\mathcal{A}) = 1$
+\ee
+\end{defi}
+
+\begin{pro}
+The set of states over a C*-algebra $\mathcal{A}$ is a convex state.
+\end{pro}
+\begin{preu}
+Let $\mathcal{A}$ be a $C^*$-algebra, let $\omega$ and $\sigma$ be state over $\mathcal{A}$, let $t\in [0, 1]$ and let $u\in \mathcal{A}$ positive. We have
+$$[t\omega+(1-t)\sigma](1_\mathcal{A}) = t\omega(1_\mathcal{A}) + (1-t)\sigma(1_\mathcal{A}) = 1$$
+and
+$$t\omega(u)+(1-t)\sigma(u) \geq 0$$
+Then $t\omega+(1-t)\sigma$ is a state over $\mathcal{A}$ and therefore the set of state over $\mathcal{A}$ is convex.
+\end{preu}
 
 \begin{defi}[Pure state]
 A \emph{pure state} is an extremal point of the convex set of state over $\mathcal{A}$.
 \end{defi}
 
-\begin{pro}[Cauchy-Schwarz inequality]
-Let $\mathcal{A}$ be a C*-algebra and let $f$ be a state over $\mathcal{A}$. Then $\forall u,v\in \mathcal{A}$
-$$|f(u^*v)|^2 \leq f(u^*u)f(v^*v)$$
-\end{pro}
+\begin{defi}[Invariant state]
+Let $\mathcal{A}$ be a C*-algebra and let $\alpha: G \to \Aut \mathcal{A}$ be an action of a group $G$. An \emph{invariant state} with respect to $\alpha$ is a state $\omega$ such that
+$$\forall g\in G, \quad \omega \circ \alpha(g) = \omega$$
+\end{defi}
 
 \subsection{Gefland-Naimark-Segal construction}
 
+Until now, we have only consider abstract $C^*$-algebras but the algebra of observable need to be an algebra of operators over an Hilbert space. This is made by the Gelfand-Naimark-Segal construction. \\
+
+\begin{defi}[Representation]
+Let $\mathcal{A}$ be a C*-algebra. A \emph{representation} of $\mathcal{A}$ is the data $(\mathcal{H}, \varphi)$ of an Hilbert space $\mathcal{H}$ and a morphism of C*-algebras $\varphi: \mathcal{A} \to \mathcal{L}(\mathcal{H})$.
+\end{defi}
+
 \begin{thm}[Gefland-Naimark-Segal construction]
-Let $\mathcal{A}$ be a C*-algebra and let $f$ be a state over $\mathcal{A}$. There exists a representation $(\mathcal{H}_f, \varphi_f)$ and a unitary vector $\Omega \in \mathcal{H}_f$, unique up to equivalence of representation, such that
+Let $\mathcal{A}$ be a C*-algebra and let $\omega$ be a state over $\mathcal{A}$. There exists a representation $(\mathcal{H}_\omega, \varphi_\omega)$ and a unitary vector $\Omega \in \mathcal{H}_\omega$ such that
 \be
-	\item $\forall u\in \mathcal{A}, \quad f(u) = \<\Omega, \varphi_f(u)\Omega\>$
-	\item $\{\varphi_f(u)\Omega \quad | \quad \forall u\in \mathcal{A}\}$ is dense in $\mathcal{H}_f$
+	\item $\forall u\in \mathcal{A}, \quad \omega(u) = \<\Omega, \varphi_\omega(u)\Omega\>$
+	\item $\Omega$ is a cyclic vector, i.e. $\{\varphi_\omega(u)\Omega \quad | \quad \forall u\in \mathcal{A}\}$ is dense in $\mathcal{H}_\omega$
 \ee
+Moreover, every representation $(\mathcal{K}, \psi, \Psi)$ of $\mathcal{A}$ with a cyclic vector $\Psi$ such that $\< \Psi, \psi(u)\Psi\> = \omega(u)$ is unitary equivalent to $(\mathcal{H}_\omega, \varphi_\omega, \Omega)$.
 \end{thm}
+\begin{preu}
+Let's consider the sesquilinear form 
+$$(a, b) \mapsto \omega(a^*b)$$
+because $\omega$ is a state, we have $\omega(u^*u) \geq 0, \forall u\in \mathcal{A}$. \\
+Now consider the set 
+$$J = \{a\in \mathcal{A} | \forall b\in \mathcal{A} \quad \omega(b^*a) = 0\}$$
+this is a left ideal beacause for $u\in \mathcal{A}$ and $a\in J$ we have for all $b\in \mathcal{A}$
+$$\omega(b^*ua) = \omega((u^*b)^*a) = 0$$
+Then the completion of the quotient space $\mathcal{A}/J$, denoted by $\mathcal{H}_\omega$ is an Hilbert space and for $u\in A$ we can define an operator on $\mathcal{H}_\omega$ by 
+$$\varphi_\omega(u)(a+J) = ua + J$$
+and we have 
+$$\lVert\varphi_\omega(u)(a+J)\rVert^2 = \omega(a^*u^*ua) \leq \lVert a+J \rVert^2 \lVert u \rVert^2 $$
+Then 
+$$\lVert \varphi_\omega(u)\rVert \leq \lVert u \rVert$$
+Moreover since $\omega((u^*a)b) = \omega(a^*(ub))$, we have $\varphi_\omega^*(u) = \varphi_\omega(u^*)$. \\
+Therefore $(\mathcal{H}_\omega, \varphi_\omega)$ is a representation of $\mathcal{A}$. Plus define $\Omega = 1_\mathcal{A} + J$, then $\Omega$ is cyclic because $\varphi_\omega(u)\Omega = u + J$. \\ 
+Finally we have, 
+$$\<\Omega, \varphi_\omega(u)\Omega\> = \omega(1_\mathcal{A}^*u) = \omega(u)$$
+Let $(\mathcal{K}, \psi, \Psi)$ be a representation of $\mathcal{A}$ with a cyclic vector $\Psi$. We define the isometry $U:\mathcal{K} \to \mathcal{H}_\omega$ by density with
+$$U\psi(u)\Psi = \varphi_\omega(u)\Omega$$
+And clearly $\< U\Psi, U\psi(u)\Psi\> = \<\Omega, \varphi_\omega(u)\Omega\> = \omega(u) = \< \Psi, \psi(u)\Psi\>$
+\end{preu}
 
 \begin{pro}
-Let $\mathcal{A}$ be a C*-algebra and let $f$ be a state over $\mathcal{A}$. Let $(\mathcal{H}_f, \varphi_f)$ be the representation given by the Gefland-Naimark-Segal construction. Then the following conditions are equivalent:
-\be
-	\item $f$ is a pure state.
-	\item the representation $\varphi_f$ is irreducible.
-	\item $\{T\in \mathcal{L}(\mathcal{H}_f) \quad | \quad \forall u \in \mathcal{A}, T\varphi_f(u) = \varphi_f(u)T\} = \C \id$
-	\item if $x,y\in \mathcal{H}_f$ are such that $\forall u\in \mathcal{A}$, $\<x,\varphi_f(u)x\> = \<y,\varphi_f(u)y\>$ then $x$ and $y$ are proportionnal.
-\ee
+Let $\mathcal{A}$ be a C*-algebra, let $\omega$ be a state over $\mathcal{A}$ and let $(\mathcal{H}_\omega, \varphi_\omega)$ the Gefland-Naimark-Segal construction associated. If $\alpha: \mathcal{A}\to \mathcal{A}$ is an automorphism of $\mathcal{A}$ such that $\omega\circ\alpha = \alpha$, then there exist a unique unitary operator $U\in \mathcal{U}(\mathcal{H}_\omega)$ such that
+$$U \Omega = \Omega \quad \text{and} \quad U \varphi_\omega(a)U^{-1} = \varphi_\omega(\alpha(a)) \quad \forall a \in \mathcal{A}$$
 \end{pro}
+\begin{preu}
+We define $U$ by density and by 
+$$U\varphi_\omega(a)\Omega = \varphi_\omega(\alpha(a))\Omega$$
+Clearly we have 
+\begin{eqnarray*}
+\lVert U\varphi_\omega(a)\Omega \rVert^2 &=& \< U\varphi_\omega(a)\Omega, U\varphi_\omega(a)\Omega\> \\
+&=& \< \Omega, \varphi_\omega(\alpha(a))^*\varphi_\omega(\alpha(a))\Omega \> \\
+&=& \< \Omega, \varphi_\omega(\alpha(a^*a))\Omega \> \\
+&=& \omega(\alpha(a^*a)) \\
+&=& \omega(a^*a) \\
+&=& \< \Omega, \varphi_\omega(a^*a)\Omega \> \\
+&=& \< \varphi_\omega(a)\Omega, \varphi_\omega(a)\Omega \> \\
+&=& \lVert \varphi_\omega(a)\Omega \rVert^2
+\end{eqnarray*}
+And we have 
+\begin{eqnarray*}
+U\varphi_\omega(a)U^{-1}\varphi_\omega(b)\Omega &=& U\varphi_\omega(a)\varphi_\omega(\alpha^{-1}(b))\Omega \\
+&=& U\varphi_\omega(a\alpha^{-1}(b))\Omega \\
+&=& \varphi_\omega(\alpha(a\alpha^{-1}(b)))\Omega \\
+&=& \varphi_\omega(\alpha(a))\varphi_\omega(b)\Omega
+\end{eqnarray*}
+Therefore $U\varphi_\alpha(a)U^{-1} = \varphi_\omega(\alpha(a))$.
+\end{preu}
+
+\begin{coro}
+Let $\mathcal{A}$ be a C*-algebra, let $\alpha: G \to \Aut \mathcal{A}$ be an action of a group $G$, let $\omega$ be an invariant state over $\mathcal{A}$ and let $(\mathcal{H}_\omega, \varphi_\omega)$ the Gefland-Naimark-Segal construction associated. Then there exist a unique unitary representation $U: G \to \mathcal{U}(\mathcal{H}_\omega)$ such that
+$$U(g) \Omega = \Omega \quad \text{and} \quad U(g) \varphi_\omega(a)U(g) = \varphi_\omega(\alpha(g)a) \quad \forall a \in \mathcal{A} \quad \forall g\in G$$
+Moreover, for every one-parameter subgroup $\rho: \R \to G$, the one-parameter subgroup $U \circ \rho: \R \to \mathcal{U}(\mathcal{H}_\omega)$ is strongly continuous if for all $a\in \mathcal{A}$
+$$\lim_{t\to 0}\omega(a^*\alpha_{\rho(t)}(a)) = \omega(a^*a)$$ 
+\end{coro}
 
 \section{Von Neumann algebras}
 
@@ -111,88 +176,59 @@ The \emph{bicommutant} of $X$ is the set $X'' = (X')'$.
 \end{defi}
 
 \begin{defi}[von Neumann algebra]
-Let $\mathcal{H}$ be an Hilbert space. A \emph{von Neumann algebra} is a C*-subalgebra $\mathcal{A}$ of $\mathcal{L}(\mathcal{H})$ such that $\mathcal{A}''=\mathcal{A}$.
-\end{defi}
-
-\begin{defi}[Center]
-Let $\mathcal{A}$ be an algebra. The \emph{center} of $\mathcal{A}$ is the set
-$$\mathcal{Z}(\mathcal{A}) = \{u\in \mathcal{A} \quad | \quad\forall v\in \mathcal{A}, uv=vu\}$$
+Let $\mathcal{H}$ be an Hilbert space. A \emph{von Neumann algebra} is a C*-subalgebra $\mathfrak{A}$ of $\mathcal{L}(\mathcal{H})$ such that $\mathfrak{A}''=\mathfrak{A}$. 
 \end{defi}
 
 \begin{defi}[Factor]
-A \emph{factor} is a von Neumann algebra $\mathcal{A}$ such that
-$$\mathcal{Z}(\mathcal{A}) = \C1_\mathcal{A}$$
+A \emph{factor} is a von Neumann algebra $\mathfrak{A}$ such that
+$$\mathcal{Z}(\mathfrak{A}) = \C1_\mathfrak{A}$$
+where $\mathcal{Z}(\mathfrak{A})$ is the center of $\mathfrak{A}$.
 \end{defi}
 
 \begin{pro}
-Let $\mathcal{A}\subset \mathcal{L}(\mathcal{H})$ be a von Neumann algebra, then $\mathcal{A}'$ is a von Neumann algebra.
+Let $\mathcal{H}$ be an Hilbert space and let $X\subset \mathcal{L}(\mathcal{H})$ be a subset stable under adjunction. Then $X'$ is a von Neumann algebra, and $X''$ is the smallest von Neumann algebra containing $X$. Moreover, if $X\subset \mathcal{L}(\mathcal{H})$ is a arbitrary subset of $\mathcal{L}(\mathcal{H})$ then $(X\cup X^*)''$ is the smallest von Neumann algebra containing $X$ called \emph{the von Neumann algebra generated by $X$}.
 \end{pro}
-
-\begin{pro}
-Let $\mathcal{H}$ be an Hilbert space and let $(\mathcal{A}_i)_{i\in I}$ be a familly of von Neumann algebras in $\mathcal{L}(\mathcal{H})$. Then 
-$$\bigcap_{i\in I} \mathcal{A}_i$$
-is a von Neumann algebra.
-\end{pro}
+\begin{preu}
+The inclusion $A\subset B$ implies $B'\subset A'$. In particular, since $X \subset X''$ we have $(X'')' \subset X'$ and since $X' \subset (X')''$ we have $X' = X'''$. Also, it's clear that $X'$ is a subalgebra of $\mathcal{L}(\mathcal{H})$ and therefore $X'$ is a von Neumann algebra. \\
+Let $\mathfrak{A}$ be a von Neumann algebra containing $X$ then $X''\subset \mathfrak{A}'' =  \mathfrak{A}$. Therefore $X''$ is the smallest von Neumann algebra containing $X$
+\end{preu}
 
 \begin{defi}
-Let $\mathcal{H}$ be an Hilbert space and $X$ an arbitrary subset of $\mathcal{L}(\mathcal{H})$. The \emph{von Neumann algebra generated by $X$}, denoted by $\<X\>$ is the smallest von Neumann algebra containing $X$:
-$$\<X\> = \bigcap_{\mathcal{A}\supset X}\mathcal{A}$$
+Let $\mathfrak{A}$ and $\mathfrak{B}$ be two von Neumann algebras. The \emph{tensor product} of $\mathfrak{A}$ and $\mathfrak{B}$, denoted by $\mathfrak{A}\otimes\mathfrak{B}$, is the von Neumann algebra generated by the set
+$$\{a\otimes b | a\in \mathfrak{A}, b\in \mathfrak{B}\}$$
 \end{defi}
 
-\begin{pro}
-Let $\mathcal{A}\subset\mathcal{L}(\mathcal{H})$ be a von Neumann algebra, and let $p\in \mathcal{A}$ a projector and write $\mathcal{K} = \Ima p$. For $u\in \mathcal{A}$ let's denote by $u_p$ the restriction of $pu$ on $\mathcal{K}$ and write $\mathcal{A}_p = \{u_p | u\in \mathcal{A}\}$.\\
-Then $\mathcal{A}_p$ and $(\mathcal{A}')_p$ are von Neumann algebras and we have $(\mathcal{A}_p)'=(\mathcal{A}')_p $.
-\end{pro}
+\subsection{Types classification of factors}
 
-\begin{pro}
-Let $(\mathcal{H}_n)_{n\in\N}$ be a sequence of Hilbert space and for each $n\in \N$ let $\mathcal{A}_n\subset\mathcal{L}(\mathcal{H}_n)$ be a von Neumann algebra. Let's write $\mathcal{H} = \overline{\bigoplus}_{n\in\N}\mathcal{H}_n$ and
-$$\mathcal{A} = \big\{ (u_n)_{n\in\N} \in \mathcal{L}(\mathcal{H})\quad \big| \quad\forall n\in \N, u_n \in \mathcal{A}_n, \quad \sup_{n\in \N}\lVert u_n \rVert<+\infty  \big\}$$
-$$\mathcal{B} = \big\{ (u_n)_{n\in\N} \in \mathcal{L}(\mathcal{H})\quad \big| \quad\forall n\in \N, u_n \in \mathcal{A}_n', \quad \sup_{n\in \N}\lVert u_n \rVert<+\infty  \big\}$$
-where $(u_n)_{n\in\N}$ is the unique bounded operator $u$ define by 
-$$u((x_n)_{n\in\N}) = (u_n(x_n))_{n\in\N}$$
-Then we have $\mathcal{A}' = \mathcal{B}$ and $\mathcal{B}' = \mathcal{A}$ which implies that both $\mathcal{A}$ and $\mathcal{B}$ are von Neumann algebras. We write 
-$$\mathcal{A} = \overline{\bigoplus}_{n\in\N}\mathcal{A}_n$$
-and we have 
-$$\mathcal{A}' = \overline{\bigoplus}_{n\in\N}\mathcal{A}'_n$$
-\end{pro}
-
-
-\begin{defi}
-Let $\mathcal{H}$ and $\mathcal{K}$ be two Hilbert space and let $\mathcal{A} \subset \mathcal{L}(\mathcal{H})$ and $\mathcal{B} \subset \mathcal{L}(\mathcal{K})$ be von Neumann algebras. The \emph{tensor product of $\mathcal{A}$ and $\mathcal{B}$} is the von Neumann algebra generated by elements of the form $u\otimes v$ where $u\in\mathcal{A}$ and $v\in \mathcal{B}$ and denoted by $\mathcal{A}\otimes \mathcal{B}$:
-$$\mathcal{A}\otimes\mathcal{B} = \< u\otimes v, \quad u\in \mathcal{A}, v\in \mathcal{B}\> \subset \mathcal{L}(\mathcal{H}\otimes\mathcal{K})$$
-\end{defi}
-
-\subsection{Trace}
+Here we present the type classification of factors. We give two equivalent definitions because the first one with the dimension on projector is usefull to characterize the type of a factor and the second one is related to the existence of some traces and therefore permit to understand when we can retrieved the usual point of view of quantum mechanics. \\
 
 \begin{defi}[Trace]
-Let $\mathcal{A}$ be a von Neumann algebra and let $\mathcal{A}_+$ be the subset of auto-adjoint positive elements of $\mathcal{A}$. A \emph{trace} over $\mathcal{A}$ is a map $f: \mathcal{A}_+ \to \R_+\cup \{\infty\}$ such that
+Let $\mathfrak{A}$ be a von Neumann algebra and let $\mathfrak{A}_+$ be the subset of auto-adjoint positive elements of $\mathfrak{A}$. A \emph{trace} over $\mathfrak{A}$ is a map $f: \mathfrak{A}_+ \to \R_+\cup \{\infty\}$ such that
 \be
-	\item $\forall u,v \in \mathcal{A}_+, \quad f(u+v)=f(u)+f(v)$
-	\item $\forall u\in \mathcal{A}_+, \forall \lambda \in \R_+, \quad f(\lambda u) = \lambda f(u) \quad$ (with the convention that $0.\infty = 0$)
-	\item $\forall u\in \mathcal{A} \text{ unitary, } \forall v\in \mathcal{A}_+, \quad f(uvu^{-1}) = f(v)$
+	\item $\forall u,v \in \mathfrak{A}_+, \quad f(u+v)=f(u)+f(v)$
+	\item $\forall u\in \mathfrak{A}_+, \forall \lambda \in \R_+, \quad f(\lambda u) = \lambda f(u) \quad$ (with the convention that $0.\infty = 0$)
+	\item $\forall u\in \mathfrak{A} \text{ unitary, } \forall v\in \mathfrak{A}_+, \quad f(uvu^{-1}) = f(v)$
 \ee
-$f$ is \emph{faithfull} if $\quad\forall u\in \mathcal{A}_+, \quad f(u)=0\implies u = 0$.\\
-$f$ is \emph{finite} if $\quad \forall u\in \mathcal{A}_+, \quad f(u)<\infty$.\\
-$f$ is \emph{semi-finite} if $\quad\forall u\in \mathcal{A}_+, \quad f(u) = \sup \{f(v) |\quad v\leq u \text{ and } f(v) <\infty \}$. \\
-$f$ is \emph{normal} if for all filtered set $F\subset \mathcal{A}_+$, $\quad \sup_{v\in F} f(v) = f(\sup_{v\in F}v)$.
+$f$ is \emph{faithfull} if $\quad\forall u\in \mathfrak{A}_+, \quad f(u)=0\implies u = 0$.\\
+$f$ is \emph{finite} if $\quad \forall u\in \mathfrak{A}_+, \quad f(u)<\infty$.\\
+$f$ is \emph{semi-finite} if $\quad\forall u\in \mathfrak{A}_+, \quad f(u) = \sup \{f(v) |\quad v\leq u \text{ and } f(v) <\infty \}$. \\
+$f$ is \emph{normal} if for all filtered set $F\subset \mathfrak{A}_+$, $\quad \sup_{v\in F} f(v) = f(\sup_{v\in F}v)$.
 \end{defi}
 
-\subsection{Projectors}
-
 \begin{defi}
-Let $\mathcal{A}$ be a factor and let $p, q\in \mathcal{A}$ be two projectors on $\mathcal{A}$. We say that $p$ and $q$ are \emph{equivalent} if there exists $u\in \mathcal{A}$ such that
+Let $\mathfrak{A} \subset \mathcal{L}(\mathcal{H})$ be a factor and let $p, q\in \mathfrak{A}$ be two projectors. We say that $p$ and $q$ are \emph{equivalent} if there exists $u\in \mathfrak{A}$ such that
 $$p = u^*u \quad \quad q = uu^*$$
 In other words, $u$ is a partial isometry between $p\mathcal{H}$ and $q\mathcal{H}$. \\
 We write $p \prec q$ if $p$ and $q$ are not equivalent and if there exist a projector $p'$ such that $p'\mathcal{H} \subset q\mathcal{H}$ and $p\sim p'$.
 \end{defi}
 
 \begin{pro}
-Let $\mathcal{A}$ be a factor and let $p, q\in \mathcal{A}$ be two projectors. Then 
+Let $\mathfrak{A}$ be a factor and let $p, q\in \mathfrak{A}$ be two projectors. Then 
 $$p\prec q \quad \text{or} \quad p\sim q \quad \text{or} \quad q \prec p$$
 \end{pro}
 
 \begin{defi}
-Let $\mathcal{A}$ be a factor. A \emph{dimension} on the set $\mathcal{P}$ of all projector in $\mathcal{A}$ is a map $\dim: \mathcal{P} \to \R_+ \cup \{\infty\}$ such that 
+Let $\mathfrak{A}$ be a factor. A \emph{dimension} on the set $\mathcal{P}$ of all projector in $\mathfrak{A}$ is an application $\dim: \mathcal{P} \to \R_+ \cup \{\infty\}$ such that 
 \be
 	\item $\dim 0 = 0$
 	\item if $p\sim q$ then $\dim p = \dim q$
@@ -202,47 +238,94 @@ Let $\mathcal{A}$ be a factor. A \emph{dimension} on the set $\mathcal{P}$ of al
 \end{defi}
 
 \begin{pro}
-Let $\mathcal{A}$ be a factor. A dimension on $\mathcal{P}$ is unique up to normalization.
+Let $\mathfrak{A}$ be a factor. A dimension on $\mathcal{P}$ is unique up to normalization.
 \end{pro}
 
-\section{Classification of von Neumann algebras}
-
-\subsection{Types of factors}
-
 \begin{defi}
-Let $\mathcal{A}$ be a von Neumann algebra. We say that 
+Let $\mathfrak{A}$ be a von Neumann algebra. We say that 
 \be 
-	\item $\mathcal{A}$ is \emph{finite} if forall $u\in \mathcal{A}_+$ there exist a finite normal trace $\varphi$ on $\mathcal{A}_+$ such that $\varphi(u) \neq 0$.
-	\item $\mathcal{A}$ is \emph{semi-finite} if forall $u\in \mathcal{A}_+$ there exist a semi-finite normal trace $\varphi$ on $\mathcal{A}_+$ such that $\varphi(u) \neq 0$.
-	\item $\mathcal{A}$ is \emph{properly infinite} there exist no non-zero finite normal trace on $\mathcal{A}_+$.
-	\item $\mathcal{A}$ is \emph{purely infinite} there exist no non-zero semi-finite normal trace on $\mathcal{A}_+$.
+	\item $\mathfrak{A}$ is \emph{finite} if forall $u\in \mathfrak{A}_+$ there exist a finite normal trace $\varphi$ on $\mathfrak{A}_+$ such that $\varphi(u) \neq 0$.
+	\item $\mathfrak{A}$ is \emph{semi-finite} if forall $u\in \mathfrak{A}_+$ there exist a semi-finite normal trace $\varphi$ on $\mathfrak{A}_+$ such that $\varphi(u) \neq 0$.
+	\item $\mathfrak{A}$ is \emph{properly infinite} there exist no non-zero finite normal trace on $\mathfrak{A}_+$.
+	\item $\mathfrak{A}$ is \emph{purely infinite} there exist no non-zero semi-finite normal trace on $\mathfrak{A}_+$.
 \ee 
 \end{defi}
 
 \begin{defi}
-Let $\mathcal{A}$ be a von Neumann algebra and denote by $\mathcal{Z}$ its center. We says that
+Let $\mathfrak{A}$ be a von Neumann algebra and denote by $\mathcal{Z}$ its center. We says that
 \be
-	\item $\mathcal{A}$ is \emph{discrete} if $\mathcal{A}$ is isomorphic to a von Neumann algebra whose commutant is abelian. 
-	\item $\mathcal{A}$ is \emph{continuous} is there exist no projector $p\in \mathcal{Z}$ such that $\mathcal{A}_p$ is discrete.  
+	\item $\mathfrak{A}$ is \emph{discrete} if $\mathfrak{A}$ is isomorphic to a von Neumann algebra whose commutant is abelian. 
+	\item $\mathfrak{A}$ is \emph{continuous} is there exist no projector $p\in \mathcal{Z}$ such that $\mathfrak{A}_p$ is discrete.  
 \ee
 \end{defi}
 
 \begin{defi}
-Let $\mathcal{A}$ be a factor. We say that 
+Let $\mathfrak{A}$ be a factor. We say that 
 \be
-	\item $\mathcal{A}$ is of \emph{type I} if $\mathcal{A}$ contains minimal projectors. In this case, if we normalize the dimension so that it takes value 1 on minimal projectors, the dimension ranges through positives integers. Plus, if the maximal value of the dimension is $n\in \N$ or $\infty$ we say that $\mathcal{A}$ is of type $I_n$ or $I_\infty$.
-	\item $\mathcal{A}$ is of \emph{type II} if $\mathcal{A}$ doesn't contain minimal projectors. In this case the dimension ranges through a continuous set, in which case, after normalization, can be $[0, 1]$ or $\R$. More preciselly, we say that $\mathcal{A}$ is of type $II_1$ if the dimension take values in $[0,1]$ and we say that $\mathcal{A}$ is of type $II_\infty$ if the dimension take values in $\R$.
-	\item $\mathcal{A}$ is of \emph{type III} if the dimension take only the values 0 and $\infty$.
+	\item $\mathfrak{A}$ is of \emph{type I} if $\mathfrak{A}$ contains minimal projectors. In this case, if we normalize the dimension so that it takes value 1 on minimal projectors, the dimension ranges through positives integers. Plus, if the maximal value of the dimension is $n\in \N$ or $\infty$ we say that $\mathfrak{A}$ is of type $I_n$ or $I_\infty$.
+	\item $\mathfrak{A}$ is of \emph{type II} if $\mathfrak{A}$ doesn't contain minimal projectors. In this case the dimension ranges through a continuous set, in which case, after normalization, can be $[0, 1]$ or $\R$. More preciselly, we say that $\mathfrak{A}$ is of type $II_1$ if the dimension take values in $[0,1]$ and we say that $\mathfrak{A}$ is of type $II_\infty$ if the dimension take values in $\R$.
+	\item $\mathfrak{A}$ is of \emph{type III} if the dimension take only the values 0 and $\infty$.
 \ee 
 Equivalently we say that
 \be
-	\item $\mathcal{A}$ is of \emph{type I} if $\mathcal{A}$ is discrete. In this case $\mathcal{A}$ is isomorphic to the von Neuman algebra $\mathcal{L}(\mathcal{K})$ for some Hilbert space $\mathcal{K}$. More precisely we say that $\mathcal{A}$ is of type $I_n$ if $\dim \mathcal{K} = n$ and of type $I_\infty$ if $\dim \mathcal{K} = \infty$.
-	\item $\mathcal{A}$ is of \emph{type II} if $\mathcal{A}$ is continuous and semi-finite. More precisely we say that $\mathcal{A}$ is of type $II_1$ if $\mathcal{A}$ is finite and of type $II_\infty$ if $\mathcal{A}$ is properly infinite.
-	\item $\mathcal{A}$ is of \emph{type III} if $\mathcal{A}$ is continuous and purely infinite.
+	\item $\mathfrak{A}$ is of \emph{type I} if $\mathfrak{A}$ is discrete. In this case $\mathfrak{A}$ is isomorphic to the von Neuman algebra $\mathcal{L}(\mathcal{K})$ for some Hilbert space $\mathcal{K}$. More precisely we say that $\mathfrak{A}$ is of type $I_n$ if $\dim \mathcal{K} = n$ and of type $I_\infty$ if $\dim \mathcal{K} = \infty$.
+	\item $\mathfrak{A}$ is of \emph{type II} if $\mathfrak{A}$ is continuous and semi-finite. More precisely we say that $\mathfrak{A}$ is of type $II_1$ if $\mathfrak{A}$ is finite and of type $II_\infty$ if $\mathfrak{A}$ is properly infinite.
+	\item $\mathfrak{A}$ is of \emph{type III} if $\mathfrak{A}$ is continuous and purely infinite.
 \ee
 \end{defi}
 
 \subsection{Existence of differents types of factors}
 
-\subsection{Reduction of von Neumann algebras into factors}
+\subsubsection{Type $I_n$ and type $I_\infty$ factors:} 
 
+Let $\mathcal{H}$ be an Hilbert space, the von Neumann algebra $\mathcal{L}(\mathcal{H})$ is of type $I_n$ if $\dim \mathcal{H} = n$ and of type $I_\infty$ if $\dim \mathcal{H} = \infty$. Indeed, here the dimension on projectors is define as the dimension of its image and therefore takes values in $\N$ with a maximum or not depending on the case.
+
+\subsubsection{Type $II$ factors:}
+
+Let $V = \mathcal{M}_2(\C)$ be the complex vector space of $2\times 2$ matrices with its canonical Hilbert structure. Let $A, A'$ be two copies of the algebra of complex $2\times 2$ matrices acting on the left on $V$ for $A$ and acting on the right by transposition on $V$ for $A'$. Also let's define 
+$$I = \frac{1}{\sqrt{2}}I_2$$
+Now consider a countable set of copies of this construction $(V^{[k]}, A^{[k]}, A'^{[k]})$ for $k\in \N$ and let's define the pre-Hilbert space $\mathcal{H}_0$ as the space of 
+$$\otimes_{k\in \N} v_k \in \bigotimes_{k\in \N}V^{[k]}$$
+where only finitely many of the $v_k$ are different to $I$. By construction, for $u,v\in \mathcal{H}_0$, there exist $n\in \N$ where for all $k>n$, $u_k = v_k = I$. So we define the inner product between $u$ and $v$ by
+$$\< u, v \> = \tr u^*v$$
+seen in $\bigotimes_{k = 0}^n V^{[k]}$. \\
+Then our Hilbert space $\mathcal{H}$ is the completion of $\mathcal{H}_0$. \\
+Idem, we construct the algebra acting on $\mathcal{H}$, firstly by defining an algebra $\mathfrak{A}_0$ consisting of elements of the form
+$$\otimes_{k\in \N} a_k \in \bigotimes_{k\in \N} A^{[k]}$$
+where only finitely many of the $a_k$ are different to $I_2$. This algebra act on $\mathcal{H}$ and we consider the von Neumann algebra $\mathfrak{A} = \mathfrak{A}_0''$. The commutant $\mathfrak{A}'$ of $\mathfrak{A}$ is define in the same way with the algebras $A'^{[k]}$. \\
+Now consider 
+$$\Psi = \otimes_{k\in \N} I \in \mathcal{H}$$
+the linear form on $\mathfrak{A}$ define by $\<\Psi|a|\Psi\>$ is a dimension on the projector of $\mathfrak{A}$ and so denoted by $\dim a$. \\
+Also set $\begin{pmatrix}1 & 0 \\ 0 & 0\end{pmatrix}$ and consider 
+$$P_k = \otimes_{i\leq k} J \otimes_{i>k}I \in \mathfrak{A}$$
+By definition $P_k$ is a projector and we have $\dim P_k = 2^{-k}$. \\
+Therefore the von Neumann algebra $\mathfrak{A}$ is of type $II$
+
+\subsubsection{Type $III$ factors:}
+
+For $0<\lambda<1$, let's define 
+$$K_\lambda = \frac{1}{\sqrt{1+\lambda}}\begin{pmatrix}1 & 0 \\ 0 & \sqrt{\lambda}\end{pmatrix}$$ 
+By the same construction but replacing $I$ with $K_\lambda$. Then the dimension define before take only value $0$ or $\infty$. \\ 
+Therefore this gives a von Neumann algebra of type $III$.
+
+\subsection{Direct integral of von Neumann algebra and decomposition into factors}
+
+The restriction of von Neumann algebras into factors may seems quite restrictive. But the theorem stated in this section show that a von Neumann algebra is decomposable into a direct integral of factors.
+
+\begin{defi}[Measurable field of von Neumann algebras]
+Let $(\Gamma, \mathcal{B}, \mu)$ be a measure space and suppose that $\mu$ is $\sigma$-finite. A \emph{measurable field of von Neumann algebra} is the data $(\mathfrak{A}_\gamma, \mathcal{H}_\gamma)_{\gamma\in \Gamma}$ of a measurable field of Hilbert space $(\mathcal{H}_\gamma)_{\gamma\in\Gamma}$ and of von Neumann algebras $\mathfrak{A}_\gamma \subset \mathcal{L}(\mathcal{H}_\gamma)$ such that there exist a sequence $(a_n)_{n\in \N}$ of measurable field of operators such that forall $\gamma \in \Gamma$, $\mathfrak{A}_\gamma$ is generated by $\{a_n(\gamma); n\in \N\}$.
+\end{defi}
+
+\begin{defi}[Direct integral of von Neumann algebra]
+Let $(\Gamma, \mathcal{B}, \mu)$ be a measure space and suppose that $\mu$ is $\sigma$-finite. And let $(\mathfrak{A}_\gamma, \mathcal{H}_\gamma)_{\gamma\in \Gamma}$ be a measurable field of von Neumann algebra. The \emph{direct integral} of the $\mathfrak{A}_\gamma$ is the set $\mathfrak{A}$ of measurable operator field
+$$\int^\otimes_\Gamma a(\gamma)d\mu(\gamma) \quad \text{on} \quad \int^\otimes_\Gamma \mathcal{H}_\gamma d\mu(\gamma)$$
+such that $a(\gamma)\in \mathfrak{A}_\gamma$ for all $\gamma\in \Gamma$ and denote
+$$\mathfrak{A} = \int^\otimes_\Gamma \mathfrak{A}_\gamma d\mu(\gamma)$$
+This is a von Neumann algebra and its commutant is given by
+$$\mathfrak{A}' = \int^\otimes_\Gamma \mathfrak{A}_\gamma'd\mu(\gamma)$$
+\end{defi}
+
+\begin{thm}
+Let $\mathfrak{A}$ be a von Neumann acting on an Hilbert space $\mathcal{H}$. Then there exist a measure space $(\Gamma, \mathcal{B}, \mu)$ with $\mu$ $\sigma$-finite and a measurable field of von Neumann algebras $(\mathfrak{A}_\gamma, \mathcal{H}_\gamma)_{\gamma\in\Gamma}$ such that for all $\gamma\in \Gamma$ $\mathfrak{A}_\gamma$ is a factor and such that
+$$\mathcal{H} \simeq \int^\otimes_\Gamma \mathcal{H}_\gamma d\mu(\gamma) \quad \text{and} \quad \mathfrak{A} \simeq \int^\otimes_\Gamma \mathfrak{A}_\gamma d\mu(\gamma)$$ 
+\end{thm}

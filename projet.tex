@@ -1,9 +1,11 @@
-\documentclass[12pt, a4paper]{book}
+\documentclass[12pt, a4paper, oneside]{book}
 
 \usepackage[T1]{fontenc}
 \usepackage{enumitem}
 \usepackage[style, maths]{mon_package}
+\usepackage{bbold}
 \usepackage{hyperref}
+\usepackage{tikz-cd}
 \hypersetup{
 	colorlinks = true,
 	linkcolor=black,
@@ -15,18 +17,32 @@
 
 \begin{document}
 \frontmatter
-
-\mainmatter
 \maketitle
 \sommaire
 \newpage
 
+\mainmatter
+\include{intro.tex}
 \include{algebre_stellaire.tex}
 \include{AQFT.tex}
+\include{type_reduction.tex}
+
+\nocite{strocchi2008introduction}
+\nocite{araki1999mathematical}
+\nocite{haag2012local}
+\nocite{dixmier1969algebres}
+\nocite{brunetti2015advances}
+\nocite{Sorce_2023}
+\nocite{Witten_2018}
+\nocite{Chandrasekaran_2023}
+\nocite{fewster2025quantum}
 
 \appendix
+\include{hilbert.tex}
+\include{category.tex}
 
-%\include{hilbert.tex}
-%\include{distributions.tex}
+\bibliographystyle{plain}
+\bibliography{bibliographie}
+\addcontentsline{toc}{chapter}{Bibliography}
 
 \end{document}
